@@ -5,3 +5,9 @@
 - Anything else goes to Claude through the page's `sample` capability with a snapshot of today's numbers, which can answer, pick a page, or add a to-do.
 - No microphone (blocked frame or browser without speech recognition): the same panel takes typed commands and still speaks the answer.
 - Apply last: `python3 patch_shatta.py <app.html> .` (after patch_i18n.py; safe to re-run). `window.fetraShatta.run("open vita money")` runs a command from code.
+
+## Talk mode (3 Nov 2026)
+- Every turn now goes to Claude (`sample`, quick tier) as one running conversation (last 12 turns kept, ＋ starts a new one), with today's numbers in the instructions and four page tools: `open_page`, `add_todo` (priority required: high red / med amber / low green), `farm_numbers`, `read_screen`.
+- The answer shows as it streams and is spoken sentence by sentence; when it has finished speaking, Shatta listens again for the next thing (stops quietly after a silence). Tapping the mic while it talks interrupts it.
+- Built-in commands (above) answer only when Claude isn't there (offline copy, consent declined).
+- Microphone blocked by the screen: remembered per device (`shattaNoMic`); the next tap opens the keyboard straight away so T can dictate (iPhone keyboard mic, Windows + H). "Try the mic again" clears it.

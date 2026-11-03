@@ -2,8 +2,13 @@
    A small round button that floats over every page (drag it anywhere; it remembers where). Tap it and say
    "Shatta" then a command, in English or Arabic (it follows the app's language switch). Shatta takes you to the
    company, step or page, answers questions from the app's own numbers, adds colour-tagged to-dos, and talks back.
-   No microphone on this screen? Type the command in the same box; Shatta still answers out loud.
-   Anything the built-in commands don't cover goes to Claude (the page's `sample` capability) with today's numbers.
+   Talk mode (3 Nov): every turn goes to Claude (the page's `sample` capability) as one running conversation, with
+   today's numbers and four page tools (open a page, add a to-do, read the farm's numbers, read the screen). The
+   answer is written as it streams and spoken sentence by sentence; when it stops speaking it listens again, so
+   it is a back-and-forth until T goes quiet or says stop. Without Claude (offline copy, declined) the built-in
+   commands answer instead.
+   No microphone on this screen? The keyboard opens instead: dictate with the keyboard's mic (iPhone) or
+   Windows + H (computer), then Send; Shatta still answers out loud.
    Only reads the app's data, except "add a to-do", which writes one row to `todos` like the Home quick-add. */
 (function(){
 if(document.getElementById("shBtn")) return;
@@ -271,24 +276,26 @@ function snapshot(){
     `Herd: ${safe(()=>HERD.head,"?")} head.`, `Owed to Baligh: ${safe(()=>Math.round(owedNow()),"?")} EGP.`,
     `Open alerts: ${H.join(" | ")||"none"}.`, `Open to-dos: ${td.join(" | ")||"none"}.`].join("\n");
 }
-async function askClaude(text){
-  const s=await sampler(); if(!s) return null;
-  const prompt=`You are Shatta, the voice assistant inside T's Fetra farm app. T said: "${text}"
-Reply in ${isAr()?"Egyptian Arabic":"English"}, as something spoken aloud: one or two short sentences, no lists, no markdown.
-If T wants a page, pick it. If T wants a to-do added, give it with pri "high" (urgent, red), "med" (soon, amber) or "low" (routine, green).
-App state:
-${snapshot()}
-Reply with only JSON like {"say":"...","farm":"TV"|null,"tab":"page id"|null,"step":"money"|null,"todo":{"title":"...","pri":"high","farm":"TF"}|null}`;
-  try{ return await s.json(prompt,{modelTier:"quick",cache:false}); }catch(e){ return e&&e.code==="not_granted" ? (samp=null,null) : {say:L("Sorry, I couldn't reach Claude just now.","آسف، مش قادر أوصل لكلود دلوقتي.")}; }
-}
-
 /* ---- talking ---- */
 let voices=[]; const loadVoices=()=>{ voices=safe(()=>speechSynthesis.getVoices(),[])||[]; }; loadVoices();
 safe(()=>speechSynthesis.addEventListener("voiceschanged",loadVoices));
 let muted = lsGet("shattaMute",false);
+/* streamed answers: each finished sentence is queued as it arrives; whenIdle runs once the last one is spoken */
+let qN=0, qIdle=null, qGen=0;
+const voiceFor = t => { const ar_=/[\u0600-\u06FF]/.test(t), lang=ar_?"ar-EG":"en-GB";
+  return {lang, v: voices.find(v=>v.lang===lang) || voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(ar_?"ar":"en")), rate: ar_?1:1.04}; };
+function queueSay(text){
+  text=String(text||"").replace(/[*#_`>]/g,"").trim(); if(!text||muted||!("speechSynthesis" in window)) return;
+  try{ const u=new SpeechSynthesisUtterance(text), x=voiceFor(text); u.lang=x.lang; if(x.v) u.voice=x.v; u.rate=x.rate;
+    const g=qGen; qN++; let done=false; const fin=()=>{ if(done) return; done=true; if(g!==qGen) return; qN=Math.max(0,qN-1); if(!qN&&qIdle){ const f=qIdle; qIdle=null; f(); } };
+    u.onend=fin; u.onerror=fin; setTimeout(fin, 2500+text.length*95);
+    speechSynthesis.speak(u); }catch(_){}
+}
+function whenIdle(f){ if(!qN||muted) f(); else qIdle=f; }
+function hush(){ qGen++; qN=0; qIdle=null; safe(()=>speechSynthesis.cancel()); }
 function speak(text, then){
   if(muted||!("speechSynthesis" in window)||!text){ if(then) then(); return; }
-  try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text), ar_=/[؀-ۿ]/.test(text);
+  try{ hush(); const u=new SpeechSynthesisUtterance(text), ar_=/[؀-ۿ]/.test(text);
     u.lang = ar_ ? "ar-EG" : "en-GB";
     const v = voices.find(v=>v.lang===u.lang) || voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(ar_?"ar":"en"));
     if(v) u.voice=v; u.rate = ar_ ? 1 : 1.03;
@@ -300,19 +307,22 @@ function speak(text, then){
 
 /* ---- listening ---- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-let rec=null, listening=false, micBlocked=!SR, awaitingCmd=false;
-function listen(){
-  if(!SR||micBlocked){ state(micBlocked&&SR?"blocked":"nomic"); focusInput(); return; }
-  stopListen(); safe(()=>speechSynthesis.cancel());
+let rec=null, listening=false, micBlocked=!SR||lsGet("shattaNoMic",false), awaitingCmd=false, followUp=false;
+function blockMic(){ micBlocked=true; lsSet("shattaNoMic",true); }
+function listen(follow){
+  followUp=!!follow;
+  if(!SR||micBlocked){ if(!follow){ state(SR?"blocked":"nomic"); focusInput(true); } else state("idle"); return; }
+  stopListen(); hush();
   rec=new SR(); rec.lang = isAr() ? "ar-EG" : "en-US"; rec.interimResults=true; rec.continuous=false; rec.maxAlternatives=1;
   let finalT="";
   rec.onresult = e => { let it=""; for(let i=e.resultIndex;i<e.results.length;i++){ const r=e.results[i]; if(r.isFinal) finalT+=r[0].transcript; else it+=r[0].transcript; } heard(finalT||it, !finalT); };
   rec.onerror = e => { listening=false; paintBtn();
-    if(e.error==="not-allowed"||e.error==="service-not-allowed"||e.error==="audio-capture"){ micBlocked=true; state("blocked"); focusInput(); }
-    else if(e.error==="no-speech"){ state(awaitingCmd?"nothing":"idle"); }
+    if(followUp&&e.error==="not-allowed"){ state("idle"); }   /* some phones only listen right after a tap: not a blocked mic */
+    else if(e.error==="not-allowed"||e.error==="service-not-allowed"||e.error==="audio-capture"){ blockMic(); state("blocked"); focusInput(); }
+    else if(e.error==="no-speech"){ state(followUp?"idle":"nothing"); }
     else state("idle"); };
-  rec.onend = () => { const was=listening; listening=false; paintBtn(); if(was&&finalT.trim()) handle(finalT.trim(),"voice"); else if(was&&!finalT.trim()&&panelState==="listen") state(awaitingCmd?"nothing":"idle"); };
-  try{ rec.start(); listening=true; state("listen"); paintBtn(); }catch(_){ micBlocked=true; state("blocked"); focusInput(); }
+  rec.onend = () => { const was=listening; listening=false; paintBtn(); if(was&&finalT.trim()) handle(finalT.trim(),"voice"); else if(was&&!finalT.trim()&&panelState==="listen") state(followUp?"idle":"nothing"); };
+  try{ rec.start(); listening=true; state("listen"); paintBtn(); }catch(_){ if(follow){ state("idle"); return; } blockMic(); state("blocked"); focusInput(); }
 }
 function stopListen(){ if(rec){ try{ rec.onend=null; rec.abort(); }catch(_){} rec=null; } listening=false; paintBtn(); }
 
@@ -324,7 +334,7 @@ const css=document.createElement("style"); css.id="shatta-css"; css.textContent=
 #shBtn.on::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:3px solid var(--nile);animation:shPulse 1.2s ease-out infinite}
 #shBtn.dragging{cursor:grabbing;opacity:.85}
 @keyframes shPulse{from{opacity:.9;transform:scale(.9)}to{opacity:0;transform:scale(1.35)}}
-#shPanel{position:fixed;z-index:18;inset-inline:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:420px;margin-inline-start:auto;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:14px 14px 12px;display:grid;gap:10px;max-height:min(70vh,560px);overflow:auto;animation:shIn .18s ease-out}
+#shPanel{position:fixed;z-index:18;inset-inline:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:420px;margin-inline-start:auto;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:14px 14px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;overflow-x:hidden;max-height:min(70vh,560px);overflow:auto;animation:shIn .18s ease-out}
 body.calm #shPanel{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
 @media (min-width:900px){ body.calm #shPanel,#shPanel{bottom:24px;inset-inline-end:24px;inset-inline-start:auto;width:400px} }
 @keyframes shIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -336,7 +346,13 @@ body.calm #shPanel{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
 #shPanel .sh-hd .sp{flex:1}
 #shPanel .ic{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center;font:inherit;font-size:.8rem;flex:none}
 #shPanel .ic svg{width:17px;height:17px}
-#shPanel .sh-you{font-size:.95rem;color:var(--muted);min-height:1.2em}
+#shPanel .sh-log{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;max-height:min(46vh,380px);overflow-y:auto;overscroll-behavior:contain}
+#shPanel .sh-log:empty{display:none}
+#shPanel .sh-me{justify-self:end;max-width:85%;background:var(--surface-2);border-radius:14px;padding:8px 12px;font-size:.95rem}
+#shPanel .sh-me.sh-you q{font-style:italic}
+#shPanel .sh-say{justify-self:start;max-width:92%;white-space:pre-wrap}
+#shPanel .lnk{background:none;border:0;padding:0;color:var(--nile);text-decoration:underline;font:inherit;cursor:pointer}
+#shPanel .mic.sendb{background:var(--surface-2);color:var(--nile)}
 #shPanel .sh-you q{color:var(--fg);font-style:italic}
 #shPanel .sh-say{font-size:1.02rem;line-height:1.45;background:var(--nile-soft);border-radius:12px;padding:10px 12px}
 #shPanel .sh-say.bad{background:var(--bad-soft)}
@@ -361,6 +377,7 @@ document.head.appendChild(css);
 const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>';
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
 const MUTE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
+const STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/></svg>';
 const SEND='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg>';
 
 const btn=document.createElement("button"); btn.id="shBtn"; btn.type="button"; btn.setAttribute("data-noi18n","");
@@ -389,78 +406,147 @@ btn.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventD
 function paintBtn(){ btn.classList.toggle("on",listening); btn.setAttribute("aria-label",L("Shatta, voice assistant","شطة، المساعد الصوتي")); btn.querySelector(".lbl").textContent=L("Shatta","شطة");
   const m=panel.querySelector(".mic"); if(m){ m.classList.toggle("on",listening); m.setAttribute("aria-label",listening?L("Stop listening","وقف الاستماع"):L("Talk to Shatta","كلم شطة")); } }
 
-let panelState="idle", you="", reply=null;
+/* ---- the conversation ---- */
+let panelState="idle", you="", chat=[], live=null, ctl=null, noClaude=false;
+const KEEP=12;   /* turns sent back to Claude each time (plus the instructions) */
 function press(){
   if(panel.hidden){ open(); listen(); return; }
-  if(listening){ stopListen(); state("idle"); } else listen();
+  if(ctl){ ctl.abort(); }
+  if(listening){ stopListen(); state("idle"); } else { hush(); listen(); }
 }
-function open(){ panel.hidden=false; awaitingCmd=false; you=""; reply=null; paint(); }
-function close(){ stopListen(); safe(()=>speechSynthesis.cancel()); panel.hidden=true; }
-function focusInput(){ setTimeout(()=>{ const i=panel.querySelector("input"); if(i&&innerWidth>=900) i.focus(); },50); }
+function open(){ panel.hidden=false; awaitingCmd=false; you=""; paint(); }
+function close(){ stopListen(); hush(); if(ctl) ctl.abort(); panel.hidden=true; }
+/* opening the keyboard has to happen inside the tap on a phone, so it is not delayed when it comes from one */
+function focusInput(now){ const f=()=>{ const i=panel.querySelector("input"); if(i) i.focus(); }; if(now) f(); else setTimeout(()=>{ if(innerWidth>=900) f(); },50); }
 function state(s){ panelState=s; paint(); }
 function heard(t, interim){ you=t; const y=panel.querySelector(".sh-you"); if(y) y.innerHTML=t?`<q>${h(t)}</q>${interim?"…":""}`:""; }
+const DICTATE = () => /iPhone|iPad|Android/i.test(navigator.userAgent)
+  ? L("tap the mic on your keyboard, speak, then Send","دوس على المايك اللي في الكيبورد، اتكلم، وبعدين ابعت")
+  : L("press Windows + H, speak, then Enter","دوس Windows + H، اتكلم، وبعدين Enter");
 const STATUS = () => ({
-  idle: L(`Tap the mic and say “Shatta”, then what you need.`,`دوس على المايك وقول «شطة»، وبعدين اللي عايزه.`),
-  listen: `<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`+(awaitingCmd?L("Yes? I'm listening…","أيوه؟ سامعك…"):L("Listening… say “Shatta”, then your command","سامعك… قول «شطة» وبعدين طلبك")),
-  think: L("One moment…","لحظة…"),
+  idle: chat.length ? L("Tap the mic to keep talking.","دوس على المايك عشان نكمل كلام.") : L(`Tap the mic and talk to me, like you talk to Claude.`,`دوس على المايك واتكلم معايا، زي ما بتكلم كلود.`),
+  listen: `<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`+(awaitingCmd?L("Yes? I'm listening…","أيوه؟ سامعك…"):followUp?L("Go on, I'm listening…","كمل، أنا سامعك…"):L("Listening…","سامعك…")),
+  think: L("Thinking…","بفكر…"),
   nothing: L("I didn't hear anything. Tap the mic and try again.","ما سمعتش حاجة. دوس على المايك وجرب تاني."),
-  blocked: L("The microphone isn't allowed on this screen. Type your command below; Shatta still answers out loud.","المايك مش مسموح على الشاشة دي. اكتب طلبك تحت، وشطة هيرد بصوت عالي."),
-  nomic: L("This browser can't listen. Type your command below; Shatta still answers out loud.","المتصفح ده مش بيسمع. اكتب طلبك تحت، وشطة هيرد بصوت عالي."),
+  blocked: L(`This screen won't give me the microphone. To talk anyway: ${DICTATE()}. I answer out loud.`,`الشاشة دي مش مدياني المايك. عشان تتكلم برضه: ${DICTATE()}. وأنا هرد بصوت.`)+` <button type="button" class="lnk" data-sh="retry">${L("Try the mic again","جرب المايك تاني")}</button>`,
+  nomic: L(`This browser can't listen. To talk anyway: ${DICTATE()}. I answer out loud.`,`المتصفح ده مش بيسمع. عشان تتكلم برضه: ${DICTATE()}. وأنا هرد بصوت.`),
   done: ""
 }[panelState]||"");
+const turnHtml = (t,i,last) => t.role==="user" ? `<div class="sh-me">${h(t.content)}</div>`
+  : `<div class="sh-say${t.bad?" bad":""}"${last?' aria-live="polite"':""}>${h(t.content)}</div>
+    ${t.list&&t.list.length?`<ul>${t.list.map((x,j)=>`<li class="${x.ex?"ex":x.go?"go":""}" data-li="${i}|${j}"><i style="background:${x.c||"var(--nile)"}"></i><span>${h(x.t)}${x.s?`<small>${h(x.s)}</small>`:""}</span></li>`).join("")}</ul>`:""}
+    ${last&&t.open?`<div class="sh-acts"><button type="button" class="btn ghost sm" data-sh="open" data-ti="${i}">${L("Open","افتح")} ${h(t.open.tab?tabLabel(t.open.tab):stepName(t.open.step||"today"))}</button></div>`:""}`;
 function paint(){
   if(panel.hidden) return;
-  const r=reply, st=STATUS();
+  const st=STATUS(), shown=chat.slice(-8), base=chat.length-shown.length;
+  const keep=panel.querySelector("input"), draft=keep?keep.value:"";
   panel.setAttribute("aria-label",L("Shatta voice assistant","شطة المساعد الصوتي")); panel.dir=isAr()?"rtl":"ltr"; panel.lang=isAr()?"ar":"en";
-  panel.innerHTML=`<div class="sh-hd"><span class="sh-av">${MIC}</span><span><b>${L("Shatta","شطة")}</b><small>${L("Voice assistant · English","مساعد صوتي · عربي")}</small></span><span class="sp"></span>
+  panel.innerHTML=`<div class="sh-hd"><span class="sh-av">${MIC}</span><span><b>${L("Shatta","شطة")}</b><small>${noClaude?L("Built-in commands","الأوامر الأساسية"):L("Talk to me · Claude","اتكلم معايا · كلود")}</small></span><span class="sp"></span>
+      ${chat.length?`<button type="button" class="ic" data-sh="new" title="${L("New conversation","محادثة جديدة")}" aria-label="${L("New conversation","محادثة جديدة")}">＋</button>`:""}
       <button type="button" class="ic" data-sh="lang" title="${L("Speak Arabic","اتكلم إنجليزي")}" lang="${isAr()?"en":"ar"}">${isAr()?"EN":"ع"}</button>
       <button type="button" class="ic" data-sh="mute" aria-pressed="${muted}" title="${muted?L("Turn voice on","شغل الصوت"):L("Turn voice off","اقفل الصوت")}">${muted?MUTE:SPK}</button>
       <button type="button" class="ic" data-sh="x" aria-label="${L("Close","اقفل")}">✕</button></div>
+    <div class="sh-log">${shown.map((t,k)=>turnHtml(t,base+k,base+k===chat.length-1)).join("")}
+      ${live!=null?`<div class="sh-say sh-live" aria-live="polite">${h(live)||`<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`}</div>`:""}
+      ${listening&&!awaitingCmd?`<div class="sh-me sh-you">${you?`<q>${h(you)}</q>`:"…"}</div>`:""}</div>
     ${st?`<div class="sh-st muted" role="status" style="font-size:.9rem">${st}</div>`:""}
-    <div class="sh-you">${you?`<q>${h(you)}</q>`:""}</div>
-    ${r?`<div class="sh-say${r.bad?" bad":""}" aria-live="polite">${h(r.say)}</div>`:""}
-    ${r&&r.list&&r.list.length?`<ul>${r.list.map((x,i)=>`<li class="${x.ex?"ex":x.go?"go":""}" data-li="${i}"><i style="background:${x.c||"var(--nile)"}"></i><span>${h(x.t)}${x.s?`<small>${h(x.s)}</small>`:""}</span></li>`).join("")}</ul>`:""}
-    ${r&&r.open?`<div class="sh-acts"><button type="button" class="btn ghost sm" data-sh="open">${L("Open","افتح")} ${h(r.open.tab?tabLabel(r.open.tab):stepName(r.open.step||"today"))}</button></div>`:""}
-    ${!r&&panelState!=="listen"?`<ul>${HELP().list.slice(0,4).map((x,i)=>`<li class="ex" data-ex="${h(x.t)}"><i></i><span>${h(x.t)}</span></li>`).join("")}</ul>`:""}
-    <form autocomplete="off"><input type="text" enterkeyhint="send" placeholder="${L("Or type: open Vita money","أو اكتب: افتح فلوس فيتا")}" aria-label="${L("Command for Shatta","طلب لشطة")}">
-      ${SR?`<button type="button" class="mic" data-sh="mic">${MIC}</button>`:`<button type="submit" class="mic" aria-label="${L("Send","ابعت")}">${SEND}</button>`}</form>`;
-  panel.querySelector('[data-sh="x"]').onclick=close;
-  panel.querySelector('[data-sh="mute"]').onclick=()=>{ muted=!muted; lsSet("shattaMute",muted); if(muted) safe(()=>speechSynthesis.cancel()); paint(); };
-  panel.querySelector('[data-sh="lang"]').onclick=()=>{ stopListen(); const nl=isAr()?"en":"ar"; if(typeof window.setLang==="function") window.setLang(nl); else { lsSet("fetraLang",nl); render(); } reply=null; you=""; state("idle"); paintBtn(); };
-  const m=panel.querySelector('[data-sh="mic"]'); if(m) m.onclick=()=>{ if(listening){ stopListen(); state("idle"); } else { awaitingCmd=false; listen(); } };
-  const o=panel.querySelector('[data-sh="open"]'); if(o) o.onclick=()=>goTo(r.open);
+    ${!chat.length&&live==null&&panelState!=="listen"?`<ul>${HELP().list.slice(0,4).map(x=>`<li class="ex" data-ex="${h(x.t)}"><i></i><span>${h(x.t)}</span></li>`).join("")}</ul>`:""}
+    <form autocomplete="off"><input type="text" enterkeyhint="send" placeholder="${micBlocked||!SR?L("Type or dictate…","اكتب أو املي بصوتك…"):L("Or type here…","أو اكتب هنا…")}" aria-label="${L("Message for Shatta","رسالة لشطة")}">
+      <button type="submit" class="mic sendb" aria-label="${L("Send","ابعت")}">${SEND}</button>
+      ${SR?`<button type="button" class="mic" data-sh="mic">${ctl?STOP:MIC}</button>`:""}</form>`;
+  const q=s_=>panel.querySelector(s_), on=(s_,f)=>{ const e=q(s_); if(e) e.onclick=f; };
+  if(draft) q("input").value=draft;
+  on('[data-sh="x"]',close);
+  on('[data-sh="new"]',()=>{ if(ctl) ctl.abort(); hush(); chat=[]; live=null; you=""; state("idle"); });
+  on('[data-sh="retry"]',()=>{ micBlocked=false; lsSet("shattaNoMic",false); listen(); });
+  on('[data-sh="mute"]',()=>{ muted=!muted; lsSet("shattaMute",muted); if(muted) hush(); paint(); });
+  on('[data-sh="lang"]',()=>{ stopListen(); const nl=isAr()?"en":"ar"; if(typeof window.setLang==="function") window.setLang(nl); else { lsSet("fetraLang",nl); render(); } you=""; state("idle"); paintBtn(); });
+  on('[data-sh="mic"]',()=>{ if(ctl){ ctl.abort(); return; } if(listening){ stopListen(); state("idle"); } else { awaitingCmd=false; hush(); listen(); } });
+  on('[data-sh="open"]',e=>{ const t=chat[+e.currentTarget.dataset.ti]; if(t&&t.open) goTo(t.open); });
   panel.querySelectorAll("[data-ex]").forEach(li=>li.onclick=()=>handle(li.dataset.ex,"tap"));
-  panel.querySelectorAll("li[data-li]").forEach(li=>li.onclick=()=>{ const x=r.list[+li.dataset.li]; if(x.ex) handle(x.t,"tap"); else if(x.go) goTo({tab:x.go}); });
-  const f=panel.querySelector("form"); f.onsubmit=e=>{ e.preventDefault(); const v=f.querySelector("input").value.trim(); if(v) handle(v,"typed"); };
+  panel.querySelectorAll("li[data-li]").forEach(li=>li.onclick=()=>{ const [i,j]=li.dataset.li.split("|").map(Number), x=((chat[i]||{}).list||[])[j]; if(!x) return; if(x.ex) handle(x.t,"tap"); else if(x.go) goTo({tab:x.go}); });
+  const f=q("form"); f.onsubmit=e=>{ e.preventDefault(); const v=f.querySelector("input").value.trim(); if(v){ f.querySelector("input").value=""; handle(v,"typed"); } };
+  const lg=q(".sh-log"); if(lg) lg.scrollTop=lg.scrollHeight;
   paintBtn();
 }
+function paintLive(){ const e=panel.querySelector(".sh-live"); if(e&&live) e.textContent=live; else paint(); const lg=panel.querySelector(".sh-log"); if(lg) lg.scrollTop=lg.scrollHeight; }
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&!panel.hidden) close(); });
-document.addEventListener("pointerdown",e=>{ if(!panel.hidden&&!panel.contains(e.target)&&!btn.contains(e.target)&&!listening&&panelState!=="think") close(); });
+document.addEventListener("pointerdown",e=>{ if(!panel.hidden&&!panel.contains(e.target)&&!btn.contains(e.target)&&!listening&&panelState!=="think"&&!ctl&&!chat.length) close(); });
+
+/* ---- Claude, as one conversation, with four page tools ---- */
+const COMPANY = {type:"string",enum:["all","TF","TV","FF"],description:"all = Fetra Group, TF = Fetra Terra (crops), TV = Fetra Vita (livestock), FF = Fetra Familia (money & family)"};
+const TOOLS = [
+  {name:"open_page", description:"Show T a company, step or page in the app. Use when T asks to open, show, go to or see something. Returns where the app is now.",
+   inputSchema:{type:"object",properties:{company:COMPANY,page:{type:"string",description:"a page id from the app's page list, e.g. c-banana, cash, todo"},step:{type:"string",enum:["today","money","prod","future","inbox"]}}},
+   execute:x=>{ const g={f:["all","TF","TV","FF"].includes(x.company)?x.company:undefined, tab:x.page&&tabExists(String(x.page))?String(x.page):null, step:STEPS.some(s=>s.k===x.step)?x.step:null};
+     if(x.page&&!g.tab) throw new Error("No page "+x.page);
+     goTo(g); lastOpen=g; return "Now showing "+placeLine(g); }},
+  {name:"add_todo", description:"Add a to-do to the app's list. Every to-do needs a priority colour: high = red (urgent, today, animals or crops at risk), med = amber (soon, this week), low = green (routine). Returns what was saved.",
+   inputSchema:{type:"object",properties:{title:{type:"string",description:"short, in T's words"},priority:{type:"string",enum:["high","med","low"]},company:COMPANY},required:["title","priority"]},
+   execute:async x=>{ const r=await addTodo(String(x.title||""),String(x.priority||""),["TF","TV","FF"].includes(x.company)?x.company:null); if(r.bad) throw new Error(r.say); if(r.list) lastList=r.list; return r.say; }},
+  {name:"farm_numbers", description:"Read live numbers from the app: weather (today and tomorrow at the farm), urgent (open alerts), todos (open to-dos), sales (banana sales this month), herd (cattle head and weight), cash (lowest cash ahead), baligh (owed to Baligh).",
+   inputSchema:{type:"object",properties:{topic:{type:"string",enum:["weather","weather_tomorrow","urgent","todos","sales","herd","cash","baligh"]}},required:["topic"]},
+   execute:x=>{ const F={weather:()=>sayWeather(""),weather_tomorrow:()=>sayWeather("tomorrow"),urgent:sayUrgent,todos:sayTodos,sales:saySales,herd:sayHerd,cash:sayCash,baligh:sayBaligh}[x.topic];
+     if(!F) throw new Error("Unknown topic"); const r=F(); if(r.list&&r.list.length) lastList=r.list;
+     return r.say+(r.list&&r.list.length?"\n"+r.list.map(i=>"- "+i.t+(i.s?" ("+i.s+")":"")).join("\n"):""); }},
+  {name:"read_screen", description:"Read the text of the page T is looking at right now (tables, numbers, notes). Use for questions about 'this page' or anything not in the snapshot.",
+   execute:()=>{ const m=document.getElementById("main"); return "Page: "+tabLabel(current)+" ("+coName(farm)+")\n"+(m?m.innerText.replace(/\n{3,}/g,"\n\n").slice(0,7000):""); }}
+];
+let lastOpen=null, lastList=null;
+const RULES = () => `You are Shatta, the voice assistant inside T's Fetra farm app. T talks to you out loud, the way they talk to Claude, and hears your answer read aloud.
+How to answer:
+- Talk like a warm, sharp colleague who has managed modern Egyptian farms for 30 years (bananas, field crops, Arabawi cattle, organic and conventional certification). Give real answers and opinions, not just navigation.
+- Answer in the language T used. If T speaks Arabic, answer in Egyptian Arabic.
+- It is SPOKEN: usually 1 to 3 short sentences, plain words, no lists, no markdown, no symbols, money as "478 thousand pounds". Longer only if T asks for detail.
+- Use the tools: open_page when T wants to see something (and when showing it helps), add_todo when T asks to note or remember something (pick the colour carefully), farm_numbers and read_screen for facts. Never invent numbers: use the snapshot or a tool.
+- If you didn't catch what T said, ask briefly.
+The app right now:
+${snapshot()}`;
+async function converse(text){
+  const s=await sampler(); if(!s) return false;
+  chat.push({role:"user",content:text}); live=""; you=""; lastOpen=null; lastList=null; state("think");
+  ctl=new AbortController(); const my=ctl; let spoken=0, got="";
+  const turns=[{role:"user",content:RULES()},...chat.filter(t=>!t.local).slice(-KEEP).map(t=>({role:t.role,content:t.content}))];
+  const flush = all => { const rest=got.slice(spoken); let m=all?rest.length:0; if(!all){ const re=/[.!?؟…](?=\s)|\n/g; let x; while((x=re.exec(rest))) m=x.index+1; }
+    if(m>0){ queueSay(rest.slice(0,m)); spoken+=m; } };
+  try{
+    const r=await s(turns,{modelTier:"quick",signal:my.signal,tools:TOOLS,onText:({text:t})=>{ got=t; live=t.replace(/[*#`]/g,""); paintLive(); flush(false); }});
+    got=r.text; flush(true);
+    chat.push({role:"assistant",content:r.text.replace(/[*#`]/g,"").trim(),open:lastOpen,list:lastList});
+  }catch(e){
+    const code=e&&e.code;
+    if(code==="not_granted"||code==="tools_unavailable"||code==="unavailable"){ chat.pop(); live=null; ctl=null; noClaude=true; return false; }
+    const kept=(e&&e.text||got||"").trim();
+    const msg = code==="cancelled" ? "" : code==="rate_limited" ? L("I need a short break, ask me again in a minute.","محتاج استراحة صغيرة، اسألني تاني بعد دقيقة.") : L("Sorry, I couldn't reach Claude just now.","آسف، مش قادر أوصل لكلود دلوقتي.");
+    if(kept) chat.push({role:"assistant",content:kept,open:lastOpen,list:lastList});
+    if(msg){ chat.push({role:"assistant",content:msg,bad:true,local:true}); hush(); queueSay(msg); }
+    if(code==="cancelled") hush();
+  }
+  live=null; if(ctl===my) ctl=null; state("done");
+  /* a back-and-forth: once the answer has been said, listen for the next thing */
+  whenIdle(()=>{ if(!panel.hidden&&!ctl&&!listening&&!micBlocked&&SR&&chat.length&&!chat[chat.length-1].bad) listen(true); });
+  return true;
+}
 
 async function handle(text, how){
-  stopListen(); you=text; const p=parse(text);
-  if(p.wake){ awaitingCmd=true; reply=null; state("listen"); speak(L("Yes?","أيوه؟"),()=>{ if(!panel.hidden) listen(); }); return; }
+  stopListen(); hush(); if(ctl) ctl.abort(); you=text; const p=parse(text);
+  if(p.wake){ awaitingCmd=true; state("listen"); speak(L("Yes?","أيوه؟"),()=>{ if(!panel.hidden) listen(); }); return; }
   awaitingCmd=false;
-  if(p.close){ reply={say:L("Okay.","تمام.")}; paint(); speak(reply.say); setTimeout(close,900); return; }
-  if(p.lang){ if(typeof window.setLang==="function") window.setLang(p.lang); reply={say:L("Okay, English from now on.","تمام، هتكلم عربي من دلوقتي.")}; state("done"); speak(reply.say); return; }
+  const sayLocal = r => { chat.push({role:"user",content:text,local:true},{role:"assistant",content:r.say,list:r.list,open:r.open,bad:r.bad,local:true}); you=""; state("done"); speak(r.say); };
+  if(p.close){ sayLocal({say:L("Okay, talk soon.","تمام، نتكلم بعدين.")}); setTimeout(close,1200); return; }
+  if(p.lang){ if(typeof window.setLang==="function") window.setLang(p.lang); sayLocal({say:L("Okay, English from now on.","تمام، هتكلم عربي من دلوقتي.")}); return; }
+  const body=String(text).replace(/^[^\p{L}]*(?:(?:hey|hi|ok|okay|يا)\s+)?(?:shatta|shata|shatter|shutta|shotta|chatta|شطة|شطه|شطا|شتا|شته)[\s,،.!:]*/iu,"").trim()||text;
+  if(!noClaude && await converse(body)) return;
+  /* no Claude here: the built-in commands */
   let r=null;
   if(p.todo!=null){ state("think"); r=await addTodo(p.todo,p.pri); }
   else if(p.run){ r=p.run(); if(r&&r.open) goTo(r.open); }
   else if(p.go){ goTo(p.go); r={say:placeLine(p.go)}; }
-  else if(p.ai){
-    state("think"); const a=await askClaude(p.ai);
-    if(a&&typeof a==="object"){
-      if(a.todo&&a.todo.title){ r=await addTodo(a.todo.title,a.todo.pri,a.todo.farm); }
-      else { const g={f:["all","TF","TV","FF"].includes(a.farm)?a.farm:undefined, tab:a.tab&&tabExists(a.tab)?a.tab:null, step:STEPS.some(s=>s.k===a.step)?a.step:null};
-        if(g.tab||g.step||g.f!==undefined) goTo(g); r={say:String(a.say||placeLine(g)).slice(0,400)}; }
-    } else r={say:L("Sorry, I didn't get that. Try: open Vita money, or: what's urgent?","آسف، ما فهمتش. جرب: افتح فلوس فيتا، أو: إيه العاجل؟"), list:HELP().list.slice(0,4)};
-  }
-  reply=r||{say:L("Done.","تم.")}; state("done");
-  const inp=panel.querySelector("input"); if(inp&&how==="typed") inp.value="";
-  speak(reply.say);
+  else r={say:L("Without Claude I only know the built-in commands. Try: open Vita money, or: what's urgent?","من غير كلود أنا أعرف الأوامر الأساسية بس. جرب: افتح فلوس فيتا، أو: إيه العاجل؟"), list:HELP().list.slice(0,4)};
+  sayLocal(r||{say:L("Done.","تم.")});
 }
 paintBtn();
 /* re-label after the language switch re-renders the page */
 const lb=document.getElementById("langBtn"); if(lb) lb.addEventListener("click",()=>setTimeout(()=>{ paintBtn(); if(!panel.hidden) paint(); },0));
-window.fetraShatta = {open:()=>{ open(); }, run:t=>{ if(panel.hidden) open(); return handle(t,"typed"); }, parse, autoPri};
+window.fetraShatta = {open:()=>{ open(); }, run:t=>{ if(panel.hidden) open(); return handle(t,"typed"); }, parse, autoPri, get chat(){ return chat; }};
 })();
