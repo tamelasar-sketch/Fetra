@@ -1,5 +1,16 @@
 [
 {
+"uid": "wheatseed-ask-rg",
+"start": "2026-12-10",
+"days": 1,
+"pri": "med",
+"title": "Wheat heavy seed: ask Royal Green how to adjust the wheat programme for a stand about 3–4 times too thick (tiny Hag Ahmed plot)",
+"note": "Ask Royal Green (Eng. Omar El-Hawary 01118437687) before the first water after planting (24–28 Dec): 1) keep the 14 kg nitrate as it is, not more? 2) bring the potassium sulphate (3rd irrigation) forward to about day 45–50 (17–22 Jan) to stiffen stems? 3) an anti-lodging growth regulator at the start of stem elongation (about day 50–55): yes or no, which product? 4) their product for rust and powdery mildew if spots show. 5) is thinning worth it if the 21 Dec count is over 200 plants in a 50 × 50 cm square? Study on the Wheat page. Priority colour: amber = soon.",
+"ar": "القمح (تقاوي كتير): اسأل رويال جرين يعدّلوا البرنامج إزاي عشان الزرعة أكثف 3–4 مرات من الطبيعي: النترات، سلفات البوتاسيوم بدري، منظم نمو ضد الرقاد، ورشة للصدأ والبياض",
+"when": "Thu 10 Dec 2026",
+"desc": "القمح (تقاوي كتير): اسأل رويال جرين يعدّلوا البرنامج إزاي عشان الزرعة أكثف 3–4 مرات من الطبيعي: النترات، سلفات البوتاسيوم بدري، منظم نمو ضد الرقاد، ورشة للصدأ والبياض\n\nAsk Royal Green (Eng. Omar El-Hawary 01118437687) before the first water after planting (24–28 Dec): 1) keep the 14 kg nitrate as it is, not more? 2) bring the potassium sulphate (3rd irrigation) forward to about day 45–50 (17–22 Jan) to stiffen stems? 3) an anti-lodging growth regulator at the start of stem elongation (about day 50–55): yes or no, which product? 4) their product for rust and powdery mildew if spots show. 5) is thinning worth it if the 21 Dec count is over 200 plants in a 50 × 50 cm square? Study on the Wheat page. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.html"
+},
+{
 "uid": "clovfert-q2",
 "start": "2026-12-18",
 "days": 1,
@@ -38,10 +49,10 @@
 "days": 1,
 "pri": "med",
 "title": "Wheat, tiny Hag Ahmed plot: seed was heavy, count plants in 3 squares of 50 × 50 cm and send photos; watch for lodging, rust and mildew, no extra nitrogen",
-"note": "Because of the heavy seed rate (about 172 kg a feddan). A very thick stand means thin stems, more lodging and more rust and powdery mildew in the humid Delta winter. Count the plants in 3 squares of 50 × 50 cm before the first water and send photos. Do not add nitrogen beyond the programme; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether to lighten the nitrate dose if the stand is very thick. Priority colour: amber = soon.",
+"note": "Because of the heavy seed rate (one 50 kg bag on about 1,000–1,238 m², 170–210 kg a feddan against a normal 50–60). Count the plants in 3 squares of 50 × 50 cm before the first water and send photos. What the count means (study on the Wheat page): about 60 a square = normal rate; 90–150 = thick, manage for standing; 160–210 = what the study expects from this seed; over 200 = very thick, ask Royal Green about thinning the thickest patches. Watch for lodging, rust and powdery mildew. Do not add nitrogen beyond the programme; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether to change the nitrate dose. Priority colour: amber = soon.",
 "ar": "القمح (القطعة الصغيرة جدًا): التقاوي كانت كتير. عد النباتات في 3 مربعات 50×50 سم وصورها وابعتها لكلود. راقب الرقاد والصدأ والبياض الدقيقي، ومتزودش آزوت عن البرنامج",
 "when": "Mon 21 Dec 2026",
-"desc": "القمح (القطعة الصغيرة جدًا): التقاوي كانت كتير. عد النباتات في 3 مربعات 50×50 سم وصورها وابعتها لكلود. راقب الرقاد والصدأ والبياض الدقيقي، ومتزودش آزوت عن البرنامج\n\nBecause of the heavy seed rate (about 172 kg a feddan). A very thick stand means thin stems, more lodging and more rust and powdery mildew in the humid Delta winter. Count the plants in 3 squares of 50 × 50 cm before the first water and send photos. Do not add nitrogen beyond the programme; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether to lighten the nitrate dose if the stand is very thick. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-stand.html"
+"desc": "القمح (القطعة الصغيرة جدًا): التقاوي كانت كتير. عد النباتات في 3 مربعات 50×50 سم وصورها وابعتها لكلود. راقب الرقاد والصدأ والبياض الدقيقي، ومتزودش آزوت عن البرنامج\n\nBecause of the heavy seed rate (one 50 kg bag on about 1,000–1,238 m², 170–210 kg a feddan against a normal 50–60). Count the plants in 3 squares of 50 × 50 cm before the first water and send photos. What the count means (study on the Wheat page): about 60 a square = normal rate; 90–150 = thick, manage for standing; 160–210 = what the study expects from this seed; over 200 = very thick, ask Royal Green about thinning the thickest patches. Watch for lodging, rust and powdery mildew. Do not add nitrogen beyond the programme; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether to change the nitrate dose. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-stand.html"
 },
 {
 "uid": "potirr-remind",
@@ -176,6 +187,17 @@
 "desc": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): الحشة 2، وبعدها جركن نوفابلس (10 لتر للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an estimate; move it to the real cut. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c2.html"
 },
 {
+"uid": "wheatseed-tillers",
+"start": "2027-01-07",
+"days": 1,
+"pri": "low",
+"title": "Wheat heavy seed: day 35 check, count side shoots (tillers) on 10 plants and note the leaf colour; send photos",
+"note": "Normal-rate wheat has 2–4 side shoots a plant by now; a very thick stand often has 0–1. Pale yellow-green leaves mean nitrogen is short for so many plants: ask Royal Green before adding any (more nitrogen = more lodging). Study on the Wheat page. Priority colour: green = later.",
+"ar": "القمح (تقاوي كتير): يوم 35، عد الخلفات (الفروع الجانبية) في 10 نباتات وبص على لون الورق وصوّر",
+"when": "Thu 07 Jan 2027",
+"desc": "القمح (تقاوي كتير): يوم 35، عد الخلفات (الفروع الجانبية) في 10 نباتات وبص على لون الورق وصوّر\n\nNormal-rate wheat has 2–4 side shoots a plant by now; a very thick stand often has 0–1. Pale yellow-green leaves mean nitrogen is short for so many plants: ask Royal Green before adding any (more nitrogen = more lodging). Study on the Wheat page. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-tillers.html"
+},
+{
 "uid": "wheatfert-micro",
 "start": "2027-01-12",
 "days": 1,
@@ -240,6 +262,28 @@
 "ar": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): كمّل نوفاكيو كل 15 يوم لحد مايو",
 "when": "Sun 17 Jan 2027",
 "desc": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): كمّل نوفاكيو كل 15 يوم لحد مايو\n\nNext sprays: 17 Jan, 1 Feb, 16 Feb, 3 Mar, 18 Mar, 2 Apr. 5.4 L each for 1.64 fd. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert2-qrest.html"
+},
+{
+"uid": "wheatseed-scout",
+"start": "2027-01-17",
+"days": 1,
+"pri": "low",
+"title": "Wheat heavy seed: start a weekly check for rust and powdery mildew (spray only when the first spots show)",
+"note": "A thick stand keeps the leaves wet and shaded, which suits yellow rust (cool damp weather, Jan–Feb in the Delta) and powdery mildew. Each week walk the plot in a W, look at 20 plants: yellow or orange powder in stripes or spots = rust; white flour-like patches = mildew. First spots: photo to Claude and Royal Green, spray their product. Until about day 120. Priority colour: green = later.",
+"ar": "القمح (تقاوي كتير): ابدأ كشف أسبوعي على الصدأ والبياض الدقيقي، والرش بس لما أول بقع تظهر",
+"when": "Sun 17 Jan 2027",
+"desc": "القمح (تقاوي كتير): ابدأ كشف أسبوعي على الصدأ والبياض الدقيقي، والرش بس لما أول بقع تظهر\n\nA thick stand keeps the leaves wet and shaded, which suits yellow rust (cool damp weather, Jan–Feb in the Delta) and powdery mildew. Each week walk the plot in a W, look at 20 plants: yellow or orange powder in stripes or spots = rust; white flour-like patches = mildew. First spots: photo to Claude and Royal Green, spray their product. Until about day 120. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-scout.html"
+},
+{
+"uid": "wheatseed-lodging",
+"start": "2027-01-24",
+"days": 1,
+"pri": "low",
+"title": "Wheat heavy seed: day 52, anti-lodging decision at the start of stem elongation (first knot felt at the base of the stem); spray only if Royal Green agrees",
+"note": "Squeeze the base of 5 main stems: a hard knot 1–2 cm above the soil = stem elongation has started; the window for a stem-strengthening spray is about 1–2 weeks. Thin stems that lean at this stage point to lodging later. Potassium sulphate and the calcium + boron spray (1 Feb) also help the stems. Priority colour: green = later.",
+"ar": "القمح (تقاوي كتير): يوم 52، قرار منع الرقاد أول ما الساق يبدأ يطول (أول عقدة تتحس تحت)؛ الرش بس لو رويال جرين وافقوا",
+"when": "Sun 24 Jan 2027",
+"desc": "القمح (تقاوي كتير): يوم 52، قرار منع الرقاد أول ما الساق يبدأ يطول (أول عقدة تتحس تحت)؛ الرش بس لو رويال جرين وافقوا\n\nSqueeze the base of 5 main stems: a hard knot 1–2 cm above the soil = stem elongation has started; the window for a stem-strengthening spray is about 1–2 weeks. Thin stems that lean at this stage point to lodging later. Potassium sulphate and the calcium + boron spray (1 Feb) also help the stems. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-lodging.html"
 },
 {
 "uid": "potfert-f55",
@@ -383,6 +427,17 @@
 "ar": "القمح رشة نوفاكيو المركزة عند 80 يوم",
 "when": "Sun 21 Feb 2027",
 "desc": "القمح رشة نوفاكيو المركزة عند 80 يوم\n\nWeather and crop permitting. Nova Plus / Nova Q never mixed with any other fertiliser. Royal Green wheat programme, flood irrigation (Wheat page). Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html"
+},
+{
+"uid": "wheatseed-wind",
+"start": "2027-02-21",
+"days": 1,
+"pri": "low",
+"title": "Wheat heavy seed: from day 80 to harvest, check the wind forecast before every irrigation; don't water before a windy day",
+"note": "Most lodging happens when wet soil and a heavy, thin-stemmed crop meet a strong wind (spring khamasin). Water lightly, on calm days, and not in the 2 days before a forecast wind above about 30 km/h. The rain watch in the app shows the week ahead. Priority colour: green = later.",
+"ar": "القمح (تقاوي كتير): من يوم 80 لحد الحصاد، بص على توقع الهوا قبل كل رية؛ متسقيش قبل يوم فيه هوا شديد",
+"when": "Sun 21 Feb 2027",
+"desc": "القمح (تقاوي كتير): من يوم 80 لحد الحصاد، بص على توقع الهوا قبل كل رية؛ متسقيش قبل يوم فيه هوا شديد\n\nMost lodging happens when wet soil and a heavy, thin-stemmed crop meet a strong wind (spring khamasin). Water lightly, on calm days, and not in the 2 days before a forecast wind above about 30 km/h. The rain watch in the app shows the week ahead. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-wind.html"
 },
 {
 "uid": "potfert-w5",
@@ -570,6 +625,17 @@
 "ar": "البرسيم الحشة 5: جركن نوفابلس (10 لتر للفدان) مع الرية بعد الحشة",
 "when": "Wed 05 May 2027",
 "desc": "البرسيم الحشة 5: جركن نوفابلس (10 لتر للفدان) مع الرية بعد الحشة\n\nAbout 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 days after sowing, then every 3–5 weeks); move it to the real cut. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert-c5.html"
+},
+{
+"uid": "wheatseed-harvest",
+"start": "2027-05-07",
+"days": 1,
+"pri": "low",
+"title": "Wheat heavy seed: at harvest cut 3 squares of 1 m², count ears, weigh the grain and note any lodging; compare with normal-rate wheat (about 21 ardab a feddan)",
+"note": "Grams of grain in 1 m² × 4.2 = kg a feddan; ÷ 150 = ardab a feddan. The study expects 19–21 ardab a feddan if the crop stands, 13–16 if it lodges; normal-rate wheat about 21. Also weigh 1,000 grains (normal about 45 g). This closes the study. Priority colour: green = later.",
+"ar": "القمح (تقاوي كتير): وقت الحصاد احصد 3 مربعات متر في متر، عد السنابل ووزن الحب، واكتب لو فيه رقاد؛ قارن بالقمح العادي (حوالي 21 أردب للفدان)",
+"when": "Fri 07 May 2027",
+"desc": "القمح (تقاوي كتير): وقت الحصاد احصد 3 مربعات متر في متر، عد السنابل ووزن الحب، واكتب لو فيه رقاد؛ قارن بالقمح العادي (حوالي 21 أردب للفدان)\n\nGrams of grain in 1 m² × 4.2 = kg a feddan; ÷ 150 = ardab a feddan. The study expects 19–21 ardab a feddan if the crop stands, 13–16 if it lodges; normal-rate wheat about 21. Also weigh 1,000 grains (normal about 45 g). This closes the study. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-harvest.html"
 },
 {
 "uid": "clovfert-q12",
