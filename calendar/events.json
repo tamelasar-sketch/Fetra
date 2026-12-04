@@ -1,5 +1,16 @@
 [
 {
+"uid": "compost-visit",
+"start": "2026-12-06",
+"days": 1,
+"pri": "high",
+"title": "Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits and builds the first compost pile. Rain forecast (~57%): cover the pile with plastic once built",
+"note": "T, 4 Dec. Eng. Omar El-Hawary, Royal Green technical support manager (01118437687 / 01070715731). Rain is forecast Sun 6 Dec (about 57%, showers around midday to evening), so have plastic sheets and sandbags ready and cover the pile as soon as it is built. Write down with Eng. Omar: size of the pile, what went in (manure loads, straw, sulphur, super, Nova Plus) and the date, so the turning dates can follow. If this is the fasolia compost pile (Dr Salem plan, due 15 Dec), tick that one too. Priority colour: red = now.",
+"ar": "الأحد 6 ديسمبر: زيارة م. عمر الهواري (رويال جرين) وعمل أول مكمورة كمبوست. المطر متوقع الأحد (حوالي 57%)، فغطي الكومة بمشمع بعد ما تتعمل",
+"when": "Sun 06 Dec 2026",
+"desc": "الأحد 6 ديسمبر: زيارة م. عمر الهواري (رويال جرين) وعمل أول مكمورة كمبوست. المطر متوقع الأحد (حوالي 57%)، فغطي الكومة بمشمع بعد ما تتعمل\n\nT, 4 Dec. Eng. Omar El-Hawary, Royal Green technical support manager (01118437687 / 01070715731). Rain is forecast Sun 6 Dec (about 57%, showers around midday to evening), so have plastic sheets and sandbags ready and cover the pile as soon as it is built. Write down with Eng. Omar: size of the pile, what went in (manure loads, straw, sulphur, super, Nova Plus) and the date, so the turning dates can follow. If this is the fasolia compost pile (Dr Salem plan, due 15 Dec), tick that one too. Priority colour: red = now.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-visit.html"
+},
+{
 "uid": "clovfert-q2",
 "start": "2026-12-18",
 "days": 1,
@@ -42,6 +53,17 @@
 "ar": "القمح (القطعة الصغيرة جدًا): التقاوي كانت كتير. عد النباتات في 3 مربعات 50×50 سم وصورها وابعتها لكلود. راقب الرقاد والصدأ والبياض الدقيقي، ومتزودش آزوت عن البرنامج",
 "when": "Mon 21 Dec 2026",
 "desc": "القمح (القطعة الصغيرة جدًا): التقاوي كانت كتير. عد النباتات في 3 مربعات 50×50 سم وصورها وابعتها لكلود. راقب الرقاد والصدأ والبياض الدقيقي، ومتزودش آزوت عن البرنامج\n\nBecause of the heavy seed rate (about 172 kg a feddan). A very thick stand means thin stems, more lodging and more rust and powdery mildew in the humid Delta winter. Count the plants in 3 squares of 50 × 50 cm before the first water and send photos. Do not add nitrogen beyond the programme; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether to lighten the nitrate dose if the stand is very thick. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-stand.html"
+},
+{
+"uid": "compost-turn-1",
+"start": "2026-12-21",
+"days": 1,
+"pri": "med",
+"title": "Turn the compost pile with the loader and cover it back (turn 1 of 6, Mon 21 Dec)",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 1 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: amber = soon.",
+"ar": "قلب كومة الكمبوست رقم 1 باللودر وغطيها تاني بالمشمع",
+"when": "Mon 21 Dec 2026",
+"desc": "قلب كومة الكمبوست رقم 1 باللودر وغطيها تاني بالمشمع\n\nEvery 15 days after the pile was built on 6 Dec (turn 1 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-1.html"
 },
 {
 "uid": "potirr-remind",
@@ -165,6 +187,17 @@
 "desc": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): رشة نوفاكيو 6، 3.3 لتر للفدان على 200 لتر مية\n\nAbout 5.4 L for 1.64 fd. Every 15 days; if it falls in the week before a cut, spray just after the cut. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert2-q6.html"
 },
 {
+"uid": "compost-turn-2",
+"start": "2027-01-05",
+"days": 1,
+"pri": "low",
+"title": "Turn the compost pile with the loader and cover it back (turn 2 of 6, Tue 05 Jan)",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 2 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.",
+"ar": "قلب كومة الكمبوست رقم 2 باللودر وغطيها تاني بالمشمع",
+"when": "Tue 05 Jan 2027",
+"desc": "قلب كومة الكمبوست رقم 2 باللودر وغطيها تاني بالمشمع\n\nEvery 15 days after the pile was built on 6 Dec (turn 2 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-2.html"
+},
+{
 "uid": "clovfert2-c2",
 "start": "2027-01-07",
 "days": 1,
@@ -240,6 +273,17 @@
 "ar": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): كمّل نوفاكيو كل 15 يوم لحد مايو",
 "when": "Sun 17 Jan 2027",
 "desc": "البرسيم الحاج أحمد القطعة الصغيرة (TF-H2): كمّل نوفاكيو كل 15 يوم لحد مايو\n\nNext sprays: 17 Jan, 1 Feb, 16 Feb, 3 Mar, 18 Mar, 2 Apr. 5.4 L each for 1.64 fd. Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert2-qrest.html"
+},
+{
+"uid": "compost-turn-3",
+"start": "2027-01-20",
+"days": 1,
+"pri": "low",
+"title": "Turn the compost pile with the loader and cover it back (turn 3 of 6, Wed 20 Jan)",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 3 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.",
+"ar": "قلب كومة الكمبوست رقم 3 باللودر وغطيها تاني بالمشمع",
+"when": "Wed 20 Jan 2027",
+"desc": "قلب كومة الكمبوست رقم 3 باللودر وغطيها تاني بالمشمع\n\nEvery 15 days after the pile was built on 6 Dec (turn 3 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-3.html"
 },
 {
 "uid": "potfert-f55",
@@ -319,6 +363,17 @@
 "desc": "رش ورقي للبطاطس (رويال جرين)، للفدان. عمر 65 يوم: 500 جرام حديد + 750 جرام زنك + 500 جرام منجنيز (ناحية الأبراج 4 فبراير، ناحية المبنى 5 فبراير)\n\nConventional feddan. Organic trial gets only the Nova Q part (bio option), nothing else. Not just before rain. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfert-f65.html"
 },
 {
+"uid": "compost-turn-4",
+"start": "2027-02-04",
+"days": 1,
+"pri": "low",
+"title": "Turn the compost pile with the loader and cover it back (turn 4 of 6, Thu 04 Feb)",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 4 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.",
+"ar": "قلب كومة الكمبوست رقم 4 باللودر وغطيها تاني بالمشمع",
+"when": "Thu 04 Feb 2027",
+"desc": "قلب كومة الكمبوست رقم 4 باللودر وغطيها تاني بالمشمع\n\nEvery 15 days after the pile was built on 6 Dec (turn 4 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-4.html"
+},
+{
 "uid": "potfert-f70",
 "start": "2027-02-09",
 "days": 2,
@@ -361,6 +416,17 @@
 "ar": "البرسيم رشة نوفاكيو 6: 3.3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدان)",
 "when": "Tue 16 Feb 2027",
 "desc": "البرسيم رشة نوفاكيو 6: 3.3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nRoyal Green clover programme, every 15 days. If it falls in the week before a cut, spray just after the cut.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert-q6.html"
+},
+{
+"uid": "compost-turn-5",
+"start": "2027-02-19",
+"days": 1,
+"pri": "low",
+"title": "Turn the compost pile with the loader and cover it back (turn 5 of 6, Fri 19 Feb)",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 5 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.",
+"ar": "قلب كومة الكمبوست رقم 5 باللودر وغطيها تاني بالمشمع",
+"when": "Fri 19 Feb 2027",
+"desc": "قلب كومة الكمبوست رقم 5 باللودر وغطيها تاني بالمشمع\n\nEvery 15 days after the pile was built on 6 Dec (turn 5 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-5.html"
 },
 {
 "uid": "clovfert-c2",
@@ -438,6 +504,17 @@
 "ar": "البرسيم رشة نوفاكيو 7: 3.3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدان)",
 "when": "Wed 03 Mar 2027",
 "desc": "البرسيم رشة نوفاكيو 7: 3.3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nRoyal Green clover programme, every 15 days. If it falls in the week before a cut, spray just after the cut.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert-q7.html"
+},
+{
+"uid": "compost-turn-6",
+"start": "2027-03-06",
+"days": 1,
+"pri": "low",
+"title": "Turn the compost pile with the loader and cover it back (turn 6 of 6, Sat 06 Mar) and check if it is ready",
+"note": "Every 15 days after the pile was built on 6 Dec (turn 6 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Last planned turn: check if it is ready (dark, earthy smell, no heat in the middle). If not, keep turning every 15 days. Priority colour: green = routine.",
+"ar": "قلب كومة الكمبوست رقم 6 باللودر وغطيها تاني بالمشمع وشوف هل الكمبوست استوى (لون غامق، ريحة تراب، مفيش سخونة)",
+"when": "Sat 06 Mar 2027",
+"desc": "قلب كومة الكمبوست رقم 6 باللودر وغطيها تاني بالمشمع وشوف هل الكمبوست استوى (لون غامق، ريحة تراب، مفيش سخونة)\n\nEvery 15 days after the pile was built on 6 Dec (turn 6 of 6, about 90 days in all). Turn the whole pile with the loader, add water if it is dry inside (a squeezed handful should feel damp, not dripping), then cover it back with the plastic and weigh the edges down. Last planned turn: check if it is ready (dark, earthy smell, no heat in the middle). If not, keep turning every 15 days. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-6.html"
 },
 {
 "uid": "wheatfert-heading",
