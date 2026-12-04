@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Build fetra.ics (iPhone subscription calendar) from the app's to-dos.
+Usage: build_ics.py todos.json out.ics
+todos.json = {"todos/<id>": {...}} (the app's to-do documents).
+Picks the open wheat, potato and clover programme steps (sprays, fertiliser, irrigation)
+dated today or later. Each event gets an alert 3 days before (9 AM) and on the day (8 AM)."""
+import json, sys, re, datetime as dt, hashlib
+
+SRC = {"wheatfert", "potfert", "clovfert", "potbio"}
+KEEP = re.compile(r"irrigat|water|spray|nova|fertil|dose|compost|buy|cut \d|stand|seed", re.I)
+DOT = {"high": "🔴", "med": "🟠", "low": "🟢"}
+CROP = {"wheatfert": "Wheat", "potfert": "Potato", "potbio": "Potato", "clovfert": "Clover"}
+
+def esc(s): return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+def fold(line):
+    b = line.encode("utf-8"); out = []
+    while len(b) > 74:
+        cut = 74
+        while (b[cut] & 0xC0) == 0x80: cut -= 1
+        out.append(b[:cut].decode()); b = b" " + b[cut:]
+    out.append(b.decode()); return "\r\n".join(out)
+def d(s): return dt.date.fromisoformat(s)
+
+def events(todos, today):
+    ev = []
+    for k, t in todos.items():
+        i = k.split("/", 1)[1]
+        if t.get("done") or t.get("src") not in SRC or not t.get("due"): continue
+        if re.search(r"confirm", t["title"], re.I) or (not KEEP.search(t["title"]) and t.get("kind") != "Buy"): continue
+        if t.get("kind") == "Buy" and d(t["due"]) < today: continue
+        if i == "clovfert-qrest":   # expand "every 15 days" into single sprays
+            for n, day in enumerate(["2027-02-01","2027-02-16","2027-03-03","2027-03-18","2027-04-02","2027-04-17","2027-05-02","2027-05-17"], 5):
+                ev.append(dict(uid=f"{i}-{n}", start=day, days=1, pri="low",
+                    title=f"Clover Nova Q spray {n}: 3.3 L a feddan in 200 L water (6.3 L for 1.9 fd)",
+                    desc="Royal Green clover programme, every 15 days. If it falls in the week before a cut, spray just after the cut.\n" + t.get("ar", "")))
+            continue
+        if d(t["due"]) < today: continue
+        days = 2 if re.search(r"towers side .* building side", t["title"]) else 1
+        ev.append(dict(uid=i, start=t["due"], days=days, pri=t.get("pri", "med"), title=t["title"],
+                       desc=(t.get("note", "") + "\n\n" + t.get("ar", "")).strip()))
+    return ev
+
+def extra():
+    """Windows that T asked for (4 Dec) on top of the to-dos."""
+    return [
+        dict(uid="win-wheat-water1", start="2026-12-24", days=5, pri="high",
+             title="Wheat first-water window (day 21–25), tiny Hag Ahmed plot: irrigate by Mon 28 Dec at the latest",
+             desc="Planted 3 Dec. T: first water 21–25 days at the most. Nova Plus 6 L + 14 kg nitrate go with it.\nالقمح: أول رية بين يوم 21 و25 (24–28 ديسمبر)، مش بعد 28"),
+        dict(uid="win-pot-water1-towers", start="2026-12-26", days=6, pri="high",
+             title="Potato first-watering window, towers side (day 25–30): 26–31 Dec",
+             desc="Planted Tue 1 Dec. T: first watering 25–30 days after planting. Fertiliser plan: 31 Dec.\nالبطاطس ناحية الأبراج: أول رية بين 26 و31 ديسمبر"),
+        dict(uid="win-pot-water1-building", start="2026-12-27", days=6, pri="high",
+             title="Potato first-watering window, building side incl. organic trial (day 25–30): 27 Dec–1 Jan",
+             desc="Planted Wed 2 Dec. Organic trial: water only, no chemical. Fertiliser plan on the conventional part: 1 Jan.\nالبطاطس ناحية المبنى: أول رية بين 27 ديسمبر و1 يناير"),
+    ]
+
+def build(todos, today):
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Fetra//Farm calendar//EN", "CALSCALE:GREGORIAN",
+         "METHOD:PUBLISH", "X-WR-CALNAME:Fetra", "X-WR-TIMEZONE:Africa/Cairo", "X-APPLE-CALENDAR-COLOR:#2E7D32",
+         "X-WR-CALDESC:Fetra farm: sprays\\, fertiliser and irrigation (wheat\\, potato\\, clover)",
+         "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"]
+    for e in sorted(events(todos, today) + extra(), key=lambda e: e["start"]):
+        s = d(e["start"]); end = s + dt.timedelta(days=e["days"])
+        title = f'{DOT.get(e["pri"], "🟠")} {e["title"]}'
+        L += ["BEGIN:VEVENT", f'UID:fetra-{e["uid"]}@fetra.farm', f"DTSTAMP:{stamp}",
+              f"DTSTART;VALUE=DATE:{s:%Y%m%d}", f"DTEND;VALUE=DATE:{end:%Y%m%d}",
+              "SUMMARY:" + esc(title), "DESCRIPTION:" + esc(e["desc"]), "TRANSP:TRANSPARENT",
+              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc("In 3 days: " + e["title"]), "TRIGGER:-P2DT15H", "END:VALARM",
+              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc("Today: " + e["title"]), "TRIGGER:PT8H", "END:VALARM",
+              "END:VEVENT"]
+    L.append("END:VCALENDAR")
+    return "\r\n".join(fold(x) for x in L) + "\r\n"
+
+if __name__ == "__main__":
+    todos = json.load(open(sys.argv[1], encoding="utf-8"))
+    today = dt.date.fromisoformat(sys.argv[3]) if len(sys.argv) > 3 else dt.date.today()
+    open(sys.argv[2], "w", encoding="utf-8", newline="").write(build(todos, today))

@@ -1,0 +1,1463 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fetra//Farm calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fetra
+X-WR-TIMEZONE:Africa/Cairo
+X-APPLE-CALENDAR-COLOR:#2E7D32
+X-WR-CALDESC:Fetra farm: sprays\, fertiliser and irrigation (wheat\, potat
+ o\, clover)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fetra-clovfert-q2@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟠 Clover Nova Q spray 2: 3.3 L a feddan in 200 L water
+DESCRIPTION:About 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. I
+ f a spray falls in the week before a cut\, give it just after the cut ins
+ tead. Priority colour: amber = soon.\n\nالبرسيم رشة نوفاك
+ يو 2: 3.3 لتر للفدان على 200 لتر مية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 2: 3.3 L a feddan in 200 L wate
+ r
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 2: 3.3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-q5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟠 Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5\, 3.3 L a
+  feddan in 200 L water
+DESCRIPTION:About 5.4 L for 1.64 fd. Every 15 days\; if it falls in the we
+ ek before a cut\, spray just after the cut. Priority colour: amber = soon
+ .\n\nالبرسيم الحاج أحمد القطعة الصغيرة (TF-H
+ 2): رشة نوفاكيو 5، 3.3 لتر للفدان على 200 لتر 
+ مية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5
+ \, 3.3 L a feddan in 200 L water
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5\, 3
+ .3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-rg-buy@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🟠 Buy Royal Green's potato items for the 8.3 conventional fedda
+ n before the first watering: 50 Nova Plus\, 84 kg MAP\, 9 magnesium sulph
+ ate 25 kg\, 9 calcium nitrate\, 17 potassium sulphate 25 kg\, chelated Mn
+  57 kg\, Zn 17 kg\, Fe 17 kg\, plus foliar phosphorus 13 kg\, Nova Q 4 sp
+ rays\, calcium-boron 9 L\, potassium nitrate/citrate 17 L\, boron 15% 9 L
+DESCRIPTION:From the Royal Green PDF\, for 10 feddan minus the 1.67 organi
+ c. Baligh's nitrogen and 4 potassium bags are in the other buy to-do. Ask
+  Royal Green for prices and log bills under Potato\, Hag Ahmed. Priority 
+ colour: amber = soon.\n\nاشتري حاجات رويال جرين للب
+ طاطس للـ8.3 فدان الكيماوي قبل أول رية: 50 ج
+ ركن نوفابلس، 84 كيلو ماب، 9 ماغنسيوم 25 كيل
+ و، 9 نترات كالسيوم، 17 سلفات بوتاسيوم 25 كي
+ لو، منجنيز مخلبي 57 كيلو، زنك 17، حديد 17، و
+ فسفور رش 13 كيلو، نوفاكيو 4 رشات، كالسيوم 
+ بورون 9 لتر، نترات/سترات بوتاسيوم 17 لتر، 
+ بورون 15% 9 لتر
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Buy Royal Green's potato items for the 8.3 conventi
+ onal feddan before the first watering: 50 Nova Plus\, 84 kg MAP\, 9 magne
+ sium sulphate 25 kg\, 9 calcium nitrate\, 17 potassium sulphate 25 kg\, c
+ helated Mn 57 kg\, Zn 17 kg\, Fe 17 kg\, plus foliar phosphorus 13 kg\, N
+ ova Q 4 sprays\, calcium-boron 9 L\, potassium nitrate/citrate 17 L\, bor
+ on 15% 9 L
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Buy Royal Green's potato items for the 8.3 conventional
+  feddan before the first watering: 50 Nova Plus\, 84 kg MAP\, 9 magnesium
+  sulphate 25 kg\, 9 calcium nitrate\, 17 potassium sulphate 25 kg\, chela
+ ted Mn 57 kg\, Zn 17 kg\, Fe 17 kg\, plus foliar phosphorus 13 kg\, Nova 
+ Q 4 sprays\, calcium-boron 9 L\, potassium nitrate/citrate 17 L\, boron 1
+ 5% 9 L
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-stand@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 Wheat\, tiny Hag Ahmed plot: seed was heavy\, count plants in
+  3 squares of 50 × 50 cm and send photos\; watch for lodging\, rust and 
+ mildew\, no extra nitrogen
+DESCRIPTION:Because of the heavy seed rate (about 172 kg a feddan). A very
+  thick stand means thin stems\, more lodging and more rust and powdery mi
+ ldew in the humid Delta winter. Count the plants in 3 squares of 50 × 50
+  cm before the first water and send photos. Do not add nitrogen beyond th
+ e programme\; ask Royal Green (Eng. Omar El-Hawary 01118437687) whether t
+ o lighten the nitrate dose if the stand is very thick. Priority colour: a
+ mber = soon.\n\nالقمح (القطعة الصغيرة جدًا): الت
+ قاوي كانت كتير. عد النباتات في 3 مربعات 50
+ ×50 سم وصورها وابعتها لكلود. راقب الرقاد 
+ والصدأ والبياض الدقيقي، ومتزودش آزوت عن
+  البرنامج
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat\, tiny Hag Ahmed plot: seed was heavy\, count
+  plants in 3 squares of 50 × 50 cm and send photos\; watch for lodging\,
+  rust and mildew\, no extra nitrogen
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat\, tiny Hag Ahmed plot: seed was heavy\, count pla
+ nts in 3 squares of 50 × 50 cm and send photos\; watch for lodging\, rus
+ t and mildew\, no extra nitrogen
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potirr-remind@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:🟠 Potatoes: day 21. First watering due at day 25–30: towers s
+ ide 26–31 Dec\, building side 27 Dec–1 Jan
+DESCRIPTION:T\, 4 Dec: reminder at 21 days\, first watering at 25–30 day
+ s. Towers side planted Tue 1 Dec (day 21 = 22 Dec\, window 26–31 Dec)\;
+  building side Wed 2 Dec (day 21 = 23 Dec\, window 27 Dec–1 Jan). Water
+ ing 1 with its fertiliser is set for 31 Dec towers / 1 Jan building (day 
+ 30). Organic trial: water only\, no chemical. Also on the Fetra iPhone ca
+ lendar with alerts 3 days before and on the day. Priority colour: amber =
+  soon.\n\nالبطاطس: يوم 21 من الزراعة. أول رية ل
+ ازم تكون بين يوم 25 و30: ناحية الأبراج 26–31 
+ ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potatoes: day 21. First watering due at day 25–30
+ : towers side 26–31 Dec\, building side 27 Dec–1 Jan
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potatoes: day 21. First watering due at day 25–30: to
+ wers side 26–31 Dec\, building side 27 Dec–1 Jan
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-water-remind@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🟠 Wheat: 3 days to the first water after planting (day 19). Irr
+ igate between 24 and 28 Dec (day 21–25)\, no later than day 25
+DESCRIPTION:T\, 4 Dec: alarm at 19 days\, first water at 21–25 days at t
+ he most. Planted 3 Dec\, so day 19 = Tue 22 Dec and the window is Thu 24 
+ to Mon 28 Dec. The Nova Plus + nitrate dose goes with this water (see the
+  next to-do). Also on the Fetra iPhone calendar with alerts 3 days before
+  and on the day. Priority colour: amber = soon.\n\nالقمح: فاضل 3
+  أيام على أول رية بعد الزراعة (يوم 19). الر
+ ي بين 24 و28 ديسمبر (يوم 21–25)، مش بعد يوم 25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat: 3 days to the first water after planting (da
+ y 19). Irrigate between 24 and 28 Dec (day 21–25)\, no later than day 2
+ 5
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat: 3 days to the first water after planting (day 19
+ ). Irrigate between 24 and 28 Dec (day 21–25)\, no later than day 25
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr2@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🟠 Wheat first water after planting (al-mohayah)\, day 21–25 =
+  Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~60 L water
+  + 14 kg ammonium nitrate
+DESCRIPTION:T\, 4 Dec: first water at 21–25 days at the most (programme 
+ said ~30 days\, moved from 2 Jan). Alarm on day 19 (22 Dec) on the Fetra 
+ iPhone calendar. Nova Plus / Nova Q never mixed with any other fertiliser
+ \; nitrate goes in separately. Heavy seed rate: no extra nitrogen. Royal 
+ Green wheat programme\, flood irrigation (Wheat page). Priority colour: a
+ mber = soon.\n\nالقمح أول رية بعد الزراعة (المح
+ اياة)، يوم 21–25 = من الخميس 24 لحد الاتنين 2
+ 8 ديسمبر، القطعة الصغيرة جدًا: 6 لتر نوفا
+ بلس في حوالي 60 لتر مية + 14 كجم نترات
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat first water after planting (al-mohayah)\, day
+  21–25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~
+ 60 L water + 14 kg ammonium nitrate
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat first water after planting (al-mohayah)\, day 21
+ –25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~60 
+ L water + 14 kg ammonium nitrate
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-wheat-water1@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261229
+SUMMARY:🔴 Wheat first-water window (day 21–25)\, tiny Hag Ahmed plot:
+  irrigate by Mon 28 Dec at the latest
+DESCRIPTION:Planted 3 Dec. T: first water 21–25 days at the most. Nova P
+ lus 6 L + 14 kg nitrate go with it.\nالقمح: أول رية بين ي
+ وم 21 و25 (24–28 ديسمبر)، مش بعد 28
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat first-water window (day 21–25)\, tiny Hag A
+ hmed plot: irrigate by Mon 28 Dec at the latest
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat first-water window (day 21–25)\, tiny Hag Ahmed
+  plot: irrigate by Mon 28 Dec at the latest
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-towers@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:🔴 Potato first-watering window\, towers side (day 25–30): 26
+ –31 Dec
+DESCRIPTION:Planted Tue 1 Dec. T: first watering 25–30 days after planti
+ ng. Fertiliser plan: 31 Dec.\nالبطاطس ناحية الأبراج: 
+ أول رية بين 26 و31 ديسمبر
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato first-watering window\, towers side (day 25
+ –30): 26–31 Dec
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato first-watering window\, towers side (day 25–30
+ ): 26–31 Dec
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-building@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270102
+SUMMARY:🔴 Potato first-watering window\, building side incl. organic tr
+ ial (day 25–30): 27 Dec–1 Jan
+DESCRIPTION:Planted Wed 2 Dec. Organic trial: water only\, no chemical. Fe
+ rtiliser plan on the conventional part: 1 Jan.\nالبطاطس ناحية
+  المبنى: أول رية بين 27 ديسمبر و1 يناير
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato first-watering window\, building side incl. 
+ organic trial (day 25–30): 27 Dec–1 Jan
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato first-watering window\, building side incl. orga
+ nic trial (day 25–30): 27 Dec–1 Jan
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq-start@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🟠 Wheat: start Nova Q foliar sprays\, one every 15 days by grow
+ th stage and weather
+DESCRIPTION:Start day is an estimate (~25 days after planting)\; the progr
+ amme gives none. Focus sprays at 70\, 80\, 90 days have their own to-dos.
+  Nova Plus / Nova Q never mixed with any other fertiliser. Royal Green wh
+ eat programme\, flood irrigation (Wheat page). Priority colour: amber = s
+ oon.\n\nالقمح: بداية رش نوفاكيو، رشة كل 15 يو
+ م حسب مرحلة النمو والجو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat: start Nova Q foliar sprays\, one every 15 da
+ ys by growth stage and weather
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat: start Nova Q foliar sprays\, one every 15 days b
+ y growth stage and weather
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:🟠 Potato foliar spray (Royal Green)\, a feddan. At 90% emergenc
+ e: Nova Q + half a kilo phosphorus (towers side Mon 28 Dec\, building sid
+ e Tue 29 Dec)
+DESCRIPTION:About 4 weeks after planting\; spray when 90% of the plants ar
+ e up\, so check the field first. Conventional feddan. Organic trial gets 
+ only the Nova Q part (bio option)\, nothing else. Not just before rain. P
+ riority colour: amber = soon.\n\nرش ورقي للبطاطس (رويال
+  جرين)، للفدان. عند إنبات 90%: نوفاكيو + نص 
+ كيلو فسفور (ناحية الأبراج 28 ديسمبر، ناحي
+ ة المبنى 29 ديسمبر)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. At 90
+ % emergence: Nova Q + half a kilo phosphorus (towers side Mon 28 Dec\, bu
+ ilding side Tue 29 Dec)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. At 90% em
+ ergence: Nova Q + half a kilo phosphorus (towers side Mon 28 Dec\, buildi
+ ng side Tue 29 Dec)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d2@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟠 Potato watering 1 (first after planting\, about a month): 3 u
+ rea a feddan (Baligh's dose 2) + 2 Nova Plus (towers side Thu 31 Dec\, bu
+ ilding side Fri 1 Jan)
+DESCRIPTION:T\, 4 Dec: first watering at 25–30 days after planting\, so 
+ moved one day to day 30 on each side (was 1 and 2 Jan). Royal Green's PDF
+  has 2 ammonium nitrate here\; Baligh's 3 urea is used instead. Conventio
+ nal feddan only\, never the organic trial. Later waterings stay every ~14
+  days from about 1 Jan. Priority colour: amber = soon.\n\nالرية ال
+ أولى للبطاطس (أول رية بعد الزراعة، حوالي
+  شهر): 3 يوريا للفدان (رشة بليغ التانية) + 2 
+ جركن نوفابلس (ناحية الأبراج 31 ديسمبر، نا
+ حية المبنى 1 يناير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato watering 1 (first after planting\, about a m
+ onth): 3 urea a feddan (Baligh's dose 2) + 2 Nova Plus (towers side Thu 3
+ 1 Dec\, building side Fri 1 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato watering 1 (first after planting\, about a month
+ ): 3 urea a feddan (Baligh's dose 2) + 2 Nova Plus (towers side Thu 31 De
+ c\, building side Fri 1 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q3@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🟢 Clover Nova Q spray 3: 3.3 L a feddan in 200 L water
+DESCRIPTION:About 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. I
+ f a spray falls in the week before a cut\, give it just after the cut ins
+ tead. Priority colour: green = later.\n\nالبرسيم رشة نوفاك
+ يو 3: 3.3 لتر للفدان على 200 لتر مية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 3: 3.3 L a feddan in 200 L wate
+ r
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 3: 3.3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-q6@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6\, 3.3 L a
+  feddan in 200 L water
+DESCRIPTION:About 5.4 L for 1.64 fd. Every 15 days\; if it falls in the we
+ ek before a cut\, spray just after the cut. Priority colour: green = late
+ r.\n\nالبرسيم الحاج أحمد القطعة الصغيرة (TF-
+ H2): رشة نوفاكيو 6، 3.3 لتر للفدان على 200 لتر 
+ مية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6
+ \, 3.3 L a feddan in 200 L water
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6\, 3
+ .3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-c2@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)\, then 1 
+ jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:About 16.4 L for 1.64 fd. Cut date is an estimate\; move it to
+  the real cut. Priority colour: green = later.\n\nالبرسيم الحا
+ ج أحمد القطعة الصغيرة (TF-H2): الحشة 2، وبعد
+ ها جركن نوفابلس (10 لتر للفدان) مع الرية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)
+ \, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)\, t
+ hen 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-micro@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🟢 Wheat micronutrient spray: iron + zinc + manganese
+DESCRIPTION:Day is an estimate (~40 days\, tillering)\; the programme give
+ s none. Not on a Nova Q day. Royal Green wheat programme\, flood irrigati
+ on (Wheat page). Priority colour: green = later.\n\nالقمح رشة ع
+ ناصر صغرى: حديد + زنك + منجنيز
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat micronutrient spray: iron + zinc + manganese
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat micronutrient spray: iron + zinc + manganese
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f45@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 45 days: No
+ va Q + 1 kg phosphorus (towers side Fri 15 Jan\, building side Sat 16 Jan
+ )
+DESCRIPTION:Same day as watering 2: spray a day or two after the water\, n
+ ot the same day. Conventional feddan. Organic trial gets only the Nova Q 
+ part (bio option)\, nothing else. Not just before rain. Priority colour: 
+ green = routine.\n\nرش ورقي للبطاطس (رويال جرين)، 
+ للفدان. عمر 45 يوم: نوفاكيو + كيلو فسفور (ن
+ احية الأبراج 15 يناير، ناحية المبنى 16 ينا
+ ير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 4
+ 5 days: Nova Q + 1 kg phosphorus (towers side Fri 15 Jan\, building side 
+ Sat 16 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 45 da
+ ys: Nova Q + 1 kg phosphorus (towers side Fri 15 Jan\, building side Sat 
+ 16 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d3@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 Potato watering 2: 3 bags urea or nitrate (Baligh's dose 3) +
+  1 Nova Plus + 10 kg MAP + 1 magnesium sulphate 25 kg + 3 kg chelated Mn 
+ + 1 kg Zn + 1 kg Fe a feddan (towers side Fri 15 Jan\, building side Sat 
+ 16 Jan)
+DESCRIPTION:Moved from 9 Jan to the second watering (about 14 days after t
+ he first). Bottom side only for the nitrogen. Conventional feddan only\, 
+ never the organic trial. Dates follow the first watering on about 1 Jan a
+ nd then every ~14 days\; tell Claude if the watering date moves. Priority
+  colour: green = routine.\n\nالرية التانية للبطاطس: 3 
+ شكاير يوريا أو نترات (رشة بليغ التالتة) + 
+ 1 نوفابلس + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 
+ 3 كيلو منجنيز مخلبي + 1 زنك + 1 حديد للفدان (
+ ناحية الأبراج 15 يناير، ناحية المبنى 16 ين
+ اير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato watering 2: 3 bags urea or nitrate (Baligh's
+  dose 3) + 1 Nova Plus + 10 kg MAP + 1 magnesium sulphate 25 kg + 3 kg ch
+ elated Mn + 1 kg Zn + 1 kg Fe a feddan (towers side Fri 15 Jan\, building
+  side Sat 16 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato watering 2: 3 bags urea or nitrate (Baligh's dos
+ e 3) + 1 Nova Plus + 10 kg MAP + 1 magnesium sulphate 25 kg + 3 kg chelat
+ ed Mn + 1 kg Zn + 1 kg Fe a feddan (towers side Fri 15 Jan\, building sid
+ e Sat 16 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c1@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 Clover cut 1 (~17 Jan): give 1 jerrycan Nova Plus (10 L a fed
+ dan) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 1: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 1 (~17 Jan): give 1 jerrycan Nova Plus (
+ 10 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 1 (~17 Jan): give 1 jerrycan Nova Plus (10 L
+  a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q4@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
+DESCRIPTION:About 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. I
+ f a spray falls in the week before a cut\, give it just after the cut ins
+ tead. Priority colour: green = later.\n\nالبرسيم رشة نوفاك
+ يو 4: 3.3 لتر للفدان على 200 لتر مية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 4: 3.3 L a feddan in 200 L wate
+ r
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-qrest@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): keep Nova Q every 15 day
+ s to May
+DESCRIPTION:Next sprays: 17 Jan\, 1 Feb\, 16 Feb\, 3 Mar\, 18 Mar\, 2 Apr.
+  5.4 L each for 1.64 fd. Priority colour: green = later.\n\nالبرسي
+ م الحاج أحمد القطعة الصغيرة (TF-H2): كمّل نو
+ فاكيو كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): keep Nova Q ev
+ ery 15 days to May
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): keep Nova Q every 
+ 15 days to May
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f55@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 55 days: 50
+ 0 g iron + 250 g zinc + 250 g manganese (towers side Mon 25 Jan\, buildin
+ g side Tue 26 Jan)
+DESCRIPTION:Conventional feddan. Organic trial gets only the Nova Q part (
+ bio option)\, nothing else. Not just before rain. Priority colour: green 
+ = routine.\n\nرش ورقي للبطاطس (رويال جرين)، للف
+ دان. عمر 55 يوم: 500 جرام حديد + 250 جرام زنك + 2
+ 50 جرام منجنيز (ناحية الأبراج 25 يناير، نا
+ حية المبنى 26 يناير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 5
+ 5 days: 500 g iron + 250 g zinc + 250 g manganese (towers side Mon 25 Jan
+ \, building side Tue 26 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 55 da
+ ys: 500 g iron + 250 g zinc + 250 g manganese (towers side Mon 25 Jan\, b
+ uilding side Tue 26 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr3@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🟢 Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nova Plus in 
+ ~60 L water + 14 kg potassium sulphate
+DESCRIPTION:Day is an estimate (~25 days after the 2nd)\; the programme gi
+ ves none. Nova Plus / Nova Q never mixed with any other fertiliser. Royal
+  Green wheat programme\, flood irrigation (Wheat page). Priority colour: 
+ green = later.\n\nالقمح الرية التالتة، القطعة ا
+ لصغيرة جدًا: 6 لتر نوفابلس في حوالي 60 لتر 
+ مية + 14 كجم سلفات بوتاسيوم
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nov
+ a Plus in ~60 L water + 14 kg potassium sulphate
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nova Pl
+ us in ~60 L water + 14 kg potassium sulphate
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d4@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:🟢 Potato watering 3: 3 bags urea or nitrate + 4 potassium sulph
+ ate 50 kg (Baligh's dose 4) + 2 Nova Plus + 1 calcium nitrate a feddan (t
+ owers side Fri 29 Jan\, building side Sat 30 Jan)
+DESCRIPTION:Moved from 23 Jan to the third watering. Potassium in a 200 L 
+ barrel each side\, or nano buckets. Calcium nitrate is from Royal Green (
+ Baligh's programme has no calcium). Conventional feddan only\, never the 
+ organic trial. Dates follow the first watering on about 1 Jan and then ev
+ ery ~14 days\; tell Claude if the watering date moves. Priority colour: g
+ reen = routine.\n\nالرية التالتة للبطاطس: 3 شكاير
+  يوريا أو نترات + 4 سلفات بوتاسيوم 50 كيلو (
+ رشة بليغ الرابعة) + 2 نوفابلس + 1 نترات كال
+ سيوم للفدان (ناحية الأبراج 29 يناير، ناحي
+ ة المبنى 30 يناير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato watering 3: 3 bags urea or nitrate + 4 potas
+ sium sulphate 50 kg (Baligh's dose 4) + 2 Nova Plus + 1 calcium nitrate a
+  feddan (towers side Fri 29 Jan\, building side Sat 30 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato watering 3: 3 bags urea or nitrate + 4 potassium
+  sulphate 50 kg (Baligh's dose 4) + 2 Nova Plus + 1 calcium nitrate a fed
+ dan (towers side Fri 29 Jan\, building side Sat 30 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 Clover Nova Q spray 5: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 5: 3.3 L a feddan in 200 L wate
+ r (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 5: 3.3 L a feddan in 200 L water (6
+ .3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-cab@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 Wheat calcium + boron spray
+DESCRIPTION:Day is an estimate (~60 days)\; the programme gives none. Not 
+ on a Nova Q day. Royal Green wheat programme\, flood irrigation (Wheat pa
+ ge). Priority colour: green = later.\n\nالقمح رشة كالسيوم 
+ + بورون
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat calcium + boron spray
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat calcium + boron spray
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-c3@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)\, then 1 
+ jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:About 16.4 L for 1.64 fd. Cut date is an estimate\; move it to
+  the real cut. Priority colour: green = later.\n\nالبرسيم الحا
+ ج أحمد القطعة الصغيرة (TF-H2): الحشة 3، وبعد
+ ها جركن نوفابلس (10 لتر للفدان) مع الرية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)
+ \, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)\, t
+ hen 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f65@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 65 days: 50
+ 0 g iron + 750 g zinc + 500 g manganese (towers side Thu 4 Feb\, building
+  side Fri 5 Feb)
+DESCRIPTION:Conventional feddan. Organic trial gets only the Nova Q part (
+ bio option)\, nothing else. Not just before rain. Priority colour: green 
+ = routine.\n\nرش ورقي للبطاطس (رويال جرين)، للف
+ دان. عمر 65 يوم: 500 جرام حديد + 750 جرام زنك + 5
+ 00 جرام منجنيز (ناحية الأبراج 4 فبراير، نا
+ حية المبنى 5 فبراير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 6
+ 5 days: 500 g iron + 750 g zinc + 500 g manganese (towers side Thu 4 Feb\
+ , building side Fri 5 Feb)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 65 da
+ ys: 500 g iron + 750 g zinc + 500 g manganese (towers side Thu 4 Feb\, bu
+ ilding side Fri 5 Feb)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f70@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 70 days: 1 
+ L calcium-boron (a reputable brand) (towers side Tue 9 Feb\, building sid
+ e Wed 10 Feb)
+DESCRIPTION:Conventional feddan. Organic trial gets only the Nova Q part (
+ bio option)\, nothing else. Not just before rain. Priority colour: green 
+ = routine.\n\nرش ورقي للبطاطس (رويال جرين)، للف
+ دان. عمر 70 يوم: لتر كالسيوم بورون من شركة 
+ محترمة (ناحية الأبراج 9 فبراير، ناحية ال
+ مبنى 10 فبراير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 7
+ 0 days: 1 L calcium-boron (a reputable brand) (towers side Tue 9 Feb\, bu
+ ilding side Wed 10 Feb)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 70 da
+ ys: 1 L calcium-boron (a reputable brand) (towers side Tue 9 Feb\, buildi
+ ng side Wed 10 Feb)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq70@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🟢 Wheat Nova Q focus spray at 70 days
+DESCRIPTION:Weather and crop permitting. Nova Plus / Nova Q never mixed wi
+ th any other fertiliser. Royal Green wheat programme\, flood irrigation (
+ Wheat page). Priority colour: green = later.\n\nالقمح رشة نوف
+ اكيو المركزة عند 70 يوم
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat Nova Q focus spray at 70 days
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat Nova Q focus spray at 70 days
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+SUMMARY:🟢 Potato watering 4: 2 bags urea or nitrate (Baligh's dose 5\, 
+ last nitrogen) + 1 Nova Plus + 1 potassium sulphate 25 kg + 3 kg chelated
+  Mn a feddan (towers side Fri 12 Feb\, building side Sat 13 Feb)
+DESCRIPTION:Moved from 6 Feb to the fourth watering. Total 15 N bags a fed
+ dan (4 + 3 + 3 + 3 + 2). Conventional feddan only\, never the organic tri
+ al. Dates follow the first watering on about 1 Jan and then every ~14 day
+ s\; tell Claude if the watering date moves. Priority colour: green = rout
+ ine.\n\nالرية الرابعة للبطاطس: 2 شكارة يوريا
+  أو نترات (رشة بليغ الخامسة، آخر آزوت) + 1 
+ نوفابلس + 1 سلفات بوتاسيوم 25 كيلو + 3 كيلو 
+ منجنيز للفدان (ناحية الأبراج 12 فبراير، ن
+ احية المبنى 13 فبراير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato watering 4: 2 bags urea or nitrate (Baligh's
+  dose 5\, last nitrogen) + 1 Nova Plus + 1 potassium sulphate 25 kg + 3 k
+ g chelated Mn a feddan (towers side Fri 12 Feb\, building side Sat 13 Feb
+ )
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato watering 4: 2 bags urea or nitrate (Baligh's dos
+ e 5\, last nitrogen) + 1 Nova Plus + 1 potassium sulphate 25 kg + 3 kg ch
+ elated Mn a feddan (towers side Fri 12 Feb\, building side Sat 13 Feb)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-6@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🟢 Clover Nova Q spray 6: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 6: 3.3 L a feddan in 200 L wate
+ r (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 6: 3.3 L a feddan in 200 L water (6
+ .3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c2@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 Clover cut 2 (~21 Feb): give 1 jerrycan Nova Plus (10 L a fed
+ dan) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 2: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 2 (~21 Feb): give 1 jerrycan Nova Plus (
+ 10 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 2 (~21 Feb): give 1 jerrycan Nova Plus (10 L
+  a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq80@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 Wheat Nova Q focus spray at 80 days
+DESCRIPTION:Weather and crop permitting. Nova Plus / Nova Q never mixed wi
+ th any other fertiliser. Royal Green wheat programme\, flood irrigation (
+ Wheat page). Priority colour: green = later.\n\nالقمح رشة نوف
+ اكيو المركزة عند 80 يوم
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat Nova Q focus spray at 80 days
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat Nova Q focus spray at 80 days
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-w5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:🟢 Potato watering 5: 1 potassium sulphate 25 kg a feddan (Royal
+  Green) (towers side Fri 26 Feb\, building side Sat 27 Feb)
+DESCRIPTION:Last fertiliser watering in the Royal Green programme. Convent
+ ional feddan only\, never the organic trial. Dates follow the first water
+ ing on about 1 Jan and then every ~14 days\; tell Claude if the watering 
+ date moves. Priority colour: green = routine.\n\nالرية الخامس
+ ة للبطاطس: 1 شكارة سلفات بوتاسيوم 25 كيلو 
+ للفدان (رويال جرين) (ناحية الأبراج 26 فبرا
+ ير، ناحية المبنى 27 فبراير)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato watering 5: 1 potassium sulphate 25 kg a fed
+ dan (Royal Green) (towers side Fri 26 Feb\, building side Sat 27 Feb)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato watering 5: 1 potassium sulphate 25 kg a feddan 
+ (Royal Green) (towers side Fri 26 Feb\, building side Sat 27 Feb)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-c4@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb)\, then 1
+  jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:About 16.4 L for 1.64 fd. Cut date is an estimate\; move it to
+  the real cut. Priority colour: green = later.\n\nالبرسيم الحا
+ ج أحمد القطعة الصغيرة (TF-H2): الحشة 4، وبعد
+ ها جركن نوفابلس (10 لتر للفدان) مع الرية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb
+ )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb)\, 
+ then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90d@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 90 days: No
+ va Q + 1 L potassium nitrate or citrate (towers side Mon 1 Mar\, building
+  side Tue 2 Mar)
+DESCRIPTION:Conventional feddan. Organic trial gets only the Nova Q part (
+ bio option)\, nothing else. Not just before rain. Priority colour: green 
+ = routine.\n\nرش ورقي للبطاطس (رويال جرين)، للف
+ دان. عمر 90 يوم: نوفاكيو + لتر نترات بوتاسي
+ وم أو سترات (ناحية الأبراج 1 مارس، ناحية 
+ المبنى 2 مارس)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 9
+ 0 days: Nova Q + 1 L potassium nitrate or citrate (towers side Mon 1 Mar\
+ , building side Tue 2 Mar)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 90 da
+ ys: Nova Q + 1 L potassium nitrate or citrate (towers side Mon 1 Mar\, bu
+ ilding side Tue 2 Mar)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq90@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 Wheat Nova Q focus spray at 90 days
+DESCRIPTION:Weather and crop permitting. Nova Plus / Nova Q never mixed wi
+ th any other fertiliser. Royal Green wheat programme\, flood irrigation (
+ Wheat page). Priority colour: green = later.\n\nالقمح رشة نوف
+ اكيو المركزة عند 90 يوم
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat Nova Q focus spray at 90 days
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat Nova Q focus spray at 90 days
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-7@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 Clover Nova Q spray 7: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 7: 3.3 L a feddan in 200 L wate
+ r (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 7: 3.3 L a feddan in 200 L water (6
+ .3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-heading@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🟢 Wheat after the ears are out: zinc + boron spray
+DESCRIPTION:Heading is around day 95–100 for early-December wheat in the
+  Delta (estimate)\; go by the field. Royal Green wheat programme\, flood 
+ irrigation (Wheat page). Priority colour: green = later.\n\nالقمح ب
+ عد طرد السنابل: رشة زنك + بورون
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat after the ears are out: zinc + boron spray
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat after the ears are out: zinc + boron spray
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f100@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 100 days: N
+ ova Q + 1 L potassium nitrate or citrate (towers side Thu 11 Mar\, buildi
+ ng side Fri 12 Mar)
+DESCRIPTION:Conventional feddan. Organic trial gets only the Nova Q part (
+ bio option)\, nothing else. Not just before rain. Priority colour: green 
+ = routine.\n\nرش ورقي للبطاطس (رويال جرين)، للف
+ دان. عمر 100 يوم: نوفاكيو + لتر نترات بوتاس
+ يوم أو سترات (ناحية الأبراج 11 مارس، ناحي
+ ة المبنى 12 مارس)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. Age 1
+ 00 days: Nova Q + 1 L potassium nitrate or citrate (towers side Thu 11 Ma
+ r\, building side Fri 12 Mar)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. Age 100 d
+ ays: Nova Q + 1 L potassium nitrate or citrate (towers side Thu 11 Mar\, 
+ building side Fri 12 Mar)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-8@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 Clover Nova Q spray 8: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 8: 3.3 L a feddan in 200 L wate
+ r (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 8: 3.3 L a feddan in 200 L water (6
+ .3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c3@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 Clover cut 3 (~18 Mar): give 1 jerrycan Nova Plus (10 L a fed
+ dan) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 3: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 3 (~18 Mar): give 1 jerrycan Nova Plus (
+ 10 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 3 (~18 Mar): give 1 jerrycan Nova Plus (10 L
+  a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-c5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar)\, then 1
+  jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:About 16.4 L for 1.64 fd. Cut date is an estimate\; move it to
+  the real cut. Priority colour: green = later.\n\nالبرسيم الحا
+ ج أحمد القطعة الصغيرة (TF-H2): الحشة 5، وبعد
+ ها جركن نوفابلس (10 لتر للفدان) مع الرية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar
+ )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar)\, 
+ then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-9@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🟢 Clover Nova Q spray 9: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 9: 3.3 L a feddan in 200 L wate
+ r (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 9: 3.3 L a feddan in 200 L water (6
+ .3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c4@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:🟢 Clover cut 4 (~12 Apr): give 1 jerrycan Nova Plus (10 L a fed
+ dan) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 4: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 4 (~12 Apr): give 1 jerrycan Nova Plus (
+ 10 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 4 (~12 Apr): give 1 jerrycan Nova Plus (10 L
+  a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert2-c6@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr)\, then 1
+  jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:About 16.4 L for 1.64 fd. Cut date is an estimate\; move it to
+  the real cut. Priority colour: green = later.\n\nالبرسيم الحا
+ ج أحمد القطعة الصغيرة (TF-H2): الحشة 6، وبعد
+ ها جركن نوفابلس (10 لتر للفدان) مع الرية
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr
+ )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr)\, 
+ then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-fboron@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. 15 days before 
+ lifting: 1 L boron 15% (towers side Thu 15 Apr\, building side Fri 16 Apr
+ )
+DESCRIPTION:Lifting expected about 30 Apr (150 days)\; move this if the ha
+ rvest date changes. Conventional feddan. Organic trial gets only the Nova
+  Q part (bio option)\, nothing else. Not just before rain. Priority colou
+ r: green = routine.\n\nرش ورقي للبطاطس (رويال جرين)
+ ، للفدان. قبل التقليع بـ 15 يوم: لتر بورون 
+ 15% (ناحية الأبراج 15 أبريل، ناحية المبنى 16
+  أبريل)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potato foliar spray (Royal Green)\, a feddan. 15 da
+ ys before lifting: 1 L boron 15% (towers side Thu 15 Apr\, building side 
+ Fri 16 Apr)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potato foliar spray (Royal Green)\, a feddan. 15 days b
+ efore lifting: 1 L boron 15% (towers side Thu 15 Apr\, building side Fri 
+ 16 Apr)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-10@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:🟢 Clover Nova Q spray 10: 3.3 L a feddan in 200 L water (6.3 L 
+ for 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 10: 3.3 L a feddan in 200 L wat
+ er (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 10: 3.3 L a feddan in 200 L water (
+ 6.3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-11@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🟢 Clover Nova Q spray 11: 3.3 L a feddan in 200 L water (6.3 L 
+ for 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 11: 3.3 L a feddan in 200 L wat
+ er (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 11: 3.3 L a feddan in 200 L water (
+ 6.3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c5@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🟢 Clover cut 5 (~5 May): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 5: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 5 (~5 May): give 1 jerrycan Nova Plus (1
+ 0 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 5 (~5 May): give 1 jerrycan Nova Plus (10 L 
+ a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-qrest-12@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:🟢 Clover Nova Q spray 12: 3.3 L a feddan in 200 L water (6.3 L 
+ for 1.9 fd)
+DESCRIPTION:Royal Green clover programme\, every 15 days. If it falls in t
+ he week before a cut\, spray just after the cut.\nالبرسيم نوفا
+ كيو: كمّل رش كل 15 يوم لحد مايو
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 12: 3.3 L a feddan in 200 L wat
+ er (6.3 L for 1.9 fd)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 12: 3.3 L a feddan in 200 L water (
+ 6.3 L for 1.9 fd)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c6@fetra.farm
+DTSTAMP:20261204T130621Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🟢 Clover cut 6 (~28 May): give 1 jerrycan Nova Plus (10 L a fed
+ dan) in the irrigation after the cut
+DESCRIPTION:About 19 L for 1.9 fd. Cut date is an estimate (first cut ~60 
+ days after sowing\, then every 3–5 weeks)\; move it to the real cut. Pr
+ iority colour: green = later.\n\nالبرسيم الحشة 6: جركن ن
+ وفابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover cut 6 (~28 May): give 1 jerrycan Nova Plus (
+ 10 L a feddan) in the irrigation after the cut
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover cut 6 (~28 May): give 1 jerrycan Nova Plus (10 L
+  a feddan) in the irrigation after the cut
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
