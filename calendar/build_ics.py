@@ -88,6 +88,7 @@ def build(todos, today, arabic=False, name="Fetra"):
 if __name__ == "__main__":
     todos = json.load(open(sys.argv[1], encoding="utf-8"))
     today = dt.date.fromisoformat(sys.argv[3]) if len(sys.argv) > 3 else dt.date.today()
-    open(sys.argv[2], "w", encoding="utf-8", newline="").write(build(todos, today))
+    # T, 5 Dec: every feed in Arabic only. fetra.ics keeps its link (T's phone) with the same Arabic content.
+    open(sys.argv[2], "w", encoding="utf-8", newline="").write(build(todos, today, True, "فطرة"))
     # Arabic-first copy for the farm team (Baligh): same events, Arabic titles, separate link
     open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[2])), "fetra-farm-ar.ics"), "w", encoding="utf-8", newline="").write(build(todos, today, True, "مزرعة فطرة"))
