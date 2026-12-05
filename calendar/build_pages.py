@@ -52,6 +52,15 @@ def page(e):
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Fetra · {esc(e['title'][:60])}</title><style>{CSS}</style></head><body>
 <div class="date">{esc(e['when'])}</div><h1>{esc(e['title'])}</h1>{f'<div class="ar card"><b>{ar}</b></div>' if ar else ''}
 {grabhtml}<div class="card"><b>Notes</b><p>{note}</p></div><p class="muted">Fetra farm calendar · تقويم فطرة</p></body></html>""")
+    # Arabic-only page for the farm team feed
+    os.makedirs(f"{OUT}/ar", exist_ok=True)
+    g = ""
+    if m:
+        g = f"""<div class="card"><b>{NAME[m[0]][1]} · صفحة {m[1]}</b><p class="muted">الخطوة المطلوبة متعلّمة بالأصفر</p>
+<img src="../img/{u}.jpg" alt=""><p><a href="../img/{u}-page.jpg">الصفحة كلها</a> · <a href="../../calendar/pdf/{m[0]}.pdf">الملف الأصلي</a></p></div>"""
+    open(f"{OUT}/ar/{u}.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>مزرعة فطرة</title><style>{CSS}body{{direction:rtl;text-align:right}}</style></head><body>
+<div class="date">{esc(e.get('when_ar', ''))}</div><h1>{ar}</h1>{g}<p class="muted">تقويم مزرعة فطرة</p></body></html>""")
     return bool(m)
 
 if __name__ == "__main__":

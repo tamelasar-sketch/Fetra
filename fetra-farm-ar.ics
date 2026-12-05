@@ -1,0 +1,1793 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fetra//Farm calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزرعة فطرة
+X-WR-TIMEZONE:Africa/Cairo
+X-APPLE-CALENDAR-COLOR:#2E7D32
+X-WR-CALDESC:شغل مزرعة فطرة: رش وتسميد وري وكمب
+ وست
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fetra-compost-visit@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🔴 الأحد 6 ديسمبر: زيارة م. عمر الهوار
+ ي (رويال جرين) وعمل أول مكمورة كمبوست. ال
+ مطر متوقع الأحد (حوالي 57%)، فغطي الكومة ب
+ مشمع بعد ما تتعمل
+DESCRIPTION:الأحد 6 ديسمبر: زيارة م. عمر الهوار
+ ي (رويال جرين) وعمل أول مكمورة كمبوست. ال
+ مطر متوقع الأحد (حوالي 57%)، فغطي الكومة ب
+ مشمع بعد ما تتعمل\n\nصفحة البرنامج والخطو
+ ة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fet
+ ra/cal/ar/compost-visit.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-visit.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الأحد 6 ديسمبر: زيارة م. 
+ عمر الهواري (رويال جرين) وعمل أول مكمورة 
+ كمبوست. المطر متوقع الأحد (حوالي 57%)، فغط
+ ي الكومة بمشمع بعد ما تتعمل
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الأحد 6 ديسمبر: زيارة م. ع
+ مر الهواري (رويال جرين) وعمل أول مكمورة ك
+ مبوست. المطر متوقع الأحد (حوالي 57%)، فغطي 
+ الكومة بمشمع بعد ما تتعمل
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-ask-rg@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🟠 القمح (تقاوي كتير): اسأل رويال جري
+ ن يعدّلوا البرنامج إزاي عشان الزرعة أكث
+ ف 3–4 مرات من الطبيعي: النترات، سلفات الب
+ وتاسيوم بدري، منظم نمو ضد الرقاد، ورشة ل
+ لصدأ والبياض
+DESCRIPTION:القمح (تقاوي كتير): اسأل رويال جرين
+  يعدّلوا البرنامج إزاي عشان الزرعة أكثف 
+ 3–4 مرات من الطبيعي: النترات، سلفات البو
+ تاسيوم بدري، منظم نمو ضد الرقاد، ورشة لل
+ صدأ والبياض\n\nصفحة البرنامج والخطوة متع
+ لّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar
+ /wheatseed-ask-rg.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-ask-rg.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): اسأل 
+ رويال جرين يعدّلوا البرنامج إزاي عشان ا
+ لزرعة أكثف 3–4 مرات من الطبيعي: النترات، 
+ سلفات البوتاسيوم بدري، منظم نمو ضد الرق
+ اد، ورشة للصدأ والبياض
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): اسأل 
+ رويال جرين يعدّلوا البرنامج إزاي عشان ا
+ لزرعة أكثف 3–4 مرات من الطبيعي: النترات، 
+ سلفات البوتاسيوم بدري، منظم نمو ضد الرق
+ اد، ورشة للصدأ والبياض
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q2@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟠 البرسيم رشة نوفاكيو 2: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:البرسيم رشة نوفاكيو 2: 3.3 لتر للفدا
+ ن على 200 لتر مية\n\nصفحة البرنامج والخطوة 
+ متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/
+ cal/ar/clovfert-q2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 2: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 2: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-rg-buy@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🟠 اشتري حاجات رويال جرين للبطاطس لل
+ ـ8.3 فدان الكيماوي قبل أول رية: 50 جركن نوف
+ ابلس، 84 كيلو ماب، 9 ماغنسيوم 25 كيلو، 9 نتر
+ ات كالسيوم، 17 سلفات بوتاسيوم 25 كيلو، منج
+ نيز مخلبي 57 كيلو، زنك 17، حديد 17، وفسفور ر
+ ش 13 كيلو، نوفاكيو 4 رشات، كالسيوم بورون 9 
+ لتر، نترات/سترات بوتاسيوم 17 لتر، بورون 15
+ % 9 لتر
+DESCRIPTION:اشتري حاجات رويال جرين للبطاطس لل
+ ـ8.3 فدان الكيماوي قبل أول رية: 50 جركن نوف
+ ابلس، 84 كيلو ماب، 9 ماغنسيوم 25 كيلو، 9 نتر
+ ات كالسيوم، 17 سلفات بوتاسيوم 25 كيلو، منج
+ نيز مخلبي 57 كيلو، زنك 17، حديد 17، وفسفور ر
+ ش 13 كيلو، نوفاكيو 4 رشات، كالسيوم بورون 9 
+ لتر، نترات/سترات بوتاسيوم 17 لتر، بورون 15
+ % 9 لتر\n\nصفحة البرنامج والخطوة متعلّمة ب
+ الأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-rg
+ -buy.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-rg-buy.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: اشتري حاجات رويال جرين 
+ للبطاطس للـ8.3 فدان الكيماوي قبل أول رية: 
+ 50 جركن نوفابلس، 84 كيلو ماب، 9 ماغنسيوم 25 
+ كيلو، 9 نترات كالسيوم، 17 سلفات بوتاسيوم 2
+ 5 كيلو، منجنيز مخلبي 57 كيلو، زنك 17، حديد 1
+ 7، وفسفور رش 13 كيلو، نوفاكيو 4 رشات، كالس
+ يوم بورون 9 لتر، نترات/سترات بوتاسيوم 17 ل
+ تر، بورون 15% 9 لتر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: اشتري حاجات رويال جرين ل
+ لبطاطس للـ8.3 فدان الكيماوي قبل أول رية: 50
+  جركن نوفابلس، 84 كيلو ماب، 9 ماغنسيوم 25 ك
+ يلو، 9 نترات كالسيوم، 17 سلفات بوتاسيوم 25 
+ كيلو، منجنيز مخلبي 57 كيلو، زنك 17، حديد 17
+ ، وفسفور رش 13 كيلو، نوفاكيو 4 رشات، كالسي
+ وم بورون 9 لتر، نترات/سترات بوتاسيوم 17 لت
+ ر، بورون 15% 9 لتر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-stand@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 القمح (القطعة الصغيرة جدًا): التقا
+ وي كانت كتير. عد النباتات في 3 مربعات 50×50 
+ سم وصورها وابعتها لكلود. راقب الرقاد وال
+ صدأ والبياض الدقيقي، ومتزودش آزوت عن ال
+ برنامج
+DESCRIPTION:القمح (القطعة الصغيرة جدًا): التقا
+ وي كانت كتير. عد النباتات في 3 مربعات 50×50 
+ سم وصورها وابعتها لكلود. راقب الرقاد وال
+ صدأ والبياض الدقيقي، ومتزودش آزوت عن ال
+ برنامج\n\nصفحة البرنامج والخطوة متعلّمة 
+ بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfer
+ t-stand.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-stand.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (القطعة الصغيرة ج
+ دًا): التقاوي كانت كتير. عد النباتات في 3 
+ مربعات 50×50 سم وصورها وابعتها لكلود. راقب
+  الرقاد والصدأ والبياض الدقيقي، ومتزودش
+  آزوت عن البرنامج
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (القطعة الصغيرة جد
+ ًا): التقاوي كانت كتير. عد النباتات في 3 م
+ ربعات 50×50 سم وصورها وابعتها لكلود. راقب 
+ الرقاد والصدأ والبياض الدقيقي، ومتزودش 
+ آزوت عن البرنامج
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-1@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 قلب كومة الكمبوست رقم 1 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:قلب كومة الكمبوست رقم 1 باللودر وغ
+ طيها تاني بالمشمع\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/compost-turn-1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 1 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 1 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-water-remind@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🟠 القمح: فاضل 3 أيام على أول رية بعد 
+ الزراعة (يوم 19). الري بين 24 و28 ديسمبر (يوم 
+ 21–25)، مش بعد يوم 25
+DESCRIPTION:القمح: فاضل 3 أيام على أول رية بعد ا
+ لزراعة (يوم 19). الري بين 24 و28 ديسمبر (يوم 21
+ –25)، مش بعد يوم 25\n\nصفحة البرنامج والخطو
+ ة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fet
+ ra/cal/ar/wheatfert-water-remind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-water-remind
+ .html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: فاضل 3 أيام على أو
+ ل رية بعد الزراعة (يوم 19). الري بين 24 و28 دي
+ سمبر (يوم 21–25)، مش بعد يوم 25
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: فاضل 3 أيام على أو
+ ل رية بعد الزراعة (يوم 19). الري بين 24 و28 دي
+ سمبر (يوم 21–25)، مش بعد يوم 25
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potirr-remind@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:🟠 البطاطس: يوم 21 من الزراعة. أول رية 
+ لازم تكون بين يوم 25 و30: ناحية الأبراج 26–3
+ 1 ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير
+DESCRIPTION:البطاطس: يوم 21 من الزراعة. أول رية 
+ لازم تكون بين يوم 25 و30: ناحية الأبراج 26–3
+ 1 ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير\n
+ \nصفحة البرنامج والخطوة متعلّمة بالأصفر:
+ \nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/potirr-remind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potirr-remind.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس: يوم 21 من الزراع
+ ة. أول رية لازم تكون بين يوم 25 و30: ناحية ا
+ لأبراج 26–31 ديسمبر، ناحية المبنى 27 ديسمب
+ ر–1 يناير
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس: يوم 21 من الزراع
+ ة. أول رية لازم تكون بين يوم 25 و30: ناحية ا
+ لأبراج 26–31 ديسمبر، ناحية المبنى 27 ديسمب
+ ر–1 يناير
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr2@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🟠 القمح أول رية بعد الزراعة (المحاي
+ اة)، يوم 21–25 = من الخميس 24 لحد الاتنين 28 د
+ يسمبر، القطعة الصغيرة جدًا: 6 لتر نوفابل
+ س في حوالي 60 لتر مية + 14 كجم نترات
+DESCRIPTION:القمح أول رية بعد الزراعة (المحايا
+ ة)، يوم 21–25 = من الخميس 24 لحد الاتنين 28 دي
+ سمبر، القطعة الصغيرة جدًا: 6 لتر نوفابلس 
+ في حوالي 60 لتر مية + 14 كجم نترات\n\nصفحة ال
+ برنامج والخطوة متعلّمة بالأصفر:\nhttps://tamel
+ asar-sketch.github.io/Fetra/cal/ar/wheatfert-irr2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-irr2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح أول رية بعد الزرا
+ عة (المحاياة)، يوم 21–25 = من الخميس 24 لحد ا
+ لاتنين 28 ديسمبر، القطعة الصغيرة جدًا: 6 ل
+ تر نوفابلس في حوالي 60 لتر مية + 14 كجم نترا
+ ت
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح أول رية بعد الزراع
+ ة (المحاياة)، يوم 21–25 = من الخميس 24 لحد ال
+ اتنين 28 ديسمبر، القطعة الصغيرة جدًا: 6 لت
+ ر نوفابلس في حوالي 60 لتر مية + 14 كجم نترات
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-wheat-water1@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261229
+SUMMARY:🔴 القمح: أول رية بين يوم 21 و25 (24–28 دي
+ سمبر)، مش بعد 28
+DESCRIPTION:القمح: أول رية بين يوم 21 و25 (24–28 دي
+ سمبر)، مش بعد 28\n\nصفحة البرنامج والخطوة م
+ تعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/ca
+ l/ar/win-wheat-water1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/win-wheat-water1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: أول رية بين يوم 21 
+ و25 (24–28 ديسمبر)، مش بعد 28
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: أول رية بين يوم 21 
+ و25 (24–28 ديسمبر)، مش بعد 28
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-towers@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:🔴 البطاطس ناحية الأبراج: أول رية بي
+ ن 26 و31 ديسمبر
+DESCRIPTION:البطاطس ناحية الأبراج: أول رية بين
+  26 و31 ديسمبر\n\nصفحة البرنامج والخطوة متع
+ لّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar
+ /win-pot-water1-towers.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/win-pot-water1-towers.
+ html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس ناحية الأبراج: 
+ أول رية بين 26 و31 ديسمبر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس ناحية الأبراج: أ
+ ول رية بين 26 و31 ديسمبر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-building@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270102
+SUMMARY:🔴 البطاطس ناحية المبنى: أول رية بين 
+ 27 ديسمبر و1 يناير
+DESCRIPTION:البطاطس ناحية المبنى: أول رية بين 2
+ 7 ديسمبر و1 يناير\n\nصفحة البرنامج والخطوة
+  متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra
+ /cal/ar/win-pot-water1-building.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/win-pot-water1-buildin
+ g.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس ناحية المبنى: أ
+ ول رية بين 27 ديسمبر و1 يناير
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس ناحية المبنى: أو
+ ل رية بين 27 ديسمبر و1 يناير
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq-start@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🟠 القمح: بداية رش نوفاكيو، رشة كل 15 
+ يوم حسب مرحلة النمو والجو
+DESCRIPTION:القمح: بداية رش نوفاكيو، رشة كل 15 ي
+ وم حسب مرحلة النمو والجو\n\nصفحة البرنامج
+  والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.
+ github.io/Fetra/cal/ar/wheatfert-novaq-start.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq-start.
+ html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: بداية رش نوفاكيو
+ ، رشة كل 15 يوم حسب مرحلة النمو والجو
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: بداية رش نوفاكيو،
+  رشة كل 15 يوم حسب مرحلة النمو والجو
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:🟠 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عند إنبات 90%: نوفاكيو + نص كيلو فسفور (
+ ناحية الأبراج 28 ديسمبر، ناحية المبنى 29 د
+ يسمبر)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عند إنبات 90%: نوفاكيو + نص كيلو فسفور (
+ ناحية الأبراج 28 ديسمبر، ناحية المبنى 29 د
+ يسمبر)\n\nصفحة البرنامج والخطوة متعلّمة ب
+ الأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f9
+ 0.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f90.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عند إنبات 90%: نوفاكيو + نص كي
+ لو فسفور (ناحية الأبراج 28 ديسمبر، ناحية 
+ المبنى 29 ديسمبر)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عند إنبات 90%: نوفاكيو + نص كي
+ لو فسفور (ناحية الأبراج 28 ديسمبر، ناحية 
+ المبنى 29 ديسمبر)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d2@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟠 الرية الأولى للبطاطس (أول رية بعد 
+ الزراعة، حوالي شهر): 3 يوريا للفدان (رشة ب
+ ليغ التانية) + 2 جركن نوفابلس (ناحية الأبر
+ اج 31 ديسمبر، ناحية المبنى 1 يناير)
+DESCRIPTION:الرية الأولى للبطاطس (أول رية بعد 
+ الزراعة، حوالي شهر): 3 يوريا للفدان (رشة ب
+ ليغ التانية) + 2 جركن نوفابلس (ناحية الأبر
+ اج 31 ديسمبر، ناحية المبنى 1 يناير)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/potfert-d2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-d2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الأولى للبطاطس (أ
+ ول رية بعد الزراعة، حوالي شهر): 3 يوريا لل
+ فدان (رشة بليغ التانية) + 2 جركن نوفابلس (ن
+ احية الأبراج 31 ديسمبر، ناحية المبنى 1 ين
+ اير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الأولى للبطاطس (أو
+ ل رية بعد الزراعة، حوالي شهر): 3 يوريا للف
+ دان (رشة بليغ التانية) + 2 جركن نوفابلس (نا
+ حية الأبراج 31 ديسمبر، ناحية المبنى 1 ينا
+ ير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q3@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🟢 البرسيم رشة نوفاكيو 3: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:البرسيم رشة نوفاكيو 3: 3.3 لتر للفدا
+ ن على 200 لتر مية\n\nصفحة البرنامج والخطوة 
+ متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/
+ cal/ar/clovfert-q3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 3: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 3: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-2@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🟢 قلب كومة الكمبوست رقم 2 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:قلب كومة الكمبوست رقم 2 باللودر وغ
+ طيها تاني بالمشمع\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/compost-turn-2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 2 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 2 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-tillers@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🟢 القمح (تقاوي كتير): يوم 35، عد الخلف
+ ات (الفروع الجانبية) في 10 نباتات وبص على 
+ لون الورق وصوّر
+DESCRIPTION:القمح (تقاوي كتير): يوم 35، عد الخلف
+ ات (الفروع الجانبية) في 10 نباتات وبص على 
+ لون الورق وصوّر\n\nصفحة البرنامج والخطوة 
+ متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/
+ cal/ar/wheatseed-tillers.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-tillers.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): يوم 35
+ ، عد الخلفات (الفروع الجانبية) في 10 نباتا
+ ت وبص على لون الورق وصوّر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): يوم 35
+ ، عد الخلفات (الفروع الجانبية) في 10 نباتا
+ ت وبص على لون الورق وصوّر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-micro@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🟢 القمح رشة عناصر صغرى: حديد + زنك + م
+ نجنيز
+DESCRIPTION:القمح رشة عناصر صغرى: حديد + زنك + م
+ نجنيز\n\nصفحة البرنامج والخطوة متعلّمة ب
+ الأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-
+ micro.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-micro.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة عناصر صغرى: حد
+ يد + زنك + منجنيز
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة عناصر صغرى: حد
+ يد + زنك + منجنيز
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f45@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 45 يوم: نوفاكيو + كيلو فسفور (ناحية 
+ الأبراج 15 يناير، ناحية المبنى 16 يناير)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 45 يوم: نوفاكيو + كيلو فسفور (ناحية 
+ الأبراج 15 يناير، ناحية المبنى 16 يناير)\n\n
+ صفحة البرنامج والخطوة متعلّمة بالأصفر:\n
+ https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f45.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f45.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 45 يوم: نوفاكيو + كيلو فس
+ فور (ناحية الأبراج 15 يناير، ناحية المبنى
+  16 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 45 يوم: نوفاكيو + كيلو فس
+ فور (ناحية الأبراج 15 يناير، ناحية المبنى
+  16 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d3@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 الرية التانية للبطاطس: 3 شكاير يور
+ يا أو نترات (رشة بليغ التالتة) + 1 نوفابلس 
+ + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 3 كيلو منج
+ نيز مخلبي + 1 زنك + 1 حديد للفدان (ناحية الأ
+ براج 15 يناير، ناحية المبنى 16 يناير)
+DESCRIPTION:الرية التانية للبطاطس: 3 شكاير يور
+ يا أو نترات (رشة بليغ التالتة) + 1 نوفابلس 
+ + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 3 كيلو منج
+ نيز مخلبي + 1 زنك + 1 حديد للفدان (ناحية الأ
+ براج 15 يناير، ناحية المبنى 16 يناير)\n\nصفح
+ ة البرنامج والخطوة متعلّمة بالأصفر:\nhttps:
+ //tamelasar-sketch.github.io/Fetra/cal/ar/potfert-d3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-d3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية التانية للبطاطس: 3
+  شكاير يوريا أو نترات (رشة بليغ التالتة) +
+  1 نوفابلس + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو +
+  3 كيلو منجنيز مخلبي + 1 زنك + 1 حديد للفدان 
+ (ناحية الأبراج 15 يناير، ناحية المبنى 16 ي
+ ناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية التانية للبطاطس: 3 
+ شكاير يوريا أو نترات (رشة بليغ التالتة) + 
+ 1 نوفابلس + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 
+ 3 كيلو منجنيز مخلبي + 1 زنك + 1 حديد للفدان (
+ ناحية الأبراج 15 يناير، ناحية المبنى 16 ين
+ اير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c1@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 البرسيم الحشة 1: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 1: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 1: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 1: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-scout@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 القمح (تقاوي كتير): ابدأ كشف أسبوع
+ ي على الصدأ والبياض الدقيقي، والرش بس لم
+ ا أول بقع تظهر
+DESCRIPTION:القمح (تقاوي كتير): ابدأ كشف أسبوعي
+  على الصدأ والبياض الدقيقي، والرش بس لما
+  أول بقع تظهر\n\nصفحة البرنامج والخطوة مت
+ علّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/
+ ar/wheatseed-scout.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-scout.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): ابدأ 
+ كشف أسبوعي على الصدأ والبياض الدقيقي، و
+ الرش بس لما أول بقع تظهر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): ابدأ 
+ كشف أسبوعي على الصدأ والبياض الدقيقي، و
+ الرش بس لما أول بقع تظهر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q4@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 البرسيم رشة نوفاكيو 4: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:البرسيم رشة نوفاكيو 4: 3.3 لتر للفدا
+ ن على 200 لتر مية\n\nصفحة البرنامج والخطوة 
+ متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/
+ cal/ar/clovfert-q4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 4: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 4: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-3@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🟢 قلب كومة الكمبوست رقم 3 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:قلب كومة الكمبوست رقم 3 باللودر وغ
+ طيها تاني بالمشمع\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/compost-turn-3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 3 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 3 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-lodging@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:🟢 القمح (تقاوي كتير): يوم 52، قرار منع
+  الرقاد أول ما الساق يبدأ يطول (أول عقدة 
+ تتحس تحت)؛ الرش بس لو رويال جرين وافقوا
+DESCRIPTION:القمح (تقاوي كتير): يوم 52، قرار منع 
+ الرقاد أول ما الساق يبدأ يطول (أول عقدة ت
+ تحس تحت)؛ الرش بس لو رويال جرين وافقوا\n\n
+ صفحة البرنامج والخطوة متعلّمة بالأصفر:\n
+ https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-lodging.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-lodging.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): يوم 52
+ ، قرار منع الرقاد أول ما الساق يبدأ يطول 
+ (أول عقدة تتحس تحت)؛ الرش بس لو رويال جري
+ ن وافقوا
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): يوم 52
+ ، قرار منع الرقاد أول ما الساق يبدأ يطول 
+ (أول عقدة تتحس تحت)؛ الرش بس لو رويال جري
+ ن وافقوا
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f55@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 55 يوم: 500 جرام حديد + 250 جرام زنك + 250
+  جرام منجنيز (ناحية الأبراج 25 يناير، ناح
+ ية المبنى 26 يناير)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 55 يوم: 500 جرام حديد + 250 جرام زنك + 250
+  جرام منجنيز (ناحية الأبراج 25 يناير، ناح
+ ية المبنى 26 يناير)\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/potfert-f55.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f55.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 55 يوم: 500 جرام حديد + 250 ج
+ رام زنك + 250 جرام منجنيز (ناحية الأبراج 25 
+ يناير، ناحية المبنى 26 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 55 يوم: 500 جرام حديد + 250 ج
+ رام زنك + 250 جرام منجنيز (ناحية الأبراج 25 
+ يناير، ناحية المبنى 26 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr3@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🟢 القمح الرية التالتة، القطعة الصغ
+ يرة جدًا: 6 لتر نوفابلس في حوالي 60 لتر مية
+  + 14 كجم سلفات بوتاسيوم
+DESCRIPTION:القمح الرية التالتة، القطعة الصغي
+ رة جدًا: 6 لتر نوفابلس في حوالي 60 لتر مية +
+  14 كجم سلفات بوتاسيوم\n\nصفحة البرنامج وا
+ لخطوة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/ar/wheatfert-irr3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-irr3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح الرية التالتة، ال
+ قطعة الصغيرة جدًا: 6 لتر نوفابلس في حوالي
+  60 لتر مية + 14 كجم سلفات بوتاسيوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح الرية التالتة، ال
+ قطعة الصغيرة جدًا: 6 لتر نوفابلس في حوالي
+  60 لتر مية + 14 كجم سلفات بوتاسيوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d4@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:🟢 الرية التالتة للبطاطس: 3 شكاير يور
+ يا أو نترات + 4 سلفات بوتاسيوم 50 كيلو (رشة 
+ بليغ الرابعة) + 2 نوفابلس + 1 نترات كالسيوم
+  للفدان (ناحية الأبراج 29 يناير، ناحية ال
+ مبنى 30 يناير)
+DESCRIPTION:الرية التالتة للبطاطس: 3 شكاير يور
+ يا أو نترات + 4 سلفات بوتاسيوم 50 كيلو (رشة 
+ بليغ الرابعة) + 2 نوفابلس + 1 نترات كالسيوم
+  للفدان (ناحية الأبراج 29 يناير، ناحية ال
+ مبنى 30 يناير)\n\nصفحة البرنامج والخطوة مت
+ علّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/
+ ar/potfert-d4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-d4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية التالتة للبطاطس: 3
+  شكاير يوريا أو نترات + 4 سلفات بوتاسيوم 50
+  كيلو (رشة بليغ الرابعة) + 2 نوفابلس + 1 نتر
+ ات كالسيوم للفدان (ناحية الأبراج 29 يناير
+ ، ناحية المبنى 30 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية التالتة للبطاطس: 3 
+ شكاير يوريا أو نترات + 4 سلفات بوتاسيوم 50 
+ كيلو (رشة بليغ الرابعة) + 2 نوفابلس + 1 نترا
+ ت كالسيوم للفدان (ناحية الأبراج 29 يناير،
+  ناحية المبنى 30 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q5@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 البرسيم رشة نوفاكيو 5: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 5: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 5: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 5: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-cab@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 القمح رشة كالسيوم + بورون
+DESCRIPTION:القمح رشة كالسيوم + بورون\n\nصفحة ال
+ برنامج والخطوة متعلّمة بالأصفر:\nhttps://tamel
+ asar-sketch.github.io/Fetra/cal/ar/wheatfert-cab.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-cab.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة كالسيوم + بورو
+ ن
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة كالسيوم + بورو
+ ن
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-4@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🟢 قلب كومة الكمبوست رقم 4 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:قلب كومة الكمبوست رقم 4 باللودر وغ
+ طيها تاني بالمشمع\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/compost-turn-4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 4 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 4 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f65@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 65 يوم: 500 جرام حديد + 750 جرام زنك + 500
+  جرام منجنيز (ناحية الأبراج 4 فبراير، ناح
+ ية المبنى 5 فبراير)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 65 يوم: 500 جرام حديد + 750 جرام زنك + 500
+  جرام منجنيز (ناحية الأبراج 4 فبراير، ناح
+ ية المبنى 5 فبراير)\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/potfert-f65.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f65.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 65 يوم: 500 جرام حديد + 750 ج
+ رام زنك + 500 جرام منجنيز (ناحية الأبراج 4 ف
+ براير، ناحية المبنى 5 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 65 يوم: 500 جرام حديد + 750 ج
+ رام زنك + 500 جرام منجنيز (ناحية الأبراج 4 ف
+ براير، ناحية المبنى 5 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f70@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 70 يوم: لتر كالسيوم بورون من شركة م
+ حترمة (ناحية الأبراج 9 فبراير، ناحية الم
+ بنى 10 فبراير)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 70 يوم: لتر كالسيوم بورون من شركة م
+ حترمة (ناحية الأبراج 9 فبراير، ناحية الم
+ بنى 10 فبراير)\n\nصفحة البرنامج والخطوة مت
+ علّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/
+ ar/potfert-f70.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f70.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 70 يوم: لتر كالسيوم بورو
+ ن من شركة محترمة (ناحية الأبراج 9 فبراير،
+  ناحية المبنى 10 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 70 يوم: لتر كالسيوم بورو
+ ن من شركة محترمة (ناحية الأبراج 9 فبراير،
+  ناحية المبنى 10 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq70@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 70 ي
+ وم
+DESCRIPTION:القمح رشة نوفاكيو المركزة عند 70 يو
+ م\n\nصفحة البرنامج والخطوة متعلّمة بالأص
+ فر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq70.
+ html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq70.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 70 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 70 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d5@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+SUMMARY:🟢 الرية الرابعة للبطاطس: 2 شكارة يور
+ يا أو نترات (رشة بليغ الخامسة، آخر آزوت) +
+  1 نوفابلس + 1 سلفات بوتاسيوم 25 كيلو + 3 كيل
+ و منجنيز للفدان (ناحية الأبراج 12 فبراير،
+  ناحية المبنى 13 فبراير)
+DESCRIPTION:الرية الرابعة للبطاطس: 2 شكارة يور
+ يا أو نترات (رشة بليغ الخامسة، آخر آزوت) +
+  1 نوفابلس + 1 سلفات بوتاسيوم 25 كيلو + 3 كيل
+ و منجنيز للفدان (ناحية الأبراج 12 فبراير،
+  ناحية المبنى 13 فبراير)\n\nصفحة البرنامج و
+ الخطوة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.git
+ hub.io/Fetra/cal/ar/potfert-d5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-d5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الرابعة للبطاطس: 2
+  شكارة يوريا أو نترات (رشة بليغ الخامسة، 
+ آخر آزوت) + 1 نوفابلس + 1 سلفات بوتاسيوم 25 ك
+ يلو + 3 كيلو منجنيز للفدان (ناحية الأبراج 
+ 12 فبراير، ناحية المبنى 13 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الرابعة للبطاطس: 2 
+ شكارة يوريا أو نترات (رشة بليغ الخامسة، 
+ آخر آزوت) + 1 نوفابلس + 1 سلفات بوتاسيوم 25 ك
+ يلو + 3 كيلو منجنيز للفدان (ناحية الأبراج 
+ 12 فبراير، ناحية المبنى 13 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q6@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🟢 البرسيم رشة نوفاكيو 6: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 6: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 6: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 6: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-5@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🟢 قلب كومة الكمبوست رقم 5 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:قلب كومة الكمبوست رقم 5 باللودر وغ
+ طيها تاني بالمشمع\n\nصفحة البرنامج والخط
+ وة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/ar/compost-turn-5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 5 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 5 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c2@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 البرسيم الحشة 2: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 2: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 2: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 2: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-wind@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 القمح (تقاوي كتير): من يوم 80 لحد ال
+ حصاد، بص على توقع الهوا قبل كل رية؛ متسق
+ يش قبل يوم فيه هوا شديد
+DESCRIPTION:القمح (تقاوي كتير): من يوم 80 لحد الح
+ صاد، بص على توقع الهوا قبل كل رية؛ متسقي
+ ش قبل يوم فيه هوا شديد\n\nصفحة البرنامج وا
+ لخطوة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/ar/wheatseed-wind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-wind.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): من يو
+ م 80 لحد الحصاد، بص على توقع الهوا قبل كل 
+ رية؛ متسقيش قبل يوم فيه هوا شديد
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): من يو
+ م 80 لحد الحصاد، بص على توقع الهوا قبل كل 
+ رية؛ متسقيش قبل يوم فيه هوا شديد
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq80@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 80 ي
+ وم
+DESCRIPTION:القمح رشة نوفاكيو المركزة عند 80 يو
+ م\n\nصفحة البرنامج والخطوة متعلّمة بالأص
+ فر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq80.
+ html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq80.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 80 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 80 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-w5@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:🟢 الرية الخامسة للبطاطس: 1 شكارة سلف
+ ات بوتاسيوم 25 كيلو للفدان (رويال جرين) (ن
+ احية الأبراج 26 فبراير، ناحية المبنى 27 فب
+ راير)
+DESCRIPTION:الرية الخامسة للبطاطس: 1 شكارة سلف
+ ات بوتاسيوم 25 كيلو للفدان (رويال جرين) (ن
+ احية الأبراج 26 فبراير، ناحية المبنى 27 فب
+ راير)\n\nصفحة البرنامج والخطوة متعلّمة با
+ لأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-w5.h
+ tml
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-w5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الخامسة للبطاطس: 1
+  شكارة سلفات بوتاسيوم 25 كيلو للفدان (روي
+ ال جرين) (ناحية الأبراج 26 فبراير، ناحية ا
+ لمبنى 27 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الخامسة للبطاطس: 1 
+ شكارة سلفات بوتاسيوم 25 كيلو للفدان (رويا
+ ل جرين) (ناحية الأبراج 26 فبراير، ناحية ال
+ مبنى 27 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90d@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 90 يوم: نوفاكيو + لتر نترات بوتاسيو
+ م أو سترات (ناحية الأبراج 1 مارس، ناحية ا
+ لمبنى 2 مارس)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 90 يوم: نوفاكيو + لتر نترات بوتاسيو
+ م أو سترات (ناحية الأبراج 1 مارس، ناحية ا
+ لمبنى 2 مارس)\n\nصفحة البرنامج والخطوة متع
+ لّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar
+ /potfert-f90d.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f90d.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 90 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 1 مار
+ س، ناحية المبنى 2 مارس)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 90 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 1 مار
+ س، ناحية المبنى 2 مارس)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq90@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 90 ي
+ وم
+DESCRIPTION:القمح رشة نوفاكيو المركزة عند 90 يو
+ م\n\nصفحة البرنامج والخطوة متعلّمة بالأص
+ فر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq90.
+ html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-novaq90.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 90 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 90 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q7@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 البرسيم رشة نوفاكيو 7: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 7: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q7.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 7: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 7: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-6@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🟢 قلب كومة الكمبوست رقم 6 باللودر وغ
+ طيها تاني بالمشمع وشوف هل الكمبوست استو
+ ى (لون غامق، ريحة تراب، مفيش سخونة)
+DESCRIPTION:قلب كومة الكمبوست رقم 6 باللودر وغ
+ طيها تاني بالمشمع وشوف هل الكمبوست استو
+ ى (لون غامق، ريحة تراب، مفيش سخونة)\n\nصفح
+ ة البرنامج والخطوة متعلّمة بالأصفر:\nhttps:
+ //tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/compost-turn-6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 6 
+ باللودر وغطيها تاني بالمشمع وشوف هل الك
+ مبوست استوى (لون غامق، ريحة تراب، مفيش س
+ خونة)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 6 ب
+ اللودر وغطيها تاني بالمشمع وشوف هل الكم
+ بوست استوى (لون غامق، ريحة تراب، مفيش سخ
+ ونة)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-heading@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🟢 القمح بعد طرد السنابل: رشة زنك + بو
+ رون
+DESCRIPTION:القمح بعد طرد السنابل: رشة زنك + بو
+ رون\n\nصفحة البرنامج والخطوة متعلّمة بال
+ أصفر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-head
+ ing.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatfert-heading.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح بعد طرد السنابل: ر
+ شة زنك + بورون
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح بعد طرد السنابل: ر
+ شة زنك + بورون
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f100@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 100 يوم: نوفاكيو + لتر نترات بوتاسي
+ وم أو سترات (ناحية الأبراج 11 مارس، ناحية 
+ المبنى 12 مارس)
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 100 يوم: نوفاكيو + لتر نترات بوتاسي
+ وم أو سترات (ناحية الأبراج 11 مارس، ناحية 
+ المبنى 12 مارس)\n\nصفحة البرنامج والخطوة م
+ تعلّمة بالأصفر:\nhttps://tamelasar-sketch.github.io/Fetra/ca
+ l/ar/potfert-f100.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-f100.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 100 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 11 ما
+ رس، ناحية المبنى 12 مارس)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 100 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 11 ما
+ رس، ناحية المبنى 12 مارس)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q8@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 البرسيم رشة نوفاكيو 8: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 8: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q8.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q8.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 8: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 8: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c3@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 البرسيم الحشة 3: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 3: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 3: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 3: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q9@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🟢 البرسيم رشة نوفاكيو 9: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 9: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q9.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q9.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 9: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 9: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c4@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:🟢 البرسيم الحشة 4: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 4: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 4: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 4: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-fboron@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. قبل التقليع بـ 15 يوم: لتر بورون 15% (ناح
+ ية الأبراج 15 أبريل، ناحية المبنى 16 أبريل
+ )
+DESCRIPTION:رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. قبل التقليع بـ 15 يوم: لتر بورون 15% (ناح
+ ية الأبراج 15 أبريل، ناحية المبنى 16 أبريل
+ )\n\nصفحة البرنامج والخطوة متعلّمة بالأصف
+ ر:\nhttps://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-fboron.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/potfert-fboron.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. قبل التقليع بـ 15 يوم: لتر بو
+ رون 15% (ناحية الأبراج 15 أبريل، ناحية المب
+ نى 16 أبريل)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. قبل التقليع بـ 15 يوم: لتر بو
+ رون 15% (ناحية الأبراج 15 أبريل، ناحية المب
+ نى 16 أبريل)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q10@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:🟢 البرسيم رشة نوفاكيو 10: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 10: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q10.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q10.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 10: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 10: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q11@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🟢 البرسيم رشة نوفاكيو 11: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 11: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q11.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q11.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 11: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 11: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c5@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🟢 البرسيم الحشة 5: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 5: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 5: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 5: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-harvest@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:🟢 القمح (تقاوي كتير): وقت الحصاد احص
+ د 3 مربعات متر في متر، عد السنابل ووزن ال
+ حب، واكتب لو فيه رقاد؛ قارن بالقمح العاد
+ ي (حوالي 21 أردب للفدان)
+DESCRIPTION:القمح (تقاوي كتير): وقت الحصاد احصد
+  3 مربعات متر في متر، عد السنابل ووزن الح
+ ب، واكتب لو فيه رقاد؛ قارن بالقمح العادي
+  (حوالي 21 أردب للفدان)\n\nصفحة البرنامج وا
+ لخطوة متعلّمة بالأصفر:\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/ar/wheatseed-harvest.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/wheatseed-harvest.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): وقت ا
+ لحصاد احصد 3 مربعات متر في متر، عد السناب
+ ل ووزن الحب، واكتب لو فيه رقاد؛ قارن بال
+ قمح العادي (حوالي 21 أردب للفدان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): وقت ا
+ لحصاد احصد 3 مربعات متر في متر، عد السناب
+ ل ووزن الحب، واكتب لو فيه رقاد؛ قارن بال
+ قمح العادي (حوالي 21 أردب للفدان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q12@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:🟢 البرسيم رشة نوفاكيو 12: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:البرسيم رشة نوفاكيو 12: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)\n\nصفحة 
+ البرنامج والخطوة متعلّمة بالأصفر:\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/ar/clovfert-q12.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-q12.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 12: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 12: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c6@fetra.farm
+DTSTAMP:20261205T072037Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🟢 البرسيم الحشة 6: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:البرسيم الحشة 6: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة\n\nصفحة البرن
+ امج والخطوة متعلّمة بالأصفر:\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/ar/clovfert-c6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/ar/clovfert-c6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 6: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 6: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
