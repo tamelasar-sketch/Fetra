@@ -1,0 +1,1883 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fetra//Farm calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fetra مزرعة
+X-WR-TIMEZONE:Africa/Cairo
+X-APPLE-CALENDAR-COLOR:#2E7D32
+X-WR-CALDESC:Fetra farm: sprays\, fertiliser and irrigation (wheat\, potat
+ o\, clover)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fetra-compost-visit@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🔴 الأحد 6 ديسمبر: زيارة م. عمر الهوار
+ ي (رويال جرين) وعمل أول مكمورة كمبوست. ال
+ مطر متوقع الأحد (حوالي 57%)، فغطي الكومة ب
+ مشمع بعد ما تتعمل
+DESCRIPTION:Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits and builds
+  the first compost pile. Rain forecast (~57%): cover the pile with plasti
+ c once built\n\nT\, 4 Dec. Eng. Omar El-Hawary\, Royal Green technical su
+ pport manager (01118437687 / 01070715731). Rain is forecast Sun 6 Dec (ab
+ out 57%\, showers around midday to evening)\, so have plastic sheets and 
+ sandbags ready and cover the pile as soon as it is built. Write down with
+  Eng. Omar: size of the pile\, what went in (manure loads\, straw\, sulph
+ ur\, super\, Nova Plus) and the date\, so the turning dates can follow. I
+ f this is the fasolia compost pile (Dr Salem plan\, due 15 Dec)\, tick th
+ at one too. Priority colour: red = now.\n\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/compost-visit.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-visit.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الأحد 6 ديسمبر: زيارة م. 
+ عمر الهواري (رويال جرين) وعمل أول مكمورة 
+ كمبوست. المطر متوقع الأحد (حوالي 57%)، فغط
+ ي الكومة بمشمع بعد ما تتعمل
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الأحد 6 ديسمبر: زيارة م. ع
+ مر الهواري (رويال جرين) وعمل أول مكمورة ك
+ مبوست. المطر متوقع الأحد (حوالي 57%)، فغطي 
+ الكومة بمشمع بعد ما تتعمل
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-ask-rg@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🟠 القمح (تقاوي كتير): اسأل رويال جري
+ ن يعدّلوا البرنامج إزاي عشان الزرعة أكث
+ ف 3–4 مرات من الطبيعي: النترات، سلفات الب
+ وتاسيوم بدري، منظم نمو ضد الرقاد، ورشة ل
+ لصدأ والبياض
+DESCRIPTION:Wheat heavy seed: ask Royal Green how to adjust the wheat prog
+ ramme for a stand about 3–4 times too thick (tiny Hag Ahmed plot)\n\nAs
+ k Royal Green (Eng. Omar El-Hawary 01118437687) before the first water af
+ ter planting (24–28 Dec): 1) keep the 14 kg nitrate as it is\, not more
+ ? 2) bring the potassium sulphate (3rd irrigation) forward to about day 4
+ 5–50 (17–22 Jan) to stiffen stems? 3) an anti-lodging growth regulato
+ r at the start of stem elongation (about day 50–55): yes or no\, which 
+ product? 4) their product for rust and powdery mildew if spots show. 5) i
+ s thinning worth it if the 21 Dec count is over 200 plants in a 50 × 50 
+ cm square? Study on the Wheat page. Priority colour: amber = soon.\n\nhtt
+ ps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): اسأل 
+ رويال جرين يعدّلوا البرنامج إزاي عشان ا
+ لزرعة أكثف 3–4 مرات من الطبيعي: النترات، 
+ سلفات البوتاسيوم بدري، منظم نمو ضد الرق
+ اد، ورشة للصدأ والبياض
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): اسأل 
+ رويال جرين يعدّلوا البرنامج إزاي عشان ا
+ لزرعة أكثف 3–4 مرات من الطبيعي: النترات، 
+ سلفات البوتاسيوم بدري، منظم نمو ضد الرق
+ اد، ورشة للصدأ والبياض
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q2@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟠 البرسيم رشة نوفاكيو 2: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:Clover Nova Q spray 2: 3.3 L a feddan in 200 L water\n\nAbout 
+ 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. If a spray falls i
+ n the week before a cut\, give it just after the cut instead. Priority co
+ lour: amber = soon.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovf
+ ert-q2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 2: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 2: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-rg-buy@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🟠 اشتري حاجات رويال جرين للبطاطس لل
+ ـ8.3 فدان الكيماوي قبل أول رية: 50 جركن نوف
+ ابلس، 84 كيلو ماب، 9 ماغنسيوم 25 كيلو، 9 نتر
+ ات كالسيوم، 17 سلفات بوتاسيوم 25 كيلو، منج
+ نيز مخلبي 57 كيلو، زنك 17، حديد 17، وفسفور ر
+ ش 13 كيلو، نوفاكيو 4 رشات، كالسيوم بورون 9 
+ لتر، نترات/سترات بوتاسيوم 17 لتر، بورون 15
+ % 9 لتر
+DESCRIPTION:Buy Royal Green's potato items for the 8.3 conventional feddan
+  before the first watering: 50 Nova Plus\, 84 kg MAP\, 9 magnesium sulpha
+ te 25 kg\, 9 calcium nitrate\, 17 potassium sulphate 25 kg\, chelated Mn 
+ 57 kg\, Zn 17 kg\, Fe 17 kg\, plus foliar phosphorus 13 kg\, Nova Q 4 spr
+ ays\, calcium-boron 9 L\, potassium nitrate/citrate 17 L\, boron 15% 9 L\
+ n\nFrom the Royal Green PDF\, for 10 feddan minus the 1.67 organic. Balig
+ h's nitrogen and 4 potassium bags are in the other buy to-do. Ask Royal G
+ reen for prices and log bills under Potato\, Hag Ahmed. Priority colour: 
+ amber = soon.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfert-rg-
+ buy.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-rg-buy.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: اشتري حاجات رويال جرين 
+ للبطاطس للـ8.3 فدان الكيماوي قبل أول رية: 
+ 50 جركن نوفابلس، 84 كيلو ماب، 9 ماغنسيوم 25 
+ كيلو، 9 نترات كالسيوم، 17 سلفات بوتاسيوم 2
+ 5 كيلو، منجنيز مخلبي 57 كيلو، زنك 17، حديد 1
+ 7، وفسفور رش 13 كيلو، نوفاكيو 4 رشات، كالس
+ يوم بورون 9 لتر، نترات/سترات بوتاسيوم 17 ل
+ تر، بورون 15% 9 لتر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: اشتري حاجات رويال جرين ل
+ لبطاطس للـ8.3 فدان الكيماوي قبل أول رية: 50
+  جركن نوفابلس، 84 كيلو ماب، 9 ماغنسيوم 25 ك
+ يلو، 9 نترات كالسيوم، 17 سلفات بوتاسيوم 25 
+ كيلو، منجنيز مخلبي 57 كيلو، زنك 17، حديد 17
+ ، وفسفور رش 13 كيلو، نوفاكيو 4 رشات، كالسي
+ وم بورون 9 لتر، نترات/سترات بوتاسيوم 17 لت
+ ر، بورون 15% 9 لتر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-stand@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 القمح (القطعة الصغيرة جدًا): التقا
+ وي كانت كتير. عد النباتات في 3 مربعات 50×50 
+ سم وصورها وابعتها لكلود. راقب الرقاد وال
+ صدأ والبياض الدقيقي، ومتزودش آزوت عن ال
+ برنامج
+DESCRIPTION:Wheat\, tiny Hag Ahmed plot: seed was heavy\, count plants in 
+ 3 squares of 50 × 50 cm and send photos\; watch for lodging\, rust and m
+ ildew\, no extra nitrogen\n\nBecause of the heavy seed rate (one 50 kg ba
+ g on about 1\,000–1\,238 m²\, 170–210 kg a feddan against a normal 5
+ 0–60). Count the plants in 3 squares of 50 × 50 cm before the first wa
+ ter and send photos. What the count means (study on the Wheat page): abou
+ t 60 a square = normal rate\; 90–150 = thick\, manage for standing\; 16
+ 0–210 = what the study expects from this seed\; over 200 = very thick\,
+  ask Royal Green about thinning the thickest patches. Watch for lodging\,
+  rust and powdery mildew. Do not add nitrogen beyond the programme\; ask 
+ Royal Green (Eng. Omar El-Hawary 01118437687) whether to change the nitra
+ te dose. Priority colour: amber = soon.\n\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/wheatfert-stand.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-stand.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (القطعة الصغيرة ج
+ دًا): التقاوي كانت كتير. عد النباتات في 3 
+ مربعات 50×50 سم وصورها وابعتها لكلود. راقب
+  الرقاد والصدأ والبياض الدقيقي، ومتزودش
+  آزوت عن البرنامج
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (القطعة الصغيرة جد
+ ًا): التقاوي كانت كتير. عد النباتات في 3 م
+ ربعات 50×50 سم وصورها وابعتها لكلود. راقب 
+ الرقاد والصدأ والبياض الدقيقي، ومتزودش 
+ آزوت عن البرنامج
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-1@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 قلب كومة الكمبوست رقم 1 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 1 of 6\, Mon 21 Dec)\n\nEvery 15 days after the pile was built on 6 Dec (
+ turn 1 of 6\, about 90 days in all). Turn the whole pile with the loader\
+ , add water if it is dry inside (a squeezed handful should feel damp\, no
+ t dripping)\, then cover it back with the plastic and weigh the edges dow
+ n. Priority colour: amber = soon.\n\nhttps://tamelasar-sketch.github.io/F
+ etra/cal/compost-turn-1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 1 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 1 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-water-remind@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🟠 القمح: فاضل 3 أيام على أول رية بعد 
+ الزراعة (يوم 19). الري بين 24 و28 ديسمبر (يوم 
+ 21–25)، مش بعد يوم 25
+DESCRIPTION:Wheat: 3 days to the first water after planting (day 19). Irri
+ gate between 24 and 28 Dec (day 21–25)\, no later than day 25\n\nT\, 4 
+ Dec: alarm at 19 days\, first water at 21–25 days at the most. Planted 
+ 3 Dec\, so day 19 = Tue 22 Dec and the window is Thu 24 to Mon 28 Dec. Th
+ e Nova Plus + nitrate dose goes with this water (see the next to-do). Als
+ o on the Fetra iPhone calendar with alerts 3 days before and on the day. 
+ Priority colour: amber = soon.\n\nhttps://tamelasar-sketch.github.io/Fetr
+ a/cal/wheatfert-water-remind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-water-remind.ht
+ ml
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: فاضل 3 أيام على أو
+ ل رية بعد الزراعة (يوم 19). الري بين 24 و28 دي
+ سمبر (يوم 21–25)، مش بعد يوم 25
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: فاضل 3 أيام على أو
+ ل رية بعد الزراعة (يوم 19). الري بين 24 و28 دي
+ سمبر (يوم 21–25)، مش بعد يوم 25
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potirr-remind@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:🟠 البطاطس: يوم 21 من الزراعة. أول رية 
+ لازم تكون بين يوم 25 و30: ناحية الأبراج 26–3
+ 1 ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير
+DESCRIPTION:Potatoes: day 21. First watering due at day 25–30: towers si
+ de 26–31 Dec\, building side 27 Dec–1 Jan\n\nT\, 4 Dec: reminder at 2
+ 1 days\, first watering at 25–30 days. Towers side planted Tue 1 Dec (d
+ ay 21 = 22 Dec\, window 26–31 Dec)\; building side Wed 2 Dec (day 21 = 
+ 23 Dec\, window 27 Dec–1 Jan). Watering 1 with its fertiliser is set fo
+ r 31 Dec towers / 1 Jan building (day 30). Organic trial: water only\, no
+  chemical. Also on the Fetra iPhone calendar with alerts 3 days before an
+ d on the day. Priority colour: amber = soon.\n\nhttps://tamelasar-sketch.
+ github.io/Fetra/cal/potirr-remind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potirr-remind.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس: يوم 21 من الزراع
+ ة. أول رية لازم تكون بين يوم 25 و30: ناحية ا
+ لأبراج 26–31 ديسمبر، ناحية المبنى 27 ديسمب
+ ر–1 يناير
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس: يوم 21 من الزراع
+ ة. أول رية لازم تكون بين يوم 25 و30: ناحية ا
+ لأبراج 26–31 ديسمبر، ناحية المبنى 27 ديسمب
+ ر–1 يناير
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr2@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🟠 القمح أول رية بعد الزراعة (المحاي
+ اة)، يوم 21–25 = من الخميس 24 لحد الاتنين 28 د
+ يسمبر، القطعة الصغيرة جدًا: 6 لتر نوفابل
+ س في حوالي 60 لتر مية + 14 كجم نترات
+DESCRIPTION:Wheat first water after planting (al-mohayah)\, day 21–25 = 
+ Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~60 L water 
+ + 14 kg ammonium nitrate\n\nT\, 4 Dec: first water at 21–25 days at the
+  most (programme said ~30 days\, moved from 2 Jan). Alarm on day 19 (22 D
+ ec) on the Fetra iPhone calendar. Nova Plus / Nova Q never mixed with any
+  other fertiliser\; nitrate goes in separately. Heavy seed rate: no extra
+  nitrogen. Royal Green wheat programme\, flood irrigation (Wheat page). P
+ riority colour: amber = soon.\n\nhttps://tamelasar-sketch.github.io/Fetra
+ /cal/wheatfert-irr2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح أول رية بعد الزرا
+ عة (المحاياة)، يوم 21–25 = من الخميس 24 لحد ا
+ لاتنين 28 ديسمبر، القطعة الصغيرة جدًا: 6 ل
+ تر نوفابلس في حوالي 60 لتر مية + 14 كجم نترا
+ ت
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح أول رية بعد الزراع
+ ة (المحاياة)، يوم 21–25 = من الخميس 24 لحد ال
+ اتنين 28 ديسمبر، القطعة الصغيرة جدًا: 6 لت
+ ر نوفابلس في حوالي 60 لتر مية + 14 كجم نترات
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-wheat-water1@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261229
+SUMMARY:🔴 القمح: أول رية بين يوم 21 و25 (24–28 دي
+ سمبر)، مش بعد 28
+DESCRIPTION:Wheat first-water window (day 21–25)\, tiny Hag Ahmed plot: 
+ irrigate by Mon 28 Dec at the latest\n\nPlanted 3 Dec. T: first water 21
+ –25 days at the most. Nova Plus 6 L + 14 kg nitrate go with it.\n\nhttp
+ s://tamelasar-sketch.github.io/Fetra/cal/win-wheat-water1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/win-wheat-water1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: أول رية بين يوم 21 
+ و25 (24–28 ديسمبر)، مش بعد 28
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: أول رية بين يوم 21 
+ و25 (24–28 ديسمبر)، مش بعد 28
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-towers@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:🔴 البطاطس ناحية الأبراج: أول رية بي
+ ن 26 و31 ديسمبر
+DESCRIPTION:Potato first-watering window\, towers side (day 25–30): 26
+ –31 Dec\n\nPlanted Tue 1 Dec. T: first watering 25–30 days after plan
+ ting. Fertiliser plan: 31 Dec.\n\nhttps://tamelasar-sketch.github.io/Fetr
+ a/cal/win-pot-water1-towers.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/win-pot-water1-towers.htm
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس ناحية الأبراج: 
+ أول رية بين 26 و31 ديسمبر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس ناحية الأبراج: أ
+ ول رية بين 26 و31 ديسمبر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-win-pot-water1-building@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270102
+SUMMARY:🔴 البطاطس ناحية المبنى: أول رية بين 
+ 27 ديسمبر و1 يناير
+DESCRIPTION:Potato first-watering window\, building side incl. organic tri
+ al (day 25–30): 27 Dec–1 Jan\n\nPlanted Wed 2 Dec. Organic trial: wat
+ er only\, no chemical. Fertiliser plan on the conventional part: 1 Jan.\n
+ \nhttps://tamelasar-sketch.github.io/Fetra/cal/win-pot-water1-building.ht
+ ml
+URL:https://tamelasar-sketch.github.io/Fetra/cal/win-pot-water1-building.h
+ tml
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البطاطس ناحية المبنى: أ
+ ول رية بين 27 ديسمبر و1 يناير
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البطاطس ناحية المبنى: أو
+ ل رية بين 27 ديسمبر و1 يناير
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq-start@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🟠 القمح: بداية رش نوفاكيو، رشة كل 15 
+ يوم حسب مرحلة النمو والجو
+DESCRIPTION:Wheat: start Nova Q foliar sprays\, one every 15 days by growt
+ h stage and weather\n\nStart day is an estimate (~25 days after planting)
+ \; the programme gives none. Focus sprays at 70\, 80\, 90 days have their
+  own to-dos. Nova Plus / Nova Q never mixed with any other fertiliser. Ro
+ yal Green wheat programme\, flood irrigation (Wheat page). Priority colou
+ r: amber = soon.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfer
+ t-novaq-start.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq-start.htm
+ l
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح: بداية رش نوفاكيو
+ ، رشة كل 15 يوم حسب مرحلة النمو والجو
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح: بداية رش نوفاكيو،
+  رشة كل 15 يوم حسب مرحلة النمو والجو
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:🟠 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عند إنبات 90%: نوفاكيو + نص كيلو فسفور (
+ ناحية الأبراج 28 ديسمبر، ناحية المبنى 29 د
+ يسمبر)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. At 90% emergence
+ : Nova Q + half a kilo phosphorus (towers side Mon 28 Dec\, building side
+  Tue 29 Dec)\n\nAbout 4 weeks after planting\; spray when 90% of the plan
+ ts are up\, so check the field first. Conventional feddan. Organic trial 
+ gets only the Nova Q part (bio option)\, nothing else. Not just before ra
+ in. Priority colour: amber = soon.\n\nhttps://tamelasar-sketch.github.io/
+ Fetra/cal/potfert-f90.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f90.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عند إنبات 90%: نوفاكيو + نص كي
+ لو فسفور (ناحية الأبراج 28 ديسمبر، ناحية 
+ المبنى 29 ديسمبر)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عند إنبات 90%: نوفاكيو + نص كي
+ لو فسفور (ناحية الأبراج 28 ديسمبر، ناحية 
+ المبنى 29 ديسمبر)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d2@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:🟠 الرية الأولى للبطاطس (أول رية بعد 
+ الزراعة، حوالي شهر): 3 يوريا للفدان (رشة ب
+ ليغ التانية) + 2 جركن نوفابلس (ناحية الأبر
+ اج 31 ديسمبر، ناحية المبنى 1 يناير)
+DESCRIPTION:Potato watering 1 (first after planting\, about a month): 3 ur
+ ea a feddan (Baligh's dose 2) + 2 Nova Plus (towers side Thu 31 Dec\, bui
+ lding side Fri 1 Jan)\n\nT\, 4 Dec: first watering at 25–30 days after 
+ planting\, so moved one day to day 30 on each side (was 1 and 2 Jan). Roy
+ al Green's PDF has 2 ammonium nitrate here\; Baligh's 3 urea is used inst
+ ead. Conventional feddan only\, never the organic trial. Later waterings 
+ stay every ~14 days from about 1 Jan. Priority colour: amber = soon.\n\nh
+ ttps://tamelasar-sketch.github.io/Fetra/cal/potfert-d2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-d2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الأولى للبطاطس (أ
+ ول رية بعد الزراعة، حوالي شهر): 3 يوريا لل
+ فدان (رشة بليغ التانية) + 2 جركن نوفابلس (ن
+ احية الأبراج 31 ديسمبر، ناحية المبنى 1 ين
+ اير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الأولى للبطاطس (أو
+ ل رية بعد الزراعة، حوالي شهر): 3 يوريا للف
+ دان (رشة بليغ التانية) + 2 جركن نوفابلس (نا
+ حية الأبراج 31 ديسمبر، ناحية المبنى 1 ينا
+ ير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q3@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🟢 البرسيم رشة نوفاكيو 3: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:Clover Nova Q spray 3: 3.3 L a feddan in 200 L water\n\nAbout 
+ 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. If a spray falls i
+ n the week before a cut\, give it just after the cut instead. Priority co
+ lour: green = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/clov
+ fert-q3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 3: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 3: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-2@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🟢 قلب كومة الكمبوست رقم 2 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 2 of 6\, Tue 05 Jan)\n\nEvery 15 days after the pile was built on 6 Dec (
+ turn 2 of 6\, about 90 days in all). Turn the whole pile with the loader\
+ , add water if it is dry inside (a squeezed handful should feel damp\, no
+ t dripping)\, then cover it back with the plastic and weigh the edges dow
+ n. Priority colour: green = routine.\n\nhttps://tamelasar-sketch.github.i
+ o/Fetra/cal/compost-turn-2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 2 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 2 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-tillers@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🟢 القمح (تقاوي كتير): يوم 35، عد الخلف
+ ات (الفروع الجانبية) في 10 نباتات وبص على 
+ لون الورق وصوّر
+DESCRIPTION:Wheat heavy seed: day 35 check\, count side shoots (tillers) o
+ n 10 plants and note the leaf colour\; send photos\n\nNormal-rate wheat h
+ as 2–4 side shoots a plant by now\; a very thick stand often has 0–1.
+  Pale yellow-green leaves mean nitrogen is short for so many plants: ask 
+ Royal Green before adding any (more nitrogen = more lodging). Study on th
+ e Wheat page. Priority colour: green = later.\n\nhttps://tamelasar-sketch
+ .github.io/Fetra/cal/wheatseed-tillers.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-tillers.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): يوم 35
+ ، عد الخلفات (الفروع الجانبية) في 10 نباتا
+ ت وبص على لون الورق وصوّر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): يوم 35
+ ، عد الخلفات (الفروع الجانبية) في 10 نباتا
+ ت وبص على لون الورق وصوّر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-micro@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🟢 القمح رشة عناصر صغرى: حديد + زنك + م
+ نجنيز
+DESCRIPTION:Wheat micronutrient spray: iron + zinc + manganese\n\nDay is a
+ n estimate (~40 days\, tillering)\; the programme gives none. Not on a No
+ va Q day. Royal Green wheat programme\, flood irrigation (Wheat page). Pr
+ iority colour: green = later.\n\nhttps://tamelasar-sketch.github.io/Fetra
+ /cal/wheatfert-micro.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-micro.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة عناصر صغرى: حد
+ يد + زنك + منجنيز
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة عناصر صغرى: حد
+ يد + زنك + منجنيز
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f45@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 45 يوم: نوفاكيو + كيلو فسفور (ناحية 
+ الأبراج 15 يناير، ناحية المبنى 16 يناير)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 45 days: Nov
+ a Q + 1 kg phosphorus (towers side Fri 15 Jan\, building side Sat 16 Jan)
+ \n\nSame day as watering 2: spray a day or two after the water\, not the 
+ same day. Conventional feddan. Organic trial gets only the Nova Q part (b
+ io option)\, nothing else. Not just before rain. Priority colour: green =
+  routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfert-f45.htm
+ l
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f45.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 45 يوم: نوفاكيو + كيلو فس
+ فور (ناحية الأبراج 15 يناير، ناحية المبنى
+  16 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 45 يوم: نوفاكيو + كيلو فس
+ فور (ناحية الأبراج 15 يناير، ناحية المبنى
+  16 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d3@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:🟢 الرية التانية للبطاطس: 3 شكاير يور
+ يا أو نترات (رشة بليغ التالتة) + 1 نوفابلس 
+ + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 3 كيلو منج
+ نيز مخلبي + 1 زنك + 1 حديد للفدان (ناحية الأ
+ براج 15 يناير، ناحية المبنى 16 يناير)
+DESCRIPTION:Potato watering 2: 3 bags urea or nitrate (Baligh's dose 3) + 
+ 1 Nova Plus + 10 kg MAP + 1 magnesium sulphate 25 kg + 3 kg chelated Mn +
+  1 kg Zn + 1 kg Fe a feddan (towers side Fri 15 Jan\, building side Sat 1
+ 6 Jan)\n\nMoved from 9 Jan to the second watering (about 14 days after th
+ e first). Bottom side only for the nitrogen. Conventional feddan only\, n
+ ever the organic trial. Dates follow the first watering on about 1 Jan an
+ d then every ~14 days\; tell Claude if the watering date moves. Priority 
+ colour: green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/
+ potfert-d3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-d3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية التانية للبطاطس: 3
+  شكاير يوريا أو نترات (رشة بليغ التالتة) +
+  1 نوفابلس + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو +
+  3 كيلو منجنيز مخلبي + 1 زنك + 1 حديد للفدان 
+ (ناحية الأبراج 15 يناير، ناحية المبنى 16 ي
+ ناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية التانية للبطاطس: 3 
+ شكاير يوريا أو نترات (رشة بليغ التالتة) + 
+ 1 نوفابلس + 10 كيلو ماب + 1 ماغنسيوم 25 كيلو + 
+ 3 كيلو منجنيز مخلبي + 1 زنك + 1 حديد للفدان (
+ ناحية الأبراج 15 يناير، ناحية المبنى 16 ين
+ اير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c1@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 البرسيم الحشة 1: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 1 (~17 Jan): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is
+  an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\;
+  move it to the real cut. Priority colour: green = later.\n\nhttps://tame
+ lasar-sketch.github.io/Fetra/cal/clovfert-c1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c1.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 1: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 1: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-scout@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 القمح (تقاوي كتير): ابدأ كشف أسبوع
+ ي على الصدأ والبياض الدقيقي، والرش بس لم
+ ا أول بقع تظهر
+DESCRIPTION:Wheat heavy seed: start a weekly check for rust and powdery mi
+ ldew (spray only when the first spots show)\n\nA thick stand keeps the le
+ aves wet and shaded\, which suits yellow rust (cool damp weather\, Jan–
+ Feb in the Delta) and powdery mildew. Each week walk the plot in a W\, lo
+ ok at 20 plants: yellow or orange powder in stripes or spots = rust\; whi
+ te flour-like patches = mildew. First spots: photo to Claude and Royal Gr
+ een\, spray their product. Until about day 120. Priority colour: green = 
+ later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-scout.ht
+ ml
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-scout.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): ابدأ 
+ كشف أسبوعي على الصدأ والبياض الدقيقي، و
+ الرش بس لما أول بقع تظهر
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): ابدأ 
+ كشف أسبوعي على الصدأ والبياض الدقيقي، و
+ الرش بس لما أول بقع تظهر
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q4@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 البرسيم رشة نوفاكيو 4: 3.3 لتر للفدا
+ ن على 200 لتر مية
+DESCRIPTION:Clover Nova Q spray 4: 3.3 L a feddan in 200 L water\n\nAbout 
+ 6.3 L for 1.9 fd (5 L per 300 L water). Every 15 days. If a spray falls i
+ n the week before a cut\, give it just after the cut instead. Priority co
+ lour: green = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/clov
+ fert-q4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 4: 3.3
+  لتر للفدان على 200 لتر مية
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 4: 3.3 
+ لتر للفدان على 200 لتر مية
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-3@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🟢 قلب كومة الكمبوست رقم 3 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 3 of 6\, Wed 20 Jan)\n\nEvery 15 days after the pile was built on 6 Dec (
+ turn 3 of 6\, about 90 days in all). Turn the whole pile with the loader\
+ , add water if it is dry inside (a squeezed handful should feel damp\, no
+ t dripping)\, then cover it back with the plastic and weigh the edges dow
+ n. Priority colour: green = routine.\n\nhttps://tamelasar-sketch.github.i
+ o/Fetra/cal/compost-turn-3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 3 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 3 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-lodging@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:🟢 القمح (تقاوي كتير): يوم 52، قرار منع
+  الرقاد أول ما الساق يبدأ يطول (أول عقدة 
+ تتحس تحت)؛ الرش بس لو رويال جرين وافقوا
+DESCRIPTION:Wheat heavy seed: day 52\, anti-lodging decision at the start 
+ of stem elongation (first knot felt at the base of the stem)\; spray only
+  if Royal Green agrees\n\nSqueeze the base of 5 main stems: a hard knot 1
+ –2 cm above the soil = stem elongation has started\; the window for a s
+ tem-strengthening spray is about 1–2 weeks. Thin stems that lean at thi
+ s stage point to lodging later. Potassium sulphate and the calcium + boro
+ n spray (1 Feb) also help the stems. Priority colour: green = later.\n\nh
+ ttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-lodging.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-lodging.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): يوم 52
+ ، قرار منع الرقاد أول ما الساق يبدأ يطول 
+ (أول عقدة تتحس تحت)؛ الرش بس لو رويال جري
+ ن وافقوا
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): يوم 52
+ ، قرار منع الرقاد أول ما الساق يبدأ يطول 
+ (أول عقدة تتحس تحت)؛ الرش بس لو رويال جري
+ ن وافقوا
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f55@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 55 يوم: 500 جرام حديد + 250 جرام زنك + 250
+  جرام منجنيز (ناحية الأبراج 25 يناير، ناح
+ ية المبنى 26 يناير)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 55 days: 500
+  g iron + 250 g zinc + 250 g manganese (towers side Mon 25 Jan\, building
+  side Tue 26 Jan)\n\nConventional feddan. Organic trial gets only the Nov
+ a Q part (bio option)\, nothing else. Not just before rain. Priority colo
+ ur: green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potf
+ ert-f55.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f55.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 55 يوم: 500 جرام حديد + 250 ج
+ رام زنك + 250 جرام منجنيز (ناحية الأبراج 25 
+ يناير، ناحية المبنى 26 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 55 يوم: 500 جرام حديد + 250 ج
+ رام زنك + 250 جرام منجنيز (ناحية الأبراج 25 
+ يناير، ناحية المبنى 26 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-irr3@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🟢 القمح الرية التالتة، القطعة الصغ
+ يرة جدًا: 6 لتر نوفابلس في حوالي 60 لتر مية
+  + 14 كجم سلفات بوتاسيوم
+DESCRIPTION:Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nova Plus in ~
+ 60 L water + 14 kg potassium sulphate\n\nDay is an estimate (~25 days aft
+ er the 2nd)\; the programme gives none. Nova Plus / Nova Q never mixed wi
+ th any other fertiliser. Royal Green wheat programme\, flood irrigation (
+ Wheat page). Priority colour: green = later.\n\nhttps://tamelasar-sketch.
+ github.io/Fetra/cal/wheatfert-irr3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح الرية التالتة، ال
+ قطعة الصغيرة جدًا: 6 لتر نوفابلس في حوالي
+  60 لتر مية + 14 كجم سلفات بوتاسيوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح الرية التالتة، ال
+ قطعة الصغيرة جدًا: 6 لتر نوفابلس في حوالي
+  60 لتر مية + 14 كجم سلفات بوتاسيوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d4@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+SUMMARY:🟢 الرية التالتة للبطاطس: 3 شكاير يور
+ يا أو نترات + 4 سلفات بوتاسيوم 50 كيلو (رشة 
+ بليغ الرابعة) + 2 نوفابلس + 1 نترات كالسيوم
+  للفدان (ناحية الأبراج 29 يناير، ناحية ال
+ مبنى 30 يناير)
+DESCRIPTION:Potato watering 3: 3 bags urea or nitrate + 4 potassium sulpha
+ te 50 kg (Baligh's dose 4) + 2 Nova Plus + 1 calcium nitrate a feddan (to
+ wers side Fri 29 Jan\, building side Sat 30 Jan)\n\nMoved from 23 Jan to 
+ the third watering. Potassium in a 200 L barrel each side\, or nano bucke
+ ts. Calcium nitrate is from Royal Green (Baligh's programme has no calciu
+ m). Conventional feddan only\, never the organic trial. Dates follow the 
+ first watering on about 1 Jan and then every ~14 days\; tell Claude if th
+ e watering date moves. Priority colour: green = routine.\n\nhttps://tamel
+ asar-sketch.github.io/Fetra/cal/potfert-d4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-d4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية التالتة للبطاطس: 3
+  شكاير يوريا أو نترات + 4 سلفات بوتاسيوم 50
+  كيلو (رشة بليغ الرابعة) + 2 نوفابلس + 1 نتر
+ ات كالسيوم للفدان (ناحية الأبراج 29 يناير
+ ، ناحية المبنى 30 يناير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية التالتة للبطاطس: 3 
+ شكاير يوريا أو نترات + 4 سلفات بوتاسيوم 50 
+ كيلو (رشة بليغ الرابعة) + 2 نوفابلس + 1 نترا
+ ت كالسيوم للفدان (ناحية الأبراج 29 يناير،
+  ناحية المبنى 30 يناير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q5@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 البرسيم رشة نوفاكيو 5: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 5: 3.3 L a feddan in 200 L water (6.3 L fo
+ r 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls in
+  the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/clovfert-q5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 5: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 5: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-cab@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🟢 القمح رشة كالسيوم + بورون
+DESCRIPTION:Wheat calcium + boron spray\n\nDay is an estimate (~60 days)\;
+  the programme gives none. Not on a Nova Q day. Royal Green wheat program
+ me\, flood irrigation (Wheat page). Priority colour: green = later.\n\nht
+ tps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-cab.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-cab.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة كالسيوم + بورو
+ ن
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة كالسيوم + بورو
+ ن
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-4@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🟢 قلب كومة الكمبوست رقم 4 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 4 of 6\, Thu 04 Feb)\n\nEvery 15 days after the pile was built on 6 Dec (
+ turn 4 of 6\, about 90 days in all). Turn the whole pile with the loader\
+ , add water if it is dry inside (a squeezed handful should feel damp\, no
+ t dripping)\, then cover it back with the plastic and weigh the edges dow
+ n. Priority colour: green = routine.\n\nhttps://tamelasar-sketch.github.i
+ o/Fetra/cal/compost-turn-4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 4 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 4 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f65@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 65 يوم: 500 جرام حديد + 750 جرام زنك + 500
+  جرام منجنيز (ناحية الأبراج 4 فبراير، ناح
+ ية المبنى 5 فبراير)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 65 days: 500
+  g iron + 750 g zinc + 500 g manganese (towers side Thu 4 Feb\, building 
+ side Fri 5 Feb)\n\nConventional feddan. Organic trial gets only the Nova 
+ Q part (bio option)\, nothing else. Not just before rain. Priority colour
+ : green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfer
+ t-f65.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f65.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 65 يوم: 500 جرام حديد + 750 ج
+ رام زنك + 500 جرام منجنيز (ناحية الأبراج 4 ف
+ براير، ناحية المبنى 5 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 65 يوم: 500 جرام حديد + 750 ج
+ رام زنك + 500 جرام منجنيز (ناحية الأبراج 4 ف
+ براير، ناحية المبنى 5 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f70@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 70 يوم: لتر كالسيوم بورون من شركة م
+ حترمة (ناحية الأبراج 9 فبراير، ناحية الم
+ بنى 10 فبراير)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 70 days: 1 L
+  calcium-boron (a reputable brand) (towers side Tue 9 Feb\, building side
+  Wed 10 Feb)\n\nConventional feddan. Organic trial gets only the Nova Q p
+ art (bio option)\, nothing else. Not just before rain. Priority colour: g
+ reen = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfert-f
+ 70.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f70.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 70 يوم: لتر كالسيوم بورو
+ ن من شركة محترمة (ناحية الأبراج 9 فبراير،
+  ناحية المبنى 10 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 70 يوم: لتر كالسيوم بورو
+ ن من شركة محترمة (ناحية الأبراج 9 فبراير،
+  ناحية المبنى 10 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq70@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 70 ي
+ وم
+DESCRIPTION:Wheat Nova Q focus spray at 70 days\n\nWeather and crop permit
+ ting. Nova Plus / Nova Q never mixed with any other fertiliser. Royal Gre
+ en wheat programme\, flood irrigation (Wheat page). Priority colour: gree
+ n = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-nova
+ q70.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq70.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 70 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 70 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-d5@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+SUMMARY:🟢 الرية الرابعة للبطاطس: 2 شكارة يور
+ يا أو نترات (رشة بليغ الخامسة، آخر آزوت) +
+  1 نوفابلس + 1 سلفات بوتاسيوم 25 كيلو + 3 كيل
+ و منجنيز للفدان (ناحية الأبراج 12 فبراير،
+  ناحية المبنى 13 فبراير)
+DESCRIPTION:Potato watering 4: 2 bags urea or nitrate (Baligh's dose 5\, l
+ ast nitrogen) + 1 Nova Plus + 1 potassium sulphate 25 kg + 3 kg chelated 
+ Mn a feddan (towers side Fri 12 Feb\, building side Sat 13 Feb)\n\nMoved 
+ from 6 Feb to the fourth watering. Total 15 N bags a feddan (4 + 3 + 3 + 
+ 3 + 2). Conventional feddan only\, never the organic trial. Dates follow 
+ the first watering on about 1 Jan and then every ~14 days\; tell Claude i
+ f the watering date moves. Priority colour: green = routine.\n\nhttps://t
+ amelasar-sketch.github.io/Fetra/cal/potfert-d5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-d5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الرابعة للبطاطس: 2
+  شكارة يوريا أو نترات (رشة بليغ الخامسة، 
+ آخر آزوت) + 1 نوفابلس + 1 سلفات بوتاسيوم 25 ك
+ يلو + 3 كيلو منجنيز للفدان (ناحية الأبراج 
+ 12 فبراير، ناحية المبنى 13 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الرابعة للبطاطس: 2 
+ شكارة يوريا أو نترات (رشة بليغ الخامسة، 
+ آخر آزوت) + 1 نوفابلس + 1 سلفات بوتاسيوم 25 ك
+ يلو + 3 كيلو منجنيز للفدان (ناحية الأبراج 
+ 12 فبراير، ناحية المبنى 13 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q6@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🟢 البرسيم رشة نوفاكيو 6: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 6: 3.3 L a feddan in 200 L water (6.3 L fo
+ r 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls in
+  the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/clovfert-q6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 6: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 6: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-5@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🟢 قلب كومة الكمبوست رقم 5 باللودر وغ
+ طيها تاني بالمشمع
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 5 of 6\, Fri 19 Feb)\n\nEvery 15 days after the pile was built on 6 Dec (
+ turn 5 of 6\, about 90 days in all). Turn the whole pile with the loader\
+ , add water if it is dry inside (a squeezed handful should feel damp\, no
+ t dripping)\, then cover it back with the plastic and weigh the edges dow
+ n. Priority colour: green = routine.\n\nhttps://tamelasar-sketch.github.i
+ o/Fetra/cal/compost-turn-5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 5 
+ باللودر وغطيها تاني بالمشمع
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 5 ب
+ اللودر وغطيها تاني بالمشمع
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c2@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 البرسيم الحشة 2: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 2 (~21 Feb): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is
+  an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\;
+  move it to the real cut. Priority colour: green = later.\n\nhttps://tame
+ lasar-sketch.github.io/Fetra/cal/clovfert-c2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c2.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 2: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 2: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-wind@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 القمح (تقاوي كتير): من يوم 80 لحد ال
+ حصاد، بص على توقع الهوا قبل كل رية؛ متسق
+ يش قبل يوم فيه هوا شديد
+DESCRIPTION:Wheat heavy seed: from day 80 to harvest\, check the wind fore
+ cast before every irrigation\; don't water before a windy day\n\nMost lod
+ ging happens when wet soil and a heavy\, thin-stemmed crop meet a strong 
+ wind (spring khamasin). Water lightly\, on calm days\, and not in the 2 d
+ ays before a forecast wind above about 30 km/h. The rain watch in the app
+  shows the week ahead. Priority colour: green = later.\n\nhttps://tamelas
+ ar-sketch.github.io/Fetra/cal/wheatseed-wind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-wind.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): من يو
+ م 80 لحد الحصاد، بص على توقع الهوا قبل كل 
+ رية؛ متسقيش قبل يوم فيه هوا شديد
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): من يو
+ م 80 لحد الحصاد، بص على توقع الهوا قبل كل 
+ رية؛ متسقيش قبل يوم فيه هوا شديد
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq80@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 80 ي
+ وم
+DESCRIPTION:Wheat Nova Q focus spray at 80 days\n\nWeather and crop permit
+ ting. Nova Plus / Nova Q never mixed with any other fertiliser. Royal Gre
+ en wheat programme\, flood irrigation (Wheat page). Priority colour: gree
+ n = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-nova
+ q80.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 80 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 80 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-w5@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:🟢 الرية الخامسة للبطاطس: 1 شكارة سلف
+ ات بوتاسيوم 25 كيلو للفدان (رويال جرين) (ن
+ احية الأبراج 26 فبراير، ناحية المبنى 27 فب
+ راير)
+DESCRIPTION:Potato watering 5: 1 potassium sulphate 25 kg a feddan (Royal 
+ Green) (towers side Fri 26 Feb\, building side Sat 27 Feb)\n\nLast fertil
+ iser watering in the Royal Green programme. Conventional feddan only\, ne
+ ver the organic trial. Dates follow the first watering on about 1 Jan and
+  then every ~14 days\; tell Claude if the watering date moves. Priority c
+ olour: green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/p
+ otfert-w5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-w5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: الرية الخامسة للبطاطس: 1
+  شكارة سلفات بوتاسيوم 25 كيلو للفدان (روي
+ ال جرين) (ناحية الأبراج 26 فبراير، ناحية ا
+ لمبنى 27 فبراير)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: الرية الخامسة للبطاطس: 1 
+ شكارة سلفات بوتاسيوم 25 كيلو للفدان (رويا
+ ل جرين) (ناحية الأبراج 26 فبراير، ناحية ال
+ مبنى 27 فبراير)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f90d@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 90 يوم: نوفاكيو + لتر نترات بوتاسيو
+ م أو سترات (ناحية الأبراج 1 مارس، ناحية ا
+ لمبنى 2 مارس)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 90 days: Nov
+ a Q + 1 L potassium nitrate or citrate (towers side Mon 1 Mar\, building 
+ side Tue 2 Mar)\n\nConventional feddan. Organic trial gets only the Nova 
+ Q part (bio option)\, nothing else. Not just before rain. Priority colour
+ : green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfer
+ t-f90d.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f90d.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 90 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 1 مار
+ س، ناحية المبنى 2 مارس)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 90 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 1 مار
+ س، ناحية المبنى 2 مارس)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-novaq90@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 القمح رشة نوفاكيو المركزة عند 90 ي
+ وم
+DESCRIPTION:Wheat Nova Q focus spray at 90 days\n\nWeather and crop permit
+ ting. Nova Plus / Nova Q never mixed with any other fertiliser. Royal Gre
+ en wheat programme\, flood irrigation (Wheat page). Priority colour: gree
+ n = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-nova
+ q90.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq90.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح رشة نوفاكيو المرك
+ زة عند 90 يوم
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح رشة نوفاكيو المرك
+ زة عند 90 يوم
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q7@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🟢 البرسيم رشة نوفاكيو 7: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 7: 3.3 L a feddan in 200 L water (6.3 L fo
+ r 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls in
+  the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/clovfert-q7.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 7: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 7: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-6@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🟢 قلب كومة الكمبوست رقم 6 باللودر وغ
+ طيها تاني بالمشمع وشوف هل الكمبوست استو
+ ى (لون غامق، ريحة تراب، مفيش سخونة)
+DESCRIPTION:Turn the compost pile with the loader and cover it back (turn 
+ 6 of 6\, Sat 06 Mar) and check if it is ready\n\nEvery 15 days after the 
+ pile was built on 6 Dec (turn 6 of 6\, about 90 days in all). Turn the wh
+ ole pile with the loader\, add water if it is dry inside (a squeezed hand
+ ful should feel damp\, not dripping)\, then cover it back with the plasti
+ c and weigh the edges down. Last planned turn: check if it is ready (dark
+ \, earthy smell\, no heat in the middle). If not\, keep turning every 15 
+ days. Priority colour: green = routine.\n\nhttps://tamelasar-sketch.githu
+ b.io/Fetra/cal/compost-turn-6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: قلب كومة الكمبوست رقم 6 
+ باللودر وغطيها تاني بالمشمع وشوف هل الك
+ مبوست استوى (لون غامق، ريحة تراب، مفيش س
+ خونة)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: قلب كومة الكمبوست رقم 6 ب
+ اللودر وغطيها تاني بالمشمع وشوف هل الكم
+ بوست استوى (لون غامق، ريحة تراب، مفيش سخ
+ ونة)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatfert-heading@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🟢 القمح بعد طرد السنابل: رشة زنك + بو
+ رون
+DESCRIPTION:Wheat after the ears are out: zinc + boron spray\n\nHeading is
+  around day 95–100 for early-December wheat in the Delta (estimate)\; g
+ o by the field. Royal Green wheat programme\, flood irrigation (Wheat pag
+ e). Priority colour: green = later.\n\nhttps://tamelasar-sketch.github.io
+ /Fetra/cal/wheatfert-heading.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-heading.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح بعد طرد السنابل: ر
+ شة زنك + بورون
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح بعد طرد السنابل: ر
+ شة زنك + بورون
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-f100@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. عمر 100 يوم: نوفاكيو + لتر نترات بوتاسي
+ وم أو سترات (ناحية الأبراج 11 مارس، ناحية 
+ المبنى 12 مارس)
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. Age 100 days: No
+ va Q + 1 L potassium nitrate or citrate (towers side Thu 11 Mar\, buildin
+ g side Fri 12 Mar)\n\nConventional feddan. Organic trial gets only the No
+ va Q part (bio option)\, nothing else. Not just before rain. Priority col
+ our: green = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/pot
+ fert-f100.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-f100.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 100 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 11 ما
+ رس، ناحية المبنى 12 مارس)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. عمر 100 يوم: نوفاكيو + لتر نتر
+ ات بوتاسيوم أو سترات (ناحية الأبراج 11 ما
+ رس، ناحية المبنى 12 مارس)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q8@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 البرسيم رشة نوفاكيو 8: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 8: 3.3 L a feddan in 200 L water (6.3 L fo
+ r 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls in
+  the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/clovfert-q8.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q8.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 8: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 8: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c3@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🟢 البرسيم الحشة 3: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 3 (~18 Mar): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is
+  an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\;
+  move it to the real cut. Priority colour: green = later.\n\nhttps://tame
+ lasar-sketch.github.io/Fetra/cal/clovfert-c3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 3: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 3: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q9@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🟢 البرسيم رشة نوفاكيو 9: 3.3 لتر للفدا
+ ن على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 9: 3.3 L a feddan in 200 L water (6.3 L fo
+ r 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls in
+  the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-s
+ ketch.github.io/Fetra/cal/clovfert-q9.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q9.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 9: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 9: 3.3 
+ لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فدا
+ ن)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c4@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:🟢 البرسيم الحشة 4: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 4 (~12 Apr): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is
+  an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\;
+  move it to the real cut. Priority colour: green = later.\n\nhttps://tame
+ lasar-sketch.github.io/Fetra/cal/clovfert-c4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 4: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 4: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-potfert-fboron@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:🟢 رش ورقي للبطاطس (رويال جرين)، للفد
+ ان. قبل التقليع بـ 15 يوم: لتر بورون 15% (ناح
+ ية الأبراج 15 أبريل، ناحية المبنى 16 أبريل
+ )
+DESCRIPTION:Potato foliar spray (Royal Green)\, a feddan. 15 days before l
+ ifting: 1 L boron 15% (towers side Thu 15 Apr\, building side Fri 16 Apr)
+ \n\nLifting expected about 30 Apr (150 days)\; move this if the harvest d
+ ate changes. Conventional feddan. Organic trial gets only the Nova Q part
+  (bio option)\, nothing else. Not just before rain. Priority colour: gree
+ n = routine.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/potfert-fbor
+ on.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potfert-fboron.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. قبل التقليع بـ 15 يوم: لتر بو
+ رون 15% (ناحية الأبراج 15 أبريل، ناحية المب
+ نى 16 أبريل)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: رش ورقي للبطاطس (رويال ج
+ رين)، للفدان. قبل التقليع بـ 15 يوم: لتر بو
+ رون 15% (ناحية الأبراج 15 أبريل، ناحية المب
+ نى 16 أبريل)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q10@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:🟢 البرسيم رشة نوفاكيو 10: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 10: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls i
+ n the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-
+ sketch.github.io/Fetra/cal/clovfert-q10.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q10.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 10: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 10: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q11@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🟢 البرسيم رشة نوفاكيو 11: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 11: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls i
+ n the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-
+ sketch.github.io/Fetra/cal/clovfert-q11.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q11.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 11: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 11: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c5@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🟢 البرسيم الحشة 5: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 5 (~5 May): give 1 jerrycan Nova Plus (10 L a fedda
+ n) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is 
+ an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\; 
+ move it to the real cut. Priority colour: green = later.\n\nhttps://tamel
+ asar-sketch.github.io/Fetra/cal/clovfert-c5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 5: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 5: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-wheatseed-harvest@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:🟢 القمح (تقاوي كتير): وقت الحصاد احص
+ د 3 مربعات متر في متر، عد السنابل ووزن ال
+ حب، واكتب لو فيه رقاد؛ قارن بالقمح العاد
+ ي (حوالي 21 أردب للفدان)
+DESCRIPTION:Wheat heavy seed: at harvest cut 3 squares of 1 m²\, count ea
+ rs\, weigh the grain and note any lodging\; compare with normal-rate whea
+ t (about 21 ardab a feddan)\n\nGrams of grain in 1 m² × 4.2 = kg a fedd
+ an\; ÷ 150 = ardab a feddan. The study expects 19–21 ardab a feddan if
+  the crop stands\, 13–16 if it lodges\; normal-rate wheat about 21. Als
+ o weigh 1\,000 grains (normal about 45 g). This closes the study. Priorit
+ y colour: green = later.\n\nhttps://tamelasar-sketch.github.io/Fetra/cal/
+ wheatseed-harvest.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-harvest.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: القمح (تقاوي كتير): وقت ا
+ لحصاد احصد 3 مربعات متر في متر، عد السناب
+ ل ووزن الحب، واكتب لو فيه رقاد؛ قارن بال
+ قمح العادي (حوالي 21 أردب للفدان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: القمح (تقاوي كتير): وقت ا
+ لحصاد احصد 3 مربعات متر في متر، عد السناب
+ ل ووزن الحب، واكتب لو فيه رقاد؛ قارن بال
+ قمح العادي (حوالي 21 أردب للفدان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-q12@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:🟢 البرسيم رشة نوفاكيو 12: 3.3 لتر للفد
+ ان على 200 لتر مية (6.3 لتر للـ1.9 فدان)
+DESCRIPTION:Clover Nova Q spray 12: 3.3 L a feddan in 200 L water (6.3 L f
+ or 1.9 fd)\n\nRoyal Green clover programme\, every 15 days. If it falls i
+ n the week before a cut\, spray just after the cut.\n\nhttps://tamelasar-
+ sketch.github.io/Fetra/cal/clovfert-q12.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q12.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم رشة نوفاكيو 12: 3.
+ 3 لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم رشة نوفاكيو 12: 3.3
+  لتر للفدان على 200 لتر مية (6.3 لتر للـ1.9 فد
+ ان)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-clovfert-c6@fetra.farm
+DTSTAMP:20261205T071934Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🟢 البرسيم الحشة 6: جركن نوفابلس (10 لت
+ ر للفدان) مع الرية بعد الحشة
+DESCRIPTION:Clover cut 6 (~28 May): give 1 jerrycan Nova Plus (10 L a fedd
+ an) in the irrigation after the cut\n\nAbout 19 L for 1.9 fd. Cut date is
+  an estimate (first cut ~60 days after sowing\, then every 3–5 weeks)\;
+  move it to the real cut. Priority colour: green = later.\n\nhttps://tame
+ lasar-sketch.github.io/Fetra/cal/clovfert-c6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-c6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:بعد 3 أيام: البرسيم الحشة 6: جركن نو
+ فابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:النهارده: البرسيم الحشة 6: جركن نوف
+ ابلس (10 لتر للفدان) مع الرية بعد الحشة
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

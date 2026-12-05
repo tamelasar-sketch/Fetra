@@ -4,7 +4,7 @@ Usage: build_ics.py todos.json out.ics
 todos.json = {"todos/<id>": {...}} (the app's to-do documents).
 Picks the open wheat, potato and clover programme steps (sprays, fertiliser, irrigation)
 dated today or later. Each event gets an alert 3 days before (9 AM) and on the day (8 AM)."""
-import json, sys, re, datetime as dt, hashlib
+import json, sys, re, os, datetime as dt, hashlib
 
 SRC = {"wheatfert", "potfert", "clovfert", "potbio", "compost"}
 KEEP = re.compile(r"pile|irrigat|water|spray|nova|fertil|dose|compost|buy|cut \d|stand|seed", re.I)
@@ -57,10 +57,10 @@ def extra():
              note="Planted Wed 2 Dec. Organic trial: water only, no chemical. Fertiliser plan on the conventional part: 1 Jan.", ar="البطاطس ناحية المبنى: أول رية بين 27 ديسمبر و1 يناير"),
     ]
 
-def build(todos, today):
+def build(todos, today, arabic=False, name="Fetra"):
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Fetra//Farm calendar//EN", "CALSCALE:GREGORIAN",
-         "METHOD:PUBLISH", "X-WR-CALNAME:Fetra", "X-WR-TIMEZONE:Africa/Cairo", "X-APPLE-CALENDAR-COLOR:#2E7D32",
+         "METHOD:PUBLISH", "X-WR-CALNAME:" + name, "X-WR-TIMEZONE:Africa/Cairo", "X-APPLE-CALENDAR-COLOR:#2E7D32",
          "X-WR-CALDESC:Fetra farm: sprays\\, fertiliser and irrigation (wheat\\, potato\\, clover)",
          "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H"]
     evs = sorted(events(todos, today) + extra(), key=lambda e: e["start"])
@@ -69,12 +69,14 @@ def build(todos, today):
         e["when"] = f"{s:%a %d %b %Y}" + (f" – {end - dt.timedelta(days=1):%a %d %b}" if e["days"] > 1 else "")
         url = f"{BASE}/cal/{e['uid']}.html"
         e["desc"] = f"{e['ar']}\n\n{e['note']}\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\n{url}".strip()
-        title = f'{DOT.get(e["pri"], "🟠")} {e["title"]}'
+        head = e["ar"] if arabic and e.get("ar") else e["title"]
+        title = f'{DOT.get(e["pri"], "🟠")} {head}'
+        desc = (f"{e['title']}\n\n{e['note']}\n\n{url}" if arabic else e["desc"])
         L += ["BEGIN:VEVENT", f'UID:fetra-{e["uid"]}@fetra.farm', f"DTSTAMP:{stamp}",
               f"DTSTART;VALUE=DATE:{s:%Y%m%d}", f"DTEND;VALUE=DATE:{end:%Y%m%d}",
-              "SUMMARY:" + esc(title), "DESCRIPTION:" + esc(e["desc"]), "URL:" + url, "TRANSP:TRANSPARENT",
-              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc("In 3 days: " + e["title"]), "TRIGGER:-P2DT15H", "END:VALARM",
-              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc("Today: " + e["title"]), "TRIGGER:PT8H", "END:VALARM",
+              "SUMMARY:" + esc(title), "DESCRIPTION:" + esc(desc), "URL:" + url, "TRANSP:TRANSPARENT",
+              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(("بعد 3 أيام: " if arabic else "In 3 days: ") + head), "TRIGGER:-P2DT15H", "END:VALARM",
+              "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(("النهارده: " if arabic else "Today: ") + head), "TRIGGER:PT8H", "END:VALARM",
               "END:VEVENT"]
     L.append("END:VCALENDAR")
     json.dump(evs, open(EVENTS, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -84,3 +86,5 @@ if __name__ == "__main__":
     todos = json.load(open(sys.argv[1], encoding="utf-8"))
     today = dt.date.fromisoformat(sys.argv[3]) if len(sys.argv) > 3 else dt.date.today()
     open(sys.argv[2], "w", encoding="utf-8", newline="").write(build(todos, today))
+    # Arabic-first copy for the farm team (Baligh): same events, Arabic titles, separate link
+    open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[2])), "fetra-farm-ar.ics"), "w", encoding="utf-8", newline="").write(build(todos, today, True, "Fetra مزرعة"))
