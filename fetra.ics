@@ -11,47 +11,85 @@ X-WR-CALDESC:Fetra farm: sprays\, fertiliser and irrigation (wheat\, potat
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:fetra-compost-visit@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🔴 Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits and build
+ s the first compost pile. Rain forecast (~57%): cover the pile with plast
+ ic once built
+DESCRIPTION:الأحد 6 ديسمبر: زيارة م. عمر الهوار
+ ي (رويال جرين) وعمل أول مكمورة كمبوست. ال
+ مطر متوقع الأحد (حوالي 57%)، فغطي الكومة ب
+ مشمع بعد ما تتعمل\n\nT\, 4 Dec. Eng. Omar El-Hawary\, Royal
+  Green technical support manager (01118437687 / 01070715731). Rain is for
+ ecast Sun 6 Dec (about 57%\, showers around midday to evening)\, so have 
+ plastic sheets and sandbags ready and cover the pile as soon as it is bui
+ lt. Write down with Eng. Omar: size of the pile\, what went in (manure lo
+ ads\, straw\, sulphur\, super\, Nova Plus) and the date\, so the turning 
+ dates can follow. If this is the fasolia compost pile (Dr Salem plan\, du
+ e 15 Dec)\, tick that one too. Priority colour: red = now.\n\nProgramme p
+ age + highlighted step · صفحة البرنامج والخطوة متع
+ لّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-visit.htm
+ l
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-visit.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits
+  and builds the first compost pile. Rain forecast (~57%): cover the pile 
+ with plastic once built
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits and
+  builds the first compost pile. Rain forecast (~57%): cover the pile with
+  plastic once built
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-wheatseed-ask-rg@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟠 Wheat heavy seed: ask Royal Green how to adjust the wheat pro
- gramme for a stand about 3–4 times too thick (tiny Hag Ahmed plot)
+ gramme for a stand about twice too thick (tiny Hag Ahmed plot)
 DESCRIPTION:القمح (تقاوي كتير): اسأل رويال جرين
   يعدّلوا البرنامج إزاي عشان الزرعة أكثف 
- 3–4 مرات من الطبيعي: النترات، سلفات البو
- تاسيوم بدري، منظم نمو ضد الرقاد، ورشة لل
- صدأ والبياض\n\nAsk Royal Green (Eng. Omar El-Hawary 01118437687
- ) before the first water after planting (24–28 Dec): 1) keep the 14 kg 
- nitrate as it is\, not more? 2) bring the potassium sulphate (3rd irrigat
- ion) forward to about day 45–50 (17–22 Jan) to stiffen stems? 3) an a
- nti-lodging growth regulator at the start of stem elongation (about day 5
- 0–55): yes or no\, which product? 4) their product for rust and powdery
-  mildew if spots show. 5) is thinning worth it if the 21 Dec count is ove
- r 200 plants in a 50 × 50 cm square? Study on the Wheat page. Priority c
- olour: amber = soon.\n\nProgramme page + highlighted step · صفحة ا
- لبرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.g
- ithub.io/Fetra/cal/wheatseed-ask-rg.html
+ حوالي مرتين من الطبيعي: النترات، سلفات ا
+ لبوتاسيوم بدري، منظم نمو ضد الرقاد، ورش
+ ة للصدأ والبياض\n\nAsk Royal Green (Eng. Omar El-Hawary 0111
+ 8437687) before the first water after planting (24–28 Dec): 1) keep the
+  12 kg nitrate (programme dose for 0.24 fd) as it is\, not more? 2) bring
+  the potassium sulphate (3rd irrigation) forward to about day 45–50 (17
+ –22 Jan) to stiffen stems? 3) an anti-lodging growth regulator at the s
+ tart of stem elongation (about day 50–55): yes or no\, which product? 4
+ ) their product for rust and powdery mildew if spots show. 5) is thinning
+  worth it if the 21 Dec count is over 160 plants in a 50 × 50 cm square?
+  Study on the Wheat page. Priority colour: amber = soon.\n\nProgramme pag
+ e + highlighted step · صفحة البرنامج والخطوة متعل
+ ّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.ht
+ ml
 URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:In 3 days: Wheat heavy seed: ask Royal Green how to adjust the
-  wheat programme for a stand about 3–4 times too thick (tiny Hag Ahmed 
- plot)
+  wheat programme for a stand about twice too thick (tiny Hag Ahmed plot)
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Today: Wheat heavy seed: ask Royal Green how to adjust the whe
- at programme for a stand about 3–4 times too thick (tiny Hag Ahmed plot
- )
+ at programme for a stand about twice too thick (tiny Hag Ahmed plot)
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q2@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟠 Clover Nova Q spray 2: 3.3 L a feddan in 200 L water
@@ -76,37 +114,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-q5@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🟠 Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5\, 3.3 L a
-  feddan in 200 L water
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): رشة نوفاكيو 5، 3.3 لتر للفدان على 200 ل
- تر مية\n\nAbout 5.4 L for 1.64 fd. Every 15 days\; if it falls in th
- e week before a cut\, spray just after the cut. Priority colour: amber = 
- soon.\n\nProgramme page + highlighted step · صفحة البرنامج 
- والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/
- cal/clovfert2-q5.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-q5.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5
- \, 3.3 L a feddan in 200 L water
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 5\, 3
- .3 L a feddan in 200 L water
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-potfert-rg-buy@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🟠 Buy Royal Green's potato items for the 8.3 conventional fedda
@@ -152,82 +161,78 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-stand@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:🟠 Wheat\, tiny Hag Ahmed plot: seed was heavy\, count plants in
-  3 squares of 50 × 50 cm and send photos\; watch for lodging\, rust and 
- mildew\, no extra nitrogen
+SUMMARY:🟠 Wheat\, tiny Hag Ahmed plot: seed was heavy (about twice norm
+ al)\, count plants in 3 squares of 50 × 50 cm and send photos\; watch fo
+ r lodging\, rust and mildew\, no extra nitrogen
 DESCRIPTION:القمح (القطعة الصغيرة جدًا): التقا
  وي كانت كتير. عد النباتات في 3 مربعات 50×50 
  سم وصورها وابعتها لكلود. راقب الرقاد وال
  صدأ والبياض الدقيقي، ومتزودش آزوت عن ال
- برنامج\n\nBecause of the heavy seed rate (one 50 kg bag on about 1\
- ,000–1\,238 m²\, 170–210 kg a feddan against a normal 50–60). Coun
- t the plants in 3 squares of 50 × 50 cm before the first water and send 
- photos. What the count means (study on the Wheat page): about 60 a square
-  = normal rate\; 90–150 = thick\, manage for standing\; 160–210 = wha
- t the study expects from this seed\; over 200 = very thick\, ask Royal Gr
- een about thinning the thickest patches. Watch for lodging\, rust and pow
- dery mildew. Do not add nitrogen beyond the programme\; ask Royal Green (
- Eng. Omar El-Hawary 01118437687) whether to change the nitrate dose. Prio
- rity colour: amber = soon.\n\nProgramme page + highlighted step · صفح
- ة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-ske
- tch.github.io/Fetra/cal/wheatfert-stand.html
+ برنامج\n\nBecause of the heavy seed rate (30 kg on about 1\,000 m²
+  = about 126 kg a feddan against a normal 50–60). Count the plants in 3
+  squares of 50 × 50 cm before the first water and send photos. What the 
+ count means (study on the Wheat page): about 60 a square = normal rate\; 
+ 110–140 = what the study expects from this seed\, manage for standing\;
+  over 160 = very thick\, ask Royal Green about thinning the thickest patc
+ hes. Watch for lodging\, rust and powdery mildew. Do not add nitrogen bey
+ ond the programme\; ask Royal Green (Eng. Omar El-Hawary 01118437687) whe
+ ther to change the nitrate dose. Priority colour: amber = soon.\n\nProgra
+ mme page + highlighted step · صفحة البرنامج والخطوة 
+ متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-s
+ tand.html
 URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-stand.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 3 days: Wheat\, tiny Hag Ahmed plot: seed was heavy\, count
-  plants in 3 squares of 50 × 50 cm and send photos\; watch for lodging\,
-  rust and mildew\, no extra nitrogen
+DESCRIPTION:In 3 days: Wheat\, tiny Hag Ahmed plot: seed was heavy (about 
+ twice normal)\, count plants in 3 squares of 50 × 50 cm and send photos\
+ ; watch for lodging\, rust and mildew\, no extra nitrogen
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Today: Wheat\, tiny Hag Ahmed plot: seed was heavy\, count pla
- nts in 3 squares of 50 × 50 cm and send photos\; watch for lodging\, rus
- t and mildew\, no extra nitrogen
+DESCRIPTION:Today: Wheat\, tiny Hag Ahmed plot: seed was heavy (about twic
+ e normal)\, count plants in 3 squares of 50 × 50 cm and send photos\; wa
+ tch for lodging\, rust and mildew\, no extra nitrogen
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-potirr-remind@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261224
-SUMMARY:🟠 Potatoes: day 21. First watering due at day 25–30: towers s
- ide 26–31 Dec\, building side 27 Dec–1 Jan
-DESCRIPTION:البطاطس: يوم 21 من الزراعة. أول رية 
- لازم تكون بين يوم 25 و30: ناحية الأبراج 26–3
- 1 ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير\n
- \nT\, 4 Dec: reminder at 21 days\, first watering at 25–30 days. Towers
-  side planted Tue 1 Dec (day 21 = 22 Dec\, window 26–31 Dec)\; building
-  side Wed 2 Dec (day 21 = 23 Dec\, window 27 Dec–1 Jan). Watering 1 wit
- h its fertiliser is set for 31 Dec towers / 1 Jan building (day 30). Orga
- nic trial: water only\, no chemical. Also on the Fetra iPhone calendar wi
- th alerts 3 days before and on the day. Priority colour: amber = soon.\n\
- nProgramme page + highlighted step · صفحة البرنامج والخ
- طوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/poti
- rr-remind.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/potirr-remind.html
+UID:fetra-compost-turn-1@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟠 Turn the compost pile with the loader and cover it back (turn
+  1 of 6\, Mon 21 Dec)
+DESCRIPTION:قلب كومة الكمبوست رقم 1 باللودر وغ
+ طيها تاني بالمشمع\n\nEvery 15 days after the pile was buil
+ t on 6 Dec (turn 1 of 6\, about 90 days in all). Turn the whole pile with
+  the loader\, add water if it is dry inside (a squeezed handful should fe
+ el damp\, not dripping)\, then cover it back with the plastic and weigh t
+ he edges down. Priority colour: amber = soon.\n\nProgramme page + highlig
+ hted step · صفحة البرنامج والخطوة متعلّمة:\nht
+ tps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-1.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-1.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 3 days: Potatoes: day 21. First watering due at day 25–30
- : towers side 26–31 Dec\, building side 27 Dec–1 Jan
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 1 of 6\, Mon 21 Dec)
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Today: Potatoes: day 21. First watering due at day 25–30: to
- wers side 26–31 Dec\, building side 27 Dec–1 Jan
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 1 of 6\, Mon 21 Dec)
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-water-remind@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🟠 Wheat: 3 days to the first water after planting (day 19). Irr
@@ -260,45 +265,79 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fetra-potirr-remind@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:🟠 Potatoes: day 21. First watering due at day 25–30: towers s
+ ide 26–31 Dec\, building side 27 Dec–1 Jan
+DESCRIPTION:البطاطس: يوم 21 من الزراعة. أول رية 
+ لازم تكون بين يوم 25 و30: ناحية الأبراج 26–3
+ 1 ديسمبر، ناحية المبنى 27 ديسمبر–1 يناير\n
+ \nT\, 4 Dec: reminder at 21 days\, first watering at 25–30 days. Towers
+  side planted Tue 1 Dec (day 21 = 22 Dec\, window 26–31 Dec)\; building
+  side Wed 2 Dec (day 21 = 23 Dec\, window 27 Dec–1 Jan). Watering 1 wit
+ h its fertiliser is set for 31 Dec towers / 1 Jan building (day 30). Orga
+ nic trial: water only\, no chemical. Also on the Fetra iPhone calendar wi
+ th alerts 3 days before and on the day. Priority colour: amber = soon.\n\
+ nProgramme page + highlighted step · صفحة البرنامج والخ
+ طوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/poti
+ rr-remind.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/potirr-remind.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Potatoes: day 21. First watering due at day 25–30
+ : towers side 26–31 Dec\, building side 27 Dec–1 Jan
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Potatoes: day 21. First watering due at day 25–30: to
+ wers side 26–31 Dec\, building side 27 Dec–1 Jan
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-wheatfert-irr2@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🟠 Wheat first water after planting (al-mohayah)\, day 21–25 =
-  Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~60 L water
-  + 14 kg ammonium nitrate
+  Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 5 L Nova Plus in ~50 L water
+  + 12 kg ammonium nitrate
 DESCRIPTION:القمح أول رية بعد الزراعة (المحايا
  ة)، يوم 21–25 = من الخميس 24 لحد الاتنين 28 دي
- سمبر، القطعة الصغيرة جدًا: 6 لتر نوفابلس 
- في حوالي 60 لتر مية + 14 كجم نترات\n\nT\, 4 Dec: fir
+ سمبر، القطعة الصغيرة جدًا: 5 لتر نوفابلس 
+ في حوالي 50 لتر مية + 12 كجم نترات\n\nT\, 4 Dec: fir
  st water at 21–25 days at the most (programme said ~30 days\, moved fro
- m 2 Jan). Alarm on day 19 (22 Dec) on the Fetra iPhone calendar. Nova Plu
- s / Nova Q never mixed with any other fertiliser\; nitrate goes in separa
- tely. Heavy seed rate: no extra nitrogen. Royal Green wheat programme\, f
- lood irrigation (Wheat page). Priority colour: amber = soon.\n\nProgramme
-  page + highlighted step · صفحة البرنامج والخطوة مت
- علّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr2.
- html
+ m 2 Jan). Alarm on day 19 (22 Dec) on the Fetra iPhone calendar. Amounts 
+ for 0.24 fd (about 1\,000 m²\, T 5 Dec). Nova Plus / Nova Q never mixed 
+ with any other fertiliser\; nitrate goes in separately. Heavy seed rate: 
+ no extra nitrogen. Royal Green wheat programme\, flood irrigation (Wheat 
+ page). Priority colour: amber = soon.\n\nProgramme page + highlighted ste
+ p · صفحة البرنامج والخطوة متعلّمة:\nhttps://ta
+ melasar-sketch.github.io/Fetra/cal/wheatfert-irr2.html
 URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr2.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:In 3 days: Wheat first water after planting (al-mohayah)\, day
-  21–25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~
- 60 L water + 14 kg ammonium nitrate
+  21–25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 5 L Nova Plus in ~
+ 50 L water + 12 kg ammonium nitrate
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Today: Wheat first water after planting (al-mohayah)\, day 21
- –25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 6 L Nova Plus in ~60 
- L water + 14 kg ammonium nitrate
+ –25 = Thu 24 to Mon 28 Dec\, tiny Hag Ahmed plot: 5 L Nova Plus in ~50 
+ L water + 12 kg ammonium nitrate
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-win-wheat-water1@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261229
 SUMMARY:🔴 Wheat first-water window (day 21–25)\, tiny Hag Ahmed plot:
@@ -325,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-win-pot-water1-towers@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270101
 SUMMARY:🔴 Potato first-watering window\, towers side (day 25–30): 26
@@ -353,7 +392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-win-pot-water1-building@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20270102
 SUMMARY:🔴 Potato first-watering window\, building side incl. organic tr
@@ -382,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-novaq-start@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🟠 Wheat: start Nova Q foliar sprays\, one every 15 days by grow
@@ -413,7 +452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f90@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:🟠 Potato foliar spray (Royal Green)\, a feddan. At 90% emergenc
@@ -447,7 +486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-d2@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:🟠 Potato watering 1 (first after planting\, about a month): 3 u
@@ -483,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q3@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:🟢 Clover Nova Q spray 3: 3.3 L a feddan in 200 L water
@@ -508,66 +547,38 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-q6@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6\, 3.3 L a
-  feddan in 200 L water
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): رشة نوفاكيو 6، 3.3 لتر للفدان على 200 ل
- تر مية\n\nAbout 5.4 L for 1.64 fd. Every 15 days\; if it falls in th
- e week before a cut\, spray just after the cut. Priority colour: green = 
- later.\n\nProgramme page + highlighted step · صفحة البرنامج 
- والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/
- cal/clovfert2-q6.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-q6.html
+UID:fetra-compost-turn-2@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🟢 Turn the compost pile with the loader and cover it back (turn
+  2 of 6\, Tue 05 Jan)
+DESCRIPTION:قلب كومة الكمبوست رقم 2 باللودر وغ
+ طيها تاني بالمشمع\n\nEvery 15 days after the pile was buil
+ t on 6 Dec (turn 2 of 6\, about 90 days in all). Turn the whole pile with
+  the loader\, add water if it is dry inside (a squeezed handful should fe
+ el damp\, not dripping)\, then cover it back with the plastic and weigh t
+ he edges down. Priority colour: green = routine.\n\nProgramme page + high
+ lighted step · صفحة البرنامج والخطوة متعلّمة:\
+ nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-2.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-2.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6
- \, 3.3 L a feddan in 200 L water
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 2 of 6\, Tue 05 Jan)
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): Nova Q spray 6\, 3
- .3 L a feddan in 200 L water
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fetra-clovfert2-c2@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)\, then 1 
- jerrycan Nova Plus (10 L a feddan) in the irrigation
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): الحشة 2، وبعدها جركن نوفابلس (10 لتر 
- للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an
-  estimate\; move it to the real cut. Priority colour: green = later.\n\nP
- rogramme page + highlighted step · صفحة البرنامج والخط
- وة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfe
- rt2-c2.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c2.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)
- \, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 2 (~7 Jan)\, t
- hen 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 2 of 6\, Tue 05 Jan)
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatseed-tillers@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:🟢 Wheat heavy seed: day 35 check\, count side shoots (tillers) 
@@ -598,7 +609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-micro@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:🟢 Wheat micronutrient spray: iron + zinc + manganese
@@ -623,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f45@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 45 days: No
@@ -657,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-d3@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 SUMMARY:🟢 Potato watering 2: 3 bags urea or nitrate (Baligh's dose 3) +
@@ -697,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-c1@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🟢 Clover cut 1 (~17 Jan): give 1 jerrycan Nova Plus (10 L a fed
@@ -725,62 +736,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert-q4@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:🟢 Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
-DESCRIPTION:البرسيم رشة نوفاكيو 4: 3.3 لتر للفدا
- ن على 200 لتر مية\n\nAbout 6.3 L for 1.9 fd (5 L per 300 L wate
- r). Every 15 days. If a spray falls in the week before a cut\, give it ju
- st after the cut instead. Priority colour: green = later.\n\nProgramme pa
- ge + highlighted step · صفحة البرنامج والخطوة متع
- لّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert-q4.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q4.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Nova Q spray 4: 3.3 L a feddan in 200 L wate
- r
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fetra-clovfert2-qrest@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): keep Nova Q every 15 day
- s to May
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): كمّل نوفاكيو كل 15 يوم لحد مايو\n\nNext 
- sprays: 17 Jan\, 1 Feb\, 16 Feb\, 3 Mar\, 18 Mar\, 2 Apr. 5.4 L each for 
- 1.64 fd. Priority colour: green = later.\n\nProgramme page + highlighted 
- step · صفحة البرنامج والخطوة متعلّمة:\nhttps:/
- /tamelasar-sketch.github.io/Fetra/cal/clovfert2-qrest.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-qrest.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): keep Nova Q ev
- ery 15 days to May
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): keep Nova Q every 
- 15 days to May
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-wheatseed-scout@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🟢 Wheat heavy seed: start a weekly check for rust and powdery m
@@ -812,8 +769,64 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fetra-clovfert-q4@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🟢 Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
+DESCRIPTION:البرسيم رشة نوفاكيو 4: 3.3 لتر للفدا
+ ن على 200 لتر مية\n\nAbout 6.3 L for 1.9 fd (5 L per 300 L wate
+ r). Every 15 days. If a spray falls in the week before a cut\, give it ju
+ st after the cut instead. Priority colour: green = later.\n\nProgramme pa
+ ge + highlighted step · صفحة البرنامج والخطوة متع
+ لّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfert-q4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert-q4.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Clover Nova Q spray 4: 3.3 L a feddan in 200 L wate
+ r
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Clover Nova Q spray 4: 3.3 L a feddan in 200 L water
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fetra-compost-turn-3@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🟢 Turn the compost pile with the loader and cover it back (turn
+  3 of 6\, Wed 20 Jan)
+DESCRIPTION:قلب كومة الكمبوست رقم 3 باللودر وغ
+ طيها تاني بالمشمع\n\nEvery 15 days after the pile was buil
+ t on 6 Dec (turn 3 of 6\, about 90 days in all). Turn the whole pile with
+  the loader\, add water if it is dry inside (a squeezed handful should fe
+ el damp\, not dripping)\, then cover it back with the plastic and weigh t
+ he edges down. Priority colour: green = routine.\n\nProgramme page + high
+ lighted step · صفحة البرنامج والخطوة متعلّمة:\
+ nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-3.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-3.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 3 of 6\, Wed 20 Jan)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 3 of 6\, Wed 20 Jan)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-wheatseed-lodging@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:🟢 Wheat heavy seed: day 52\, anti-lodging decision at the start
@@ -848,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f55@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270127
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 55 days: 50
@@ -881,37 +894,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-irr3@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:🟢 Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nova Plus in 
- ~60 L water + 14 kg potassium sulphate
+SUMMARY:🟢 Wheat 3rd irrigation\, tiny Hag Ahmed plot: 5 L Nova Plus in 
+ ~50 L water + 12 kg potassium sulphate
 DESCRIPTION:القمح الرية التالتة، القطعة الصغي
- رة جدًا: 6 لتر نوفابلس في حوالي 60 لتر مية +
-  14 كجم سلفات بوتاسيوم\n\nDay is an estimate (~25 days af
- ter the 2nd)\; the programme gives none. Nova Plus / Nova Q never mixed w
- ith any other fertiliser. Royal Green wheat programme\, flood irrigation 
- (Wheat page). Priority colour: green = later.\n\nProgramme page + highlig
- hted step · صفحة البرنامج والخطوة متعلّمة:\nht
- tps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr3.html
+ رة جدًا: 5 لتر نوفابلس في حوالي 50 لتر مية +
+  12 كجم سلفات بوتاسيوم\n\nDay is an estimate (~25 days af
+ ter the 2nd)\; the programme gives none. Amounts for 0.24 fd (about 1\,00
+ 0 m²\, T 5 Dec). Nova Plus / Nova Q never mixed with any other fertilise
+ r. Royal Green wheat programme\, flood irrigation (Wheat page). Priority 
+ colour: green = later.\n\nProgramme page + highlighted step · صفحة 
+ البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch
+ .github.io/Fetra/cal/wheatfert-irr3.html
 URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-irr3.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 3 days: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nov
- a Plus in ~60 L water + 14 kg potassium sulphate
+DESCRIPTION:In 3 days: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 5 L Nov
+ a Plus in ~50 L water + 12 kg potassium sulphate
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Today: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 6 L Nova Pl
- us in ~60 L water + 14 kg potassium sulphate
+DESCRIPTION:Today: Wheat 3rd irrigation\, tiny Hag Ahmed plot: 5 L Nova Pl
+ us in ~50 L water + 12 kg potassium sulphate
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-d4@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:🟢 Potato watering 3: 3 bags urea or nitrate + 4 potassium sulph
@@ -948,7 +962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q5@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:🟢 Clover Nova Q spray 5: 3.3 L a feddan in 200 L water (6.3 L f
@@ -976,7 +990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-cab@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:🟢 Wheat calcium + boron spray
@@ -1000,37 +1014,38 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-c3@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)\, then 1 
- jerrycan Nova Plus (10 L a feddan) in the irrigation
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): الحشة 3، وبعدها جركن نوفابلس (10 لتر 
- للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an
-  estimate\; move it to the real cut. Priority colour: green = later.\n\nP
- rogramme page + highlighted step · صفحة البرنامج والخط
- وة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfe
- rt2-c3.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c3.html
+UID:fetra-compost-turn-4@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🟢 Turn the compost pile with the loader and cover it back (turn
+  4 of 6\, Thu 04 Feb)
+DESCRIPTION:قلب كومة الكمبوست رقم 4 باللودر وغ
+ طيها تاني بالمشمع\n\nEvery 15 days after the pile was buil
+ t on 6 Dec (turn 4 of 6\, about 90 days in all). Turn the whole pile with
+  the loader\, add water if it is dry inside (a squeezed handful should fe
+ el damp\, not dripping)\, then cover it back with the plastic and weigh t
+ he edges down. Priority colour: green = routine.\n\nProgramme page + high
+ lighted step · صفحة البرنامج والخطوة متعلّمة:\
+ nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-4.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-4.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)
- \, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 4 of 6\, Thu 04 Feb)
 TRIGGER:-P2DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 3 (~1 Feb)\, t
- hen 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 4 of 6\, Thu 04 Feb)
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f65@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 65 days: 50
@@ -1063,7 +1078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f70@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270211
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 70 days: 1 
@@ -1096,7 +1111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-novaq70@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🟢 Wheat Nova Q focus spray at 70 days
@@ -1121,7 +1136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-d5@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270214
 SUMMARY:🟢 Potato watering 4: 2 bags urea or nitrate (Baligh's dose 5\, 
@@ -1158,7 +1173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q6@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:🟢 Clover Nova Q spray 6: 3.3 L a feddan in 200 L water (6.3 L f
@@ -1185,8 +1200,38 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fetra-compost-turn-5@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🟢 Turn the compost pile with the loader and cover it back (turn
+  5 of 6\, Fri 19 Feb)
+DESCRIPTION:قلب كومة الكمبوست رقم 5 باللودر وغ
+ طيها تاني بالمشمع\n\nEvery 15 days after the pile was buil
+ t on 6 Dec (turn 5 of 6\, about 90 days in all). Turn the whole pile with
+  the loader\, add water if it is dry inside (a squeezed handful should fe
+ el damp\, not dripping)\, then cover it back with the plastic and weigh t
+ he edges down. Priority colour: green = routine.\n\nProgramme page + high
+ lighted step · صفحة البرنامج والخطوة متعلّمة:\
+ nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-5.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-5.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 5 of 6\, Fri 19 Feb)
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 5 of 6\, Fri 19 Feb)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-clovfert-c2@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🟢 Clover cut 2 (~21 Feb): give 1 jerrycan Nova Plus (10 L a fed
@@ -1214,33 +1259,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-wheatfert-novaq80@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:🟢 Wheat Nova Q focus spray at 80 days
-DESCRIPTION:القمح رشة نوفاكيو المركزة عند 80 يو
- م\n\nWeather and crop permitting. Nova Plus / Nova Q never mixed with an
- y other fertiliser. Royal Green wheat programme\, flood irrigation (Wheat
-  page). Priority colour: green = later.\n\nProgramme page + highlighted s
- tep · صفحة البرنامج والخطوة متعلّمة:\nhttps://
- tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Wheat Nova Q focus spray at 80 days
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Wheat Nova Q focus spray at 80 days
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-wheatseed-wind@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🟢 Wheat heavy seed: from day 80 to harvest\, check the wind for
@@ -1270,8 +1290,33 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fetra-wheatfert-novaq80@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🟢 Wheat Nova Q focus spray at 80 days
+DESCRIPTION:القمح رشة نوفاكيو المركزة عند 80 يو
+ م\n\nWeather and crop permitting. Nova Plus / Nova Q never mixed with an
+ y other fertiliser. Royal Green wheat programme\, flood irrigation (Wheat
+  page). Priority colour: green = later.\n\nProgramme page + highlighted s
+ tep · صفحة البرنامج والخطوة متعلّمة:\nhttps://
+ tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatfert-novaq80.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Wheat Nova Q focus spray at 80 days
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Wheat Nova Q focus spray at 80 days
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-potfert-w5@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:🟢 Potato watering 5: 1 potassium sulphate 25 kg a feddan (Royal
@@ -1301,37 +1346,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-c4@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb)\, then 1
-  jerrycan Nova Plus (10 L a feddan) in the irrigation
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): الحشة 4، وبعدها جركن نوفابلس (10 لتر 
- للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an
-  estimate\; move it to the real cut. Priority colour: green = later.\n\nP
- rogramme page + highlighted step · صفحة البرنامج والخط
- وة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfe
- rt2-c4.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c4.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb
- )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 4 (~26 Feb)\, 
- then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-potfert-f90d@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270303
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 90 days: No
@@ -1364,7 +1380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatfert-novaq90@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🟢 Wheat Nova Q focus spray at 90 days
@@ -1389,7 +1405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q7@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🟢 Clover Nova Q spray 7: 3.3 L a feddan in 200 L water (6.3 L f
@@ -1416,8 +1432,41 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fetra-compost-turn-6@fetra.farm
+DTSTAMP:20261205T091440Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🟢 Turn the compost pile with the loader and cover it back (turn
+  6 of 6\, Sat 06 Mar) and check if it is ready
+DESCRIPTION:قلب كومة الكمبوست رقم 6 باللودر وغ
+ طيها تاني بالمشمع وشوف هل الكمبوست استو
+ ى (لون غامق، ريحة تراب، مفيش سخونة)\n\nEvery 1
+ 5 days after the pile was built on 6 Dec (turn 6 of 6\, about 90 days in 
+ all). Turn the whole pile with the loader\, add water if it is dry inside
+  (a squeezed handful should feel damp\, not dripping)\, then cover it bac
+ k with the plastic and weigh the edges down. Last planned turn: check if 
+ it is ready (dark\, earthy smell\, no heat in the middle). If not\, keep 
+ turning every 15 days. Priority colour: green = routine.\n\nProgramme pag
+ e + highlighted step · صفحة البرنامج والخطوة متعل
+ ّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-turn-6.html
+URL:https://tamelasar-sketch.github.io/Fetra/cal/compost-turn-6.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 days: Turn the compost pile with the loader and cover it 
+ back (turn 6 of 6\, Sat 06 Mar) and check if it is ready
+TRIGGER:-P2DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: Turn the compost pile with the loader and cover it back
+  (turn 6 of 6\, Sat 06 Mar) and check if it is ready
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fetra-wheatfert-heading@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🟢 Wheat after the ears are out: zinc + boron spray
@@ -1443,7 +1492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-potfert-f100@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270313
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. Age 100 days: N
@@ -1476,7 +1525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q8@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🟢 Clover Nova Q spray 8: 3.3 L a feddan in 200 L water (6.3 L f
@@ -1504,7 +1553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-c3@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🟢 Clover cut 3 (~18 Mar): give 1 jerrycan Nova Plus (10 L a fed
@@ -1532,37 +1581,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-c5@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar)\, then 1
-  jerrycan Nova Plus (10 L a feddan) in the irrigation
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): الحشة 5، وبعدها جركن نوفابلس (10 لتر 
- للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an
-  estimate\; move it to the real cut. Priority colour: green = later.\n\nP
- rogramme page + highlighted step · صفحة البرنامج والخط
- وة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfe
- rt2-c5.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c5.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar
- )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 5 (~21 Mar)\, 
- then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-clovfert-q9@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:🟢 Clover Nova Q spray 9: 3.3 L a feddan in 200 L water (6.3 L f
@@ -1590,7 +1610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-c4@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:🟢 Clover cut 4 (~12 Apr): give 1 jerrycan Nova Plus (10 L a fed
@@ -1618,37 +1638,8 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fetra-clovfert2-c6@fetra.farm
-DTSTAMP:20261204T181525Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
-SUMMARY:🟢 Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr)\, then 1
-  jerrycan Nova Plus (10 L a feddan) in the irrigation
-DESCRIPTION:البرسيم الحاج أحمد القطعة الصغيرة
-  (TF-H2): الحشة 6، وبعدها جركن نوفابلس (10 لتر 
- للفدان) مع الرية\n\nAbout 16.4 L for 1.64 fd. Cut date is an
-  estimate\; move it to the real cut. Priority colour: green = later.\n\nP
- rogramme page + highlighted step · صفحة البرنامج والخط
- وة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovfe
- rt2-c6.html
-URL:https://tamelasar-sketch.github.io/Fetra/cal/clovfert2-c6.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 3 days: Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr
- )\, then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:-P2DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Today: Clover Hag Ahmed small plot (TF-H2): cut 6 (~13 Apr)\, 
- then 1 jerrycan Nova Plus (10 L a feddan) in the irrigation
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fetra-potfert-fboron@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 SUMMARY:🟢 Potato foliar spray (Royal Green)\, a feddan. 15 days before 
@@ -1682,7 +1673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q10@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:🟢 Clover Nova Q spray 10: 3.3 L a feddan in 200 L water (6.3 L 
@@ -1710,7 +1701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q11@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:🟢 Clover Nova Q spray 11: 3.3 L a feddan in 200 L water (6.3 L 
@@ -1738,7 +1729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-c5@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:🟢 Clover cut 5 (~5 May): give 1 jerrycan Nova Plus (10 L a fedd
@@ -1767,7 +1758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-wheatseed-harvest@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:🟢 Wheat heavy seed: at harvest cut 3 squares of 1 m²\, count e
@@ -1777,12 +1768,14 @@ DESCRIPTION:القمح (تقاوي كتير): وقت الحصاد احصد
   3 مربعات متر في متر، عد السنابل ووزن الح
  ب، واكتب لو فيه رقاد؛ قارن بالقمح العادي
   (حوالي 21 أردب للفدان)\n\nGrams of grain in 1 m² × 4.2 
- = kg a feddan\; ÷ 150 = ardab a feddan. The study expects 19–21 ardab 
- a feddan if the crop stands\, 13–16 if it lodges\; normal-rate wheat ab
- out 21. Also weigh 1\,000 grains (normal about 45 g). This closes the stu
- dy. Priority colour: green = later.\n\nProgramme page + highlighted step 
- · صفحة البرنامج والخطوة متعلّمة:\nhttps://tame
- lasar-sketch.github.io/Fetra/cal/wheatseed-harvest.html
+ = kg a feddan\; ÷ 150 = ardab a feddan. The study (30 kg on about 1\,000
+  m²\, about twice normal) expects 20–21 ardab a feddan if the crop sta
+ nds\, 15–17 if it lodges\; normal-rate wheat about 21. On the 0.24 fd p
+ lot that is about 5 ardab. Also weigh 1\,000 grains (normal about 45 g\, 
+ expected 42–44 g here). This closes the study. Priority colour: green =
+  later.\n\nProgramme page + highlighted step · صفحة البرنامج
+  والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra
+ /cal/wheatseed-harvest.html
 URL:https://tamelasar-sketch.github.io/Fetra/cal/wheatseed-harvest.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1802,7 +1795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-q12@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:🟢 Clover Nova Q spray 12: 3.3 L a feddan in 200 L water (6.3 L 
@@ -1830,7 +1823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fetra-clovfert-c6@fetra.farm
-DTSTAMP:20261204T181525Z
+DTSTAMP:20261205T091440Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:🟢 Clover cut 6 (~28 May): give 1 jerrycan Nova Plus (10 L a fed
