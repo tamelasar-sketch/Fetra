@@ -6,12 +6,12 @@ Picks the open wheat, potato and clover programme steps (sprays, fertiliser, irr
 dated today or later. Each event gets an alert 3 days before (9 AM) and on the day (8 AM)."""
 import json, sys, re, os, datetime as dt, hashlib
 
-SRC = {"wheatfert", "potfert", "clovfert", "potbio", "compost"}
+SRC = {"wheatfert", "potfert", "clovfert", "potbio", "compost", "clovahmed"}
 KEEP = re.compile(r"pile|irrigat|water|spray|nova|fertil|dose|compost|buy|cut \d|stand|seed", re.I)
 BASE = "https://tamelasar-sketch.github.io/Fetra"
 EVENTS = __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "events.json")
 DOT = {"high": "🔴", "med": "🟠", "low": "🟢"}
-CROP = {"wheatfert": "Wheat", "potfert": "Potato", "potbio": "Potato", "clovfert": "Clover"}
+CROP = {"wheatfert": "Wheat", "potfert": "Potato", "potbio": "Potato", "clovfert": "Clover", "clovahmed": "Clover"}
 
 def esc(s): return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 def fold(line):
