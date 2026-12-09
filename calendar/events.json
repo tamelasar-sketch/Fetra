@@ -1,17 +1,5 @@
 [
 {
-"uid": "compost-visit",
-"start": "2026-12-06",
-"days": 1,
-"pri": "high",
-"title": "Sun 6 Dec: Eng. Omar El-Hawary (Royal Green) visits and builds the first compost pile. Rain forecast (~57%): cover the pile with plastic once built",
-"note": "T, 4 Dec. Eng. Omar El-Hawary, Royal Green technical support manager (01118437687 / 01070715731). Rain is forecast Sun 6 Dec (about 57%, showers around midday to evening), so have plastic sheets and sandbags ready and cover the pile as soon as it is built. Write down with Eng. Omar: size of the pile, what went in (manure loads, straw, sulphur, super, Nova Plus) and the date, so the turning dates can follow. If this is the fasolia compost pile (Dr Salem plan, due 15 Dec), tick that one too. Priority colour: red = now.",
-"ar": "الأحد 6 ديسمبر: زيارة م. عمر الهواري (رويال جرين) وعمل أول مكمورة كمبوست. المطر متوقع الأحد (حوالي 57%)، فغطي الكومة بمشمع بعد ما تتعمل",
-"when_ar": "الحد 6 ديسمبر 2026",
-"when": "Sun 06 Dec 2026",
-"desc": "الأحد 6 ديسمبر: زيارة م. عمر الهواري (رويال جرين) وعمل أول مكمورة كمبوست. المطر متوقع الأحد (حوالي 57%)، فغطي الكومة بمشمع بعد ما تتعمل\n\nT, 4 Dec. Eng. Omar El-Hawary, Royal Green technical support manager (01118437687 / 01070715731). Rain is forecast Sun 6 Dec (about 57%, showers around midday to evening), so have plastic sheets and sandbags ready and cover the pile as soon as it is built. Write down with Eng. Omar: size of the pile, what went in (manure loads, straw, sulphur, super, Nova Plus) and the date, so the turning dates can follow. If this is the fasolia compost pile (Dr Salem plan, due 15 Dec), tick that one too. Priority colour: red = now.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/compost-visit.html"
-},
-{
 "uid": "wheatseed-ask-rg",
 "start": "2026-12-10",
 "days": 1,
@@ -22,6 +10,18 @@
 "when_ar": "الخميس 10 ديسمبر 2026",
 "when": "Thu 10 Dec 2026",
 "desc": "القمح (تقاوي كتير): اسأل رويال جرين يعدّلوا البرنامج إزاي عشان الزرعة أكثف حوالي مرتين من الطبيعي: النترات، سلفات البوتاسيوم بدري، منظم نمو ضد الرقاد، ورشة للصدأ والبياض\n\nAsk Royal Green (Eng. Omar El-Hawary 01118437687) before the first water after planting (24–28 Dec): 1) keep the 12 kg nitrate (programme dose for 0.24 fd) as it is, not more? 2) bring the potassium sulphate (3rd irrigation) forward to about day 45–50 (17–22 Jan) to stiffen stems? 3) an anti-lodging growth regulator at the start of stem elongation (about day 50–55): yes or no, which product? 4) their product for rust and powdery mildew if spots show. 5) is thinning worth it if the 21 Dec count is over 160 plants in a 50 × 50 cm square? Study on the Wheat page. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatseed-ask-rg.html"
+},
+{
+"uid": "clovahmed-terms",
+"start": "2026-12-12",
+"days": 1,
+"pri": "med",
+"title": "Clover Ahmed & brother (3 fd): send the rent, the real sowing date and how much cut 1 gave (loads or kg), so costs and feed include this plot",
+"note": "Plot TF-A1 added 9 Dec 2026 with sowing ~15 Oct (55 days, estimate). Rent and cut weights are not in the app yet. Priority colour: amber = soon.",
+"ar": "برسيم أحمد وأخوه (3 فدان): ابعت الإيجار وتاريخ الزراعة الحقيقي والحشة الأولى طلعت كام (نقلات أو كيلو)، علشان التكاليف والعلف يحسبوا القطعة دي",
+"when_ar": "السبت 12 ديسمبر 2026",
+"when": "Sat 12 Dec 2026",
+"desc": "برسيم أحمد وأخوه (3 فدان): ابعت الإيجار وتاريخ الزراعة الحقيقي والحشة الأولى طلعت كام (نقلات أو كيلو)، علشان التكاليف والعلف يحسبوا القطعة دي\n\nPlot TF-A1 added 9 Dec 2026 with sowing ~15 Oct (55 days, estimate). Rent and cut weights are not in the app yet. Priority colour: amber = soon.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovahmed-terms.html"
 },
 {
 "uid": "clovfert-q2",
@@ -226,6 +226,18 @@
 "when_ar": "التلات 12 يناير 2027",
 "when": "Tue 12 Jan 2027",
 "desc": "القمح رشة عناصر صغرى: حديد + زنك + منجنيز\n\nDay is an estimate (~40 days, tillering); the programme gives none. Not on a Nova Q day. Royal Green wheat programme, flood irrigation (Wheat page). Priority colour: green = later.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/wheatfert-micro.html"
+},
+{
+"uid": "clovahmed-cut2",
+"start": "2027-01-13",
+"days": 1,
+"pri": "low",
+"title": "Clover Ahmed & brother (3 fd): cut 2 due about 13 Jan 2027, 35 days after cut 1 on 9 Dec",
+"note": "Crop age card on the Clover page counts the days and cuts. Tell Claude the real date of each cut so the counter stays right. Priority colour: green = routine.",
+"ar": "برسيم أحمد وأخوه (3 فدان): الحشة التانية حوالي 13 يناير 2027، بعد 35 يوم من الحشة الأولى 9 ديسمبر",
+"when_ar": "الأربع 13 يناير 2027",
+"when": "Wed 13 Jan 2027",
+"desc": "برسيم أحمد وأخوه (3 فدان): الحشة التانية حوالي 13 يناير 2027، بعد 35 يوم من الحشة الأولى 9 ديسمبر\n\nCrop age card on the Clover page counts the days and cuts. Tell Claude the real date of each cut so the counter stays right. Priority colour: green = routine.\n\nProgramme page + highlighted step · صفحة البرنامج والخطوة متعلّمة:\nhttps://tamelasar-sketch.github.io/Fetra/cal/clovahmed-cut2.html"
 },
 {
 "uid": "potfert-f45",
